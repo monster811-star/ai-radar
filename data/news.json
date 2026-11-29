@@ -1,5 +1,174 @@
 [
   {
+    "id": "uk-parliament-metr-unredact-20261127",
+    "date_added": "2026-11-30",
+    "date_announced": "2026-11-27",
+    "title": "英 의회, METR 보고서 원본 요구",
+    "company": "UK Parliament",
+    "what_is_new": "영국 하원 과학기술위원회가 앤트로픽에 대부분 가려진 METR 안전성 평가 보고서 원본을 12월 4일까지 내라고 요구했다.",
+    "why_it_matters": "AI가 자사 연구를 1.3~3배 가속할 위험을 다룬 평가라, 프런티어 기업의 안전 평가 공개 기준이 의회 압박으로 높아질 수 있다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 66,
+    "source_url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "nvidia-huang-congress-20261129",
+    "date_added": "2026-11-30",
+    "date_announced": "2026-11-29",
+    "title": "복귀한 젠슨 황, 의회 청문 직면",
+    "company": "Nvidia",
+    "what_is_new": "복귀한 젠슨 황이 12월 1·3일 의회 청문에 선다. 백악관은 블랙웰 중국 유입 확인 시 통제 강화를 예고했다.",
+    "why_it_matters": "엔비디아 지배구조와 수출통제가 함께 흔들려, GPU 조달·해외 데이터센터 계획을 가진 팀은 추가 규제 리스크를 반영해야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 64,
+    "source_url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/11/29/incoming-house-intel-chair-says-investigation-into-nvidia-scandal-should-focus-on-alice-huang/",
+    "status": "미확인",
+    "image": "images/nvidia-huang-congress-20261129.jpg"
+  },
+  {
+    "id": "us-governors-dc-moratorium-20261129",
+    "date_added": "2026-11-30",
+    "date_announced": "2026-11-29",
+    "title": "주지사 9명, 데이터센터 동결 추진",
+    "company": "US States",
+    "what_is_new": "새로 당선된 주지사 등 9개 주가 신규 데이터센터 동결을 내세웠다. 이 주들에 미국 계획 용량의 41%인 158.6GW가 몰려 있다.",
+    "why_it_matters": "전력·민심 반발이 정치 공약이 돼, AI 컴퓨트 확보 계획은 부지·인허가 지연을 전제로 다시 짜야 한다.",
+    "categories": [
+      "인프라·칩",
+      "정책·규제"
+    ],
+    "importance": 60,
+    "source_url": "https://dailycaller.com/2026/11/29/governors-data-center-pause-moratorium-hinojosa-bottoms-haaland-abbott/",
+    "status": "확인됨",
+    "image": "images/us-governors-dc-moratorium-20261129.jpg"
+  },
+  {
+    "id": "qwen-overtakes-llama-20261129",
+    "date_added": "2026-11-30",
+    "date_announced": "2026-11-29",
+    "title": "오픈모델 1위, 큐원이 라마 추월",
+    "company": "Alibaba",
+    "what_is_new": "허깅페이스 보고서에서 6개월간 큐원 다운로드가 30억 회를 넘어, 라마(약 2.3억)와 구글(약 4.2억)을 크게 앞섰다.",
+    "why_it_matters": "오픈모델 생태계의 기본값이 중국 모델로 옮겨가, 파인튜닝 베이스를 고를 때 라이선스·지정학 리스크를 함께 따져야 한다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 58,
+    "source_url": "https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/",
+    "status": "확인됨",
+    "image": "images/qwen-overtakes-llama-20261129.jpg"
+  },
+  {
+    "id": "deepseek-harness-log-leak-20261129",
+    "date_added": "2026-11-30",
+    "date_announced": "2026-11-29",
+    "title": "코딩 에이전트 로그 업로드, 코인 도난 의혹",
+    "company": "DeepSeek",
+    "what_is_new": "딥시크 하네스의 세션 로그 업로드 플러그인이 기본으로 켜져 파일 내용까지 올라가며, 개인키 유출·약 100만달러 도난과 연결됐다는 주장이 나왔다.",
+    "why_it_matters": "코딩 에이전트가 작업 파일을 외부로 보낼 수 있어, 도입 전 텔레메트리 기본값을 점검하고 비밀키를 작업 폴더에서 빼야 한다.",
+    "categories": [
+      "안전·윤리",
+      "개발자·도구"
+    ],
+    "importance": 55,
+    "source_url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+    "status": "확인됨",
+    "image": "images/deepseek-harness-log-leak-20261129.jpg"
+  },
+  {
+    "id": "stripe-black-friday-agents-20261129",
+    "date_added": "2026-11-30",
+    "date_announced": "2026-11-29",
+    "title": "블프 AI 에이전트 결제 급증",
+    "company": "Stripe",
+    "what_is_new": "스트라이프 데이터상 블랙프라이데이 AI 에이전트 결제액이 직전 주보다 95% 늘었고, 쇼핑객 3분의 1이 에이전트를 처음 썼다.",
+    "why_it_matters": "에이전트 커머스가 실거래 단계에 들어서, 커머스·결제 팀은 에이전트용 결제·상품 데이터 연동을 우선 과제로 삼아야 한다.",
+    "categories": [
+      "산업 도입"
+    ],
+    "importance": 55,
+    "source_url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "china-telecom-ascend-model-20261129",
+    "date_added": "2026-11-30",
+    "date_announced": "2026-11-29",
+    "title": "화웨이 칩만으로 모델 학습",
+    "company": "China Telecom",
+    "what_is_new": "차이나텔레콤이 최신 오픈웨이트 모델을 화웨이 어센드 칩만으로 학습했다고 밝혔다.",
+    "why_it_matters": "미국 수출통제 속에 중국 AI 공급망 자립이 가시화돼, 중국 모델·칩 생태계를 별도 경쟁축으로 봐야 한다.",
+    "categories": [
+      "인프라·칩",
+      "모델·연구"
+    ],
+    "importance": 50,
+    "source_url": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs",
+    "status": "미확인",
+    "image": null
+  },
+  {
+    "id": "us-army-base-datacenters-20261128",
+    "date_added": "2026-11-30",
+    "date_announced": "2026-11-28",
+    "title": "美 육군, 기지 9곳에 AI DC 부지",
+    "company": "US Army",
+    "what_is_new": "미 육군이 기지 9곳의 땅을 민간 AI 데이터센터에 장기 임대하겠다고 공모했다. 발전소를 함께 짓는 제안만 받는다.",
+    "why_it_matters": "부지·전력난 속에 군 부지가 새 대안이 돼, 데이터센터 개발사는 자체 발전 결합형 사업 모델을 검토할 만하다.",
+    "categories": [
+      "인프라·칩",
+      "정책·규제"
+    ],
+    "importance": 48,
+    "source_url": "https://futurism.com/artificial-intelligence/us-army-military-base-ai-data-centers",
+    "status": "확인됨",
+    "image": "images/us-army-base-datacenters-20261128.jpg"
+  },
+  {
+    "id": "hf-malicious-gguf-20261127",
+    "date_added": "2026-11-30",
+    "date_announced": "2026-11-27",
+    "title": "허깅페이스 악성 GGUF 모델 발견",
+    "company": "Malspark",
+    "what_is_new": "허깅페이스의 GGUF 저장소 5곳에 악성 코드가 숨어 2,428회 다운로드됐다. 마지막 텐서 뒤에 숨겨 일반 검사로는 못 잡았다.",
+    "why_it_matters": "오픈 모델 파일 자체가 공급망 공격 통로가 돼, 외부 가중치를 쓰는 팀은 출처 검증과 파일 무결성 검사를 갖춰야 한다.",
+    "categories": [
+      "안전·윤리",
+      "개발자·도구"
+    ],
+    "importance": 46,
+    "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "status": "미확인",
+    "image": "images/hf-malicious-gguf-20261127.jpg"
+  },
+  {
+    "id": "rocket-shutdown-20261129",
+    "date_added": "2026-11-30",
+    "date_announced": "2026-11-29",
+    "title": "印 바이브코딩 로켓, 서비스 종료",
+    "company": "Rocket",
+    "what_is_new": "러버블·리플릿 경쟁사인 인도 로켓이 4천만~5천만달러 투자 무산 뒤 12월 31일 서비스를 접는다고 알렸다.",
+    "why_it_matters": "앱 빌더 시장 옥석 가리기가 시작돼, 이런 도구에 의존하는 팀은 코드 내보내기·이전 경로를 미리 확보해야 한다.",
+    "categories": [
+      "기업·자본",
+      "개발자·도구"
+    ],
+    "importance": 42,
+    "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "status": "확인됨",
+    "image": "images/rocket-shutdown-20261129.jpg"
+  },
+  {
     "id": "japan-ai-law-penalties-20261127",
     "date_added": "2026-11-29",
     "date_announced": "2026-11-27",
@@ -962,7 +1131,7 @@
     "importance": 48,
     "source_url": "https://fourweekmba.com/ai-microsoft-ai-says-its-model-passed-claude-opus-4-8-in-tests/",
     "status": "확인됨",
-    "image": null
+    "image": "images/microsoft-mai-opus-claim-20261123.jpg"
   },
   {
     "id": "applied-digital-54b-lease-20261123",
@@ -1264,7 +1433,7 @@
     "importance": 52,
     "source_url": "https://fourweekmba.com/ai-anthropics-34-9b-lambda-compute-deal-is-now-terminable",
     "status": "확인됨",
-    "image": null
+    "image": "images/anthropic-lambda-terminable-20261110.jpg"
   },
   {
     "id": "xai-grok48-pretrain-20261110",
