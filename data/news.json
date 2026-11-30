@@ -1,5 +1,139 @@
 [
   {
+    "id": "anthropic-pretraining-delay-20261130",
+    "date_added": "2026-12-01",
+    "date_announced": "2026-11-30",
+    "title": "차세대 클로드 학습, 1월로 연기",
+    "company": "Anthropic",
+    "what_is_new": "아모데이 CEO가 다음 모델 사전학습을 11월에서 1월로 최소 6주 미루고, 기술 인력 100명 이상을 정렬·보안 업무로 돌린다고 밝혔다.",
+    "why_it_matters": "선두 랩이 스스로 속도를 늦추고 전 업계 규제를 요구해, 차세대 모델 출시 일정과 프런티어 규제 논의가 함께 흔들린다.",
+    "categories": [
+      "안전·윤리",
+      "모델·연구"
+    ],
+    "importance": 84,
+    "source_url": "https://tech.yahoo.com/ai/claude/articles/anthropic-delays-next-ai-model-155945082.html",
+    "status": "확인됨",
+    "image": "images/anthropic-pretraining-delay-20261130.jpg"
+  },
+  {
+    "id": "amazon-trainium-external-sales-20261129",
+    "date_added": "2026-12-01",
+    "date_announced": "2026-11-29",
+    "title": "트레이니엄, 외부 데이터센터 판매",
+    "company": "Amazon",
+    "what_is_new": "아마존이 자체 AI칩 트레이니엄 시스템을 2027년 말부터 다른 회사 데이터센터에 직접 팔 사업을 준비 중이라고 블룸버그가 보도했다.",
+    "why_it_matters": "엔비디아 대안이 클라우드 밖으로 나와, 자체 인프라를 짓는 기업은 GPU 외 가속기 조달 선택지를 검토할 수 있게 된다.",
+    "categories": [
+      "인프라·칩",
+      "기업·자본"
+    ],
+    "importance": 70,
+    "source_url": "https://www.datacenterdynamics.com/en/news/amazon-could-sell-trainium-ai-chips-to-data-centers-report/",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "nvidia-fleet-intelligence-20261130",
+    "date_added": "2026-12-01",
+    "date_announced": "2026-11-30",
+    "title": "해외 클라우드에 GPU 위치추적 의무화",
+    "company": "Nvidia",
+    "what_is_new": "엔비디아가 미국 밖 네오클라우드에 GPU 위치를 증명하는 '플릿 인텔리전스' 사용을 의무화하고 최고준법책임자 직을 신설했다.",
+    "why_it_matters": "칩 밀반출 단속이 공급사 차원으로 확대돼, 해외에서 GPU를 빌리거나 운영하는 팀은 감사·보고 절차를 계약에 반영해야 한다.",
+    "categories": [
+      "인프라·칩",
+      "정책·규제"
+    ],
+    "importance": 68,
+    "source_url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+    "status": "확인됨",
+    "image": "images/nvidia-fleet-intelligence-20261130.jpg"
+  },
+  {
+    "id": "openai-superintelligence-cap-20261130",
+    "date_added": "2026-12-01",
+    "date_announced": "2026-11-30",
+    "title": "초지능 능력에 상한선 제안",
+    "company": "OpenAI",
+    "what_is_new": "올트먼·브록먼이 랩들이 함께 초지능 능력 상한을 정하고, 안전장치를 입증해야 다음 단계로 넘어가자는 제안을 냈다.",
+    "why_it_matters": "앤트로픽과 같은 날 '속도 조절' 담론이 나와, 업계 공동 기준이 생기면 모델 출시 전 안전 입증 부담이 커질 수 있다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 64,
+    "source_url": "https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman",
+    "status": "확인됨",
+    "image": "images/openai-superintelligence-cap-20261130.jpg"
+  },
+  {
+    "id": "deepmind-rsi-gemini-20261129",
+    "date_added": "2026-12-01",
+    "date_announced": "2026-11-29",
+    "title": "'AI가 제미나이 개발 가속'",
+    "company": "Google DeepMind",
+    "what_is_new": "딥마인드 CEO가 FT 인터뷰에서 최근 제미나이 4종의 빠른 출시가 AI의 재귀적 자기개선 덕분이라고 말했다.",
+    "why_it_matters": "모델 교체 주기가 몇 주 단위로 짧아질 수 있어, 모델에 의존하는 팀은 평가·교체를 자동화해 두는 편이 낫다.",
+    "categories": [
+      "모델·연구"
+    ],
+    "importance": 60,
+    "source_url": "https://digitaltoday.co.kr/en/view/132141/tech-insight-geminis-recent-performance-leap-driven-by-ai-self-improvement",
+    "status": "미확인",
+    "image": "images/deepmind-rsi-gemini-20261129.jpg"
+  },
+  {
+    "id": "aws-reinvent-agents-20261130",
+    "date_added": "2026-12-01",
+    "date_announced": "2026-11-30",
+    "title": "리인벤트 개막, 업무 에이전트 대거",
+    "company": "AWS",
+    "what_is_new": "AWS가 리인벤트 첫날 클라우드 데스크톱 에이전트, 사람·에이전트 공동편집 문서도구, 에이전트용 최소권한 자격증명을 프리뷰로 냈다.",
+    "why_it_matters": "에이전트 권한·감사 체계가 클라우드 기본 기능이 돼, AWS 고객은 에이전트 도입 시 신원·권한 설계를 먼저 정비해야 한다.",
+    "categories": [
+      "개발자·도구",
+      "산업 도입"
+    ],
+    "importance": 58,
+    "source_url": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "mistral-clipstral-20261130",
+    "date_added": "2026-12-01",
+    "date_announced": "2026-11-30",
+    "title": "이미지·영상 검색용 오픈 임베딩",
+    "company": "Mistral",
+    "what_is_new": "미스트랄이 텍스트·사진·영상을 한 공간에 담는 12억 파라미터 임베딩 모델 '클립스트랄'을 아파치 2.0으로 공개했다.",
+    "why_it_matters": "GPU 한 장으로 사내 멀티모달 검색·RAG를 돌릴 수 있어, 데이터 반출이 어려운 팀의 자체 검색 구축 비용이 낮아진다.",
+    "categories": [
+      "개발자·도구",
+      "모델·연구"
+    ],
+    "importance": 50,
+    "source_url": "https://thenextweb.com/news/mistral-clipstral-multimodal-embedding",
+    "status": "확인됨",
+    "image": "images/mistral-clipstral-20261130.jpg"
+  },
+  {
+    "id": "openai-agent-builder-sunset-20261130",
+    "date_added": "2026-12-01",
+    "date_announced": "2026-11-30",
+    "title": "에이전트 빌더·Evals 종료",
+    "company": "OpenAI",
+    "what_is_new": "오픈AI의 노코드 도구 '에이전트 빌더'와 Evals가 11월 30일 종료됐다. 대체재는 에이전트 SDK와 챗GPT 워크스페이스 에이전트다.",
+    "why_it_matters": "빌더에 묶인 호스팅 ChatKit 흐름이 멈춰, 이를 쓰던 팀은 SDK로 옮겼는지 바로 점검해야 한다.",
+    "categories": [
+      "개발자·도구"
+    ],
+    "importance": 40,
+    "source_url": "https://community.openai.com/t/deprecation-notice-agent-builder/1382650",
+    "status": "확인됨",
+    "image": "images/openai-agent-builder-sunset-20261130.jpg"
+  },
+  {
     "id": "uk-parliament-metr-unredact-20261127",
     "date_added": "2026-11-30",
     "date_announced": "2026-11-27",
