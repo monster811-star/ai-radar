@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "savage-orrorin-glasses-20261125",
+    "date_announced": "2026-11-25",
+    "title": "손가락 집기로 쓰는 컬러 안경",
+    "company": "Savage Technology",
+    "product": "Orrorin Glasses",
+    "price": "$799",
+    "availability": "사전예약",
+    "what_is_new": "두 눈 모두에 컬러 화면이 뜨고, 팔찌나 반지 없이 옆으로 내린 손을 집는 동작만으로 조작해요.",
+    "categories": ["웨어러블·안경", "새 입력 방식"],
+    "idea": "매장 안내 화면을 손가락 집기로 넘기게 하기",
+    "novelty": 4,
+    "popularity": 42,
+    "source_url": "https://savage.tech/",
+    "status": "확인됨",
+    "evidence": "wisevoter·urgent.news 2026-11-25 기사에서 발표일 확인, 공식 사이트에 $799·$29 예약금 명시 (배송 2027년 3~5월 예정)"
+  }
+]

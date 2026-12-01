@@ -8,7 +8,7 @@
 - 결과는 `candidates/YYYY-MM-DD.json`에 배열로 쓴다 (감사 기록용, 삭제하지 않음).
 
 ## 1. 검색 (카테고리별 각각)
-지난 48시간 신규 발표를 9개 카테고리마다 따로 검색한다.
+지난 7일 신규 발표를 9개 카테고리마다 따로 검색한다. (가장 최근 48시간을 우선하되, 48시간 내 신규가 적으면 최대 7일 전까지 넓혀 그날그날 탭이 비지 않게 한다.)
 
 | 카테고리 | 검색 예시 |
 |---|---|
@@ -22,7 +22,7 @@
 | SNS 트렌드 | Instagram/TikTok/Snapchat/YouTube/Pinterest AI feature |
 | 참고(규제) | AI labeling law effective, AI companion age rule |
 
-카테고리 검색과 별도로 보도자료 배포처를 직접 훑는다: Business Wire·GlobeNewswire·PR Newswire의 지난 48시간 "AI" 릴리스 목록, StockTitan(상장사 릴리스 모음). 소형·상장 스타트업 발표는 일반 뉴스 검색에 잘 안 잡힌다.
+카테고리 검색과 별도로 보도자료 배포처를 직접 훑는다: Business Wire·GlobeNewswire·PR Newswire의 지난 7일 "AI" 릴리스 목록, StockTitan(상장사 릴리스 모음). 소형·상장 스타트업 발표는 일반 뉴스 검색에 잘 안 잡힌다.
 이미 발표된 제품은 **새 사건**(정식 출시·배송 시작·가격 공개)이 있을 때만 그 날짜로 다시 넣는다.
 
 소스 우선순위: 1차 회사 발표·GlobeNewswire·Business Wire·공식 블로그/X → 2차 TechCrunch·The Verge·Engadget·CNBC·Bloomberg·Product Hunt.
@@ -32,7 +32,7 @@
 - 실제 회사가 출시·공개·사전예약을 열었다 (루머·전망·투자 소식 제외)
 - 형태나 경험이 새롭다: 새 폼팩터, 새 입력 방식, 새 사용 장면, 새 서비스 구조
 - 일반 소비자나 매장 현장에서 체감할 수 있다
-- 발표가 최근 48시간 이내
+- 발표가 최근 7일 이내 (48시간 우선, 신규가 적은 날은 7일까지 허용)
 - 제외: 모델 성능·벤치마크, 투자·인수·실적, 일반 정책, 현장 체감 없는 백오피스 툴
 - 예외: 제품 사용 방식에 직접 영향을 주는 규제 → `참고(규제)`
 

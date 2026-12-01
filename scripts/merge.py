@@ -33,6 +33,7 @@ FEEDS = {
                    "availability", "what_is_new", "categories", "idea", "novelty", "popularity",
                    "source_url", "status", "image"],
         "score": "popularity",
+        "max_age_days": 7,
     },
     "news": {
         "items": ROOT / "data" / "news.json",
@@ -93,8 +94,9 @@ def check(it, today, backfill, cfg):
         warns.append(f"why_it_matters {n_chars(it['why_it_matters'])}자 (70자 내외 권장)")
     if not backfill and DATE_RE.match(it["date_announced"]):
         age = (today - date.fromisoformat(it["date_announced"])).days
-        if age > 2:
-            warns.append(f"발표 {age}일 전 (48시간 기준 초과)")
+        max_age = cfg.get("max_age_days", 2)
+        if age > max_age:
+            warns.append(f"발표 {age}일 전 ({max_age}일 기준 초과)")
     return errors, warns
 
 
@@ -150,13 +152,14 @@ def main():
     items.sort(key=lambda it: (it["date_added"], it.get(score, 0), it["date_announced"]), reverse=True)
     ITEMS.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n", "utf-8")
 
-    latest = max(it["date_added"] for it in items) if items else today.isoformat()
+    # daily의 기준일: 초기 적재(--backfill)는 가장 최근 발표일, 평소 실행은 오늘(신규 0건이어도 오늘로 전진).
+    latest = (max(it["date_added"] for it in items) if items else today.isoformat()) if a.backfill else today.isoformat()
     prev = json.loads(DAILY.read_text("utf-8")) if DAILY.exists() else {}
     count = sum(1 for it in items if it["date_added"] == latest)
     summary = a.summary or (prev.get("summary") if prev.get("date") == latest else None)
     if not summary:
-        print("주의: --summary 없음. daily 요약을 직접 써 주세요.", file=sys.stderr)
-        summary = f"오늘 {'새 소식' if a.feed == 'news' else '새로 나온 AI 제품'} {count}개"
+        quiet = '오늘은 조용한 날' if count == 0 else f"오늘 {'새 소식' if a.feed == 'news' else '새로 나온 AI 제품'} {count}개"
+        summary = quiet
     DAILY.write_text(json.dumps({
         "date": latest,
         "summary": summary,
