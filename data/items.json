@@ -1,5 +1,46 @@
 [
   {
+    "id": "meta-muse-charm-20261201",
+    "date_added": "2026-12-02",
+    "date_announced": "2026-12-01",
+    "title": "말로 부리는 AI 비서 단말기",
+    "company": "Meta",
+    "product": "Muse Charm",
+    "price": "$299",
+    "availability": "출시",
+    "what_is_new": "작은 화면 속 캐릭터에게 말로 시키면 일을 처리해요. 휴대폰 없이 1년 무료 통신으로 따로 써요.",
+    "categories": [
+      "웨어러블·안경",
+      "새 입력 방식"
+    ],
+    "idea": "매장 안내 캐릭터를 손안 기기에 넣기",
+    "novelty": 4,
+    "popularity": 86,
+    "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+    "status": "확인됨",
+    "image": "images/meta-muse-charm-20261201.jpg"
+  },
+  {
+    "id": "aroti-r1-glasses-20261130",
+    "date_added": "2026-12-02",
+    "date_announced": "2026-11-30",
+    "title": "알림만 띄우는 가벼운 안경",
+    "company": "AROTI",
+    "product": "R1",
+    "price": "$219",
+    "availability": "공개만",
+    "what_is_new": "30g도 안 되는 안경에 고른 앱 알림만 잠깐 뜨고, 회의를 녹음하면 AI가 회의록을 써 줘요.",
+    "categories": [
+      "웨어러블·안경"
+    ],
+    "idea": "폰 대신 안경에 중요한 알림만 띄우기",
+    "novelty": 2,
+    "popularity": 22,
+    "source_url": "https://www.globenewswire.com/news-release/2026/11/30/3412095/0/en/aroti-r1-brings-ai-ar-to-everyday-eyewear-at-219-with-prescription-lenses-from-59.html",
+    "status": "확인됨",
+    "image": null
+  },
+  {
     "id": "savage-orrorin-glasses-20261125",
     "date_added": "2026-12-01",
     "date_announced": "2026-11-25",
