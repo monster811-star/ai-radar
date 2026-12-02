@@ -1,5 +1,173 @@
 [
   {
+    "id": "aws-claude-onprem-aifactories-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "클로드, 고객 데이터센터에서 구동",
+    "company": "AWS·Anthropic",
+    "what_is_new": "AWS가 고객 시설에 설치·운영하는 'AI 팩토리'로 클로드를 온프레미스 제공한다. 프롬프트·응답은 현장에 남고 아크뱅크 등이 첫 고객이다.",
+    "why_it_matters": "데이터 반출 규제로 클라우드 LLM을 못 쓰던 금융·공공도 프런티어 모델을 쓸 수 있게 돼, 규제 산업의 도입 검토가 다시 열린다.",
+    "categories": [
+      "산업 도입",
+      "인프라·칩"
+    ],
+    "importance": 76,
+    "source_url": "https://www.geekwire.com/2026/aws-brings-claude-on-premises-racing-microsoft-and-google-for-customers-that-cant-use-the-cloud/",
+    "status": "확인됨",
+    "image": "images/aws-claude-onprem-aifactories-20261202.jpg"
+  },
+  {
+    "id": "nvidia-huang-admits-diversion-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "젠슨 황, 칩 중국 유출 일부 인정",
+    "company": "Nvidia",
+    "what_is_new": "11시간 하원 비공개 조사 끝에 황 CEO가 일부 엔비디아 칩이 중국으로 흘러갔다고 인정했다고 의원들이 밝혔다. 기존 부인과 배치된다.",
+    "why_it_matters": "오늘(3일) 상원 공개 청문회로 이어져 수출 통제 강화 가능성이 커졌으니, 해외 GPU 조달·임대 계약의 준법 조항을 미리 점검해야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 72,
+    "source_url": "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/",
+    "status": "확인됨",
+    "image": "images/nvidia-huang-admits-diversion-20261202.jpg"
+  },
+  {
+    "id": "discoveryloop-seed-12b-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "제프 딘 스타트업, 시드 12억 달러",
+    "company": "Discovery Loop",
+    "what_is_new": "전 구글 수석과학자 제프 딘이 세운 AI 과학연구 스타트업 디스커버리 루프가 시드 라운드로 12억 달러를 받았다고 로이터가 보도했다.",
+    "why_it_matters": "역대급 시드가 'AI 연구자' 분야로 몰려, 과학·R&D 자동화 시장 경쟁과 최상위 연구 인력 쟁탈전이 더 거세진다.",
+    "categories": [
+      "기업·자본",
+      "모델·연구"
+    ],
+    "importance": 70,
+    "source_url": "https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "meta-crux-google-tpu-lease-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "메타, 구글 TPU 수백억 달러 임차 임박",
+    "company": "Meta",
+    "what_is_new": "메타가 블랙스톤·알파벳 합작사 크럭스AI의 375MW 컴퓨트와 구글 클라우드 TPU 5년 임차, 각 수백억 달러 규모 계약에 근접했다고 블룸버그가 전했다.",
+    "why_it_matters": "빅테크가 엔비디아 외 TPU를 대규모로 빌려 써, 대형 학습·추론 팀도 GPU 단일 의존을 줄이는 이중 조달을 고려할 만하다.",
+    "categories": [
+      "인프라·칩",
+      "기업·자본"
+    ],
+    "importance": 68,
+    "source_url": "https://investing.com/news/stock-market-news/meta-nears-ai-chip-deals-worth-tens-of-billions-with-crux-ai-google--report-5062345",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "google-gemini4-live-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "실시간 음성·통역 모델 공개",
+    "company": "Google DeepMind",
+    "what_is_new": "구글이 지연을 3배 넘게 줄인 실시간 음성 모델 '제미나이 4 라이브'와 70여 개 언어 통역 모델을 앱·AI 스튜디오·Live API로 냈다.",
+    "why_it_matters": "음성 에이전트 단가가 경쟁사보다 크게 낮아져, 콜센터·통역 서비스를 만드는 팀은 음성 스택 비용을 다시 비교할 때다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 66,
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "ai-labs-regulation-plea-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "프런티어 랩들, 일제히 규제 요청",
+    "company": "Anthropic·OpenAI·Google DeepMind",
+    "what_is_new": "세 랩이 같은 날 강한 규제를 요구했다. 아모데이는 의무 감사와 차세대 개발 전 60~90일 대기를 제안했고, 백악관 측 색스는 '규제 포획'이라 반박했다.",
+    "why_it_matters": "업계·정부 입장이 갈려 미국 연방 규제 방향이 불투명해, 프런티어 모델 의존 팀은 출시 지연 가능성을 일정에 반영해야 한다.",
+    "categories": [
+      "정책·규제",
+      "안전·윤리"
+    ],
+    "importance": 62,
+    "source_url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "openai-gpt62-cyber-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "사이버보안 특화 모델 예고",
+    "company": "OpenAI",
+    "what_is_new": "오픈AI가 보안 특화 'GPT-6.2 사이버'를 발표하고 API·코덱스·베드록으로 자격 고객에 조기 제공한다. 필수서비스 기업엔 AWS 크레딧을 지원한다.",
+    "why_it_matters": "공격·방어 모두 강력한 모델이 승인제로 풀려, 보안팀은 접근 자격을 확보하고 공격자도 비슷한 도구를 쓴다고 가정해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "모델·연구"
+    ],
+    "importance": 60,
+    "source_url": "https://www.digit.in/news/general/openai-announces-gpt-62-cyber-ai-model-claims-it-offers-unprecedented-cybersecurity-capabilities.html",
+    "status": "확인됨",
+    "image": "images/openai-gpt62-cyber-20261202.jpg"
+  },
+  {
+    "id": "california-newsom-ai-eo-20261201",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-01",
+    "title": "캘리포니아, AI안전법 선제 행정명령",
+    "company": "캘리포니아주",
+    "what_is_new": "뉴섬 주지사가 다음 주 행정명령으로, 통과 전인 AI 안전 법안(개발 속도 조절·안전평가 의무)의 시행 준비를 기관들에 미리 시킨다.",
+    "why_it_matters": "특별회기에서 통과되면 즉시 발효될 수 있어, 캘리포니아에서 모델을 개발·배포하는 기업은 안전평가 의무에 대비해야 한다.",
+    "categories": [
+      "정책·규제"
+    ],
+    "importance": 55,
+    "source_url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/",
+    "status": "확인됨",
+    "image": "images/california-newsom-ai-eo-20261201.jpg"
+  },
+  {
+    "id": "ross-thomson-reuters-rehearing-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "AI 학습 공정이용 패소 판결 확정 수순",
+    "company": "Ross Intelligence",
+    "what_is_new": "미 제3순회항소법원이 톰슨로이터 판례요약으로 AI를 학습시킨 로스의 공정이용 주장을 기각한 판결의 재심리를 거부했다. 로스는 대법원 상고를 예고했다.",
+    "why_it_matters": "AI 학습데이터 첫 대법원 사건이 될 수 있어, 저작물로 학습하는 팀은 라이선스 확보 여부를 다시 점검해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 50,
+    "source_url": "https://www.courthousenews.com/third-circuit-skips-redo-of-landmark-ai-copyright-case/",
+    "status": "미확인",
+    "image": null
+  },
+  {
+    "id": "sanders-superintelligence-ban-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "샌더스, 초지능 금지 법안 재발의",
+    "company": "미국 상원",
+    "what_is_new": "버니 샌더스 의원이 AI를 '국가 비상사태'로 규정하고, 연방 안전기준이 나올 때까지 첨단 AI 개발을 멈추는 초지능 금지 법안을 재발의하겠다고 밝혔다.",
+    "why_it_matters": "통과 가능성은 낮지만 개발 중단 요구가 의회 주류 논의로 올라와, 규제 리스크를 사업 계획에 시나리오로 넣어둘 만하다.",
+    "categories": [
+      "정책·규제"
+    ],
+    "importance": 42,
+    "source_url": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+    "status": "미확인",
+    "image": "images/sanders-superintelligence-ban-20261202.jpg"
+  },
+  {
     "id": "anthropic-pqc-quantum-20261201",
     "date_added": "2026-12-02",
     "date_announced": "2026-12-01",

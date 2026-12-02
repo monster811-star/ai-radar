@@ -1,5 +1,87 @@
 [
   {
+    "id": "google-gboard-sign-to-text-20261201",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-01",
+    "title": "수어를 글자로 바꾸는 키보드",
+    "company": "Google",
+    "product": "Gboard sign-to-text (Android December Drop)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "전면 카메라 앞에서 미국 수어를 하면 키보드가 바로 글자로 바꿔 줘요. 픽셀에 이어 삼성·모토로라 폰에도 열렸어요.",
+    "categories": [
+      "새 입력 방식"
+    ],
+    "idea": "매장 안내 화면에 수어 입력 넣기",
+    "novelty": 3,
+    "popularity": 62,
+    "source_url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "meta-facebook-dating-ai-update-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "나를 기억하는 연애 도우미",
+    "company": "Meta",
+    "product": "Facebook Dating AI 어시스턴트 업데이트",
+    "price": "무료",
+    "availability": "출시",
+    "what_is_new": "AI 연애 도우미가 퀴즈로 취향을 묻고 대화를 오래 기억해요. 인스타 사진과 관심사도 바로 가져와요.",
+    "categories": [
+      "SNS 트렌드"
+    ],
+    "idea": "단골 취향을 기억하는 추천 챗봇 만들기",
+    "novelty": 2,
+    "popularity": 58,
+    "source_url": "https://qz.com/facebook-dating-instagram-integration-ai-assistant-120226",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "eu-ai-act-marking-deadline-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "기존 AI도 워터마크 의무화",
+    "company": "EU",
+    "product": "AI Act 50조 2항 기계판독 표시 유예 종료",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "8월 전에 나온 생성 AI도 이제 만든 그림·영상·글에 기계가 읽는 표시를 꼭 넣어야 해요.",
+    "categories": [
+      "참고(규제)",
+      "콘텐츠 제작"
+    ],
+    "idea": "AI로 만든 홍보물에 생성 표시 넣기",
+    "novelty": 1,
+    "popularity": 40,
+    "source_url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-article50-watermarking-deadline/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "perfectcorp-youcam-chatgpt-20261202",
+    "date_added": "2026-12-03",
+    "date_announced": "2026-12-02",
+    "title": "대화로 받는 뷰티 미리보기",
+    "company": "Perfect Corp",
+    "product": "YouCam for ChatGPT",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "ChatGPT에서 화장·스타일을 물으면 내 사진 위에 결과를 바로 입혀 보여 줘요. 실시간 카메라 체험은 몇 달 뒤 나와요.",
+    "categories": [
+      "패션·뷰티",
+      "쇼핑·결제"
+    ],
+    "idea": "상담 챗봇에 내 얼굴 미리보기 넣기",
+    "novelty": 3,
+    "popularity": 28,
+    "source_url": "https://www.01net.it/youcam-for-chatgpt-plugin-seamlessly-extends-expert-validated-skin-beauty-and-fashion-analysis-and-virtual-try-on-into-your-conversations/",
+    "status": "확인됨",
+    "image": null
+  },
+  {
     "id": "meta-muse-charm-20261201",
     "date_added": "2026-12-02",
     "date_announced": "2026-12-01",
