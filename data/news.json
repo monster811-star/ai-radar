@@ -1,5 +1,158 @@
 [
   {
+    "id": "nvidia-huang-senate-smuggling-20261203",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-03",
+    "title": "젠슨 황, 상원서 칩 밀반출 인정",
+    "company": "Nvidia",
+    "what_is_new": "상원 은행위 첫 공개 청문회에서 황 CEO가 엔비디아 칩이 든 서버가 중국으로 밀반출되고 있다고 인정했다. 위원회는 러트닉 상무장관 소환도 의결했다.",
+    "why_it_matters": "17일 상무부 청문까지 수출통제 강화 압력이 커져, 해외 GPU 조달·임대 계약은 최종 사용처 증빙을 더 엄격히 갖춰야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 74,
+    "source_url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+    "status": "확인됨",
+    "image": "images/nvidia-huang-senate-smuggling-20261203.jpg"
+  },
+  {
+    "id": "cognition-3b-78b-20261203",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-03",
+    "title": "코딩 에이전트사, 기업가치 780억 달러",
+    "company": "Cognition",
+    "what_is_new": "데빈 개발사 코그니션이 30억 달러 이상을 780억 달러 가치로 유치했다. 9월(480억 달러) 이후 매출 런레이트가 9억→14억 달러로 늘었다.",
+    "why_it_matters": "코딩 에이전트가 AI 매출의 핵심 축임이 확인돼, 개발팀은 에이전트 도구 계약·의존도와 업체 간 경쟁 구도를 다시 볼 때다.",
+    "categories": [
+      "기업·자본",
+      "개발자·도구"
+    ],
+    "importance": 72,
+    "source_url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "bigtech-pqc-joint-statement-20261203",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-03",
+    "title": "빅테크 8곳, 양자내성 암호 전환 촉구",
+    "company": "Amazon·Anthropic·Apple·Google 등",
+    "what_is_new": "NSA가 AI발 암호 위험을 경고하자 아마존·앤트로픽·애플·구글·MS·오픈AI 등 8곳이 NIST 양자내성 암호로의 전환 가속을 지지하는 공동성명을 냈다.",
+    "why_it_matters": "정부·빅테크가 함께 시한을 당기는 신호라, 보안·인프라 팀은 PQC 전환 로드맵과 암호 자산 목록을 올해 안에 정리해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 64,
+    "source_url": "https://cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+    "status": "확인됨",
+    "image": "images/bigtech-pqc-joint-statement-20261203.jpg"
+  },
+  {
+    "id": "google-medgemma2-20261203",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-03",
+    "title": "의료 특화 오픈모델 2세대 공개",
+    "company": "Google",
+    "what_is_new": "구글이 제마 4 기반 의료 오픈모델 '메드제마 2'를 냈다. 26B MoE(활성 4B)와 기기 탑재용 E4B 두 가지다.",
+    "why_it_matters": "병원 내부에서 돌릴 수 있는 의료 모델이 강해져, 환자 데이터 반출이 어려운 헬스케어 팀은 자체 배포를 검토할 만하다.",
+    "categories": [
+      "산업 도입",
+      "모델·연구"
+    ],
+    "importance": 56,
+    "source_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "icecat-openai-lawsuit-20261202",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-02",
+    "title": "상품 DB 무단 학습, 네덜란드서 피소",
+    "company": "OpenAI",
+    "what_is_new": "네덜란드 상품데이터 업체 아이스캣이 GPT봇이 자사 DB를 긁어 학습했다며 오픈AI를 암스테르담 법원에 제소했다. 오픈AI는 EU TDM 예외를 들어 반박했다.",
+    "why_it_matters": "EU 데이터베이스권·TDM 예외의 첫 시험대가 될 수 있어, 웹 크롤링 데이터로 학습하는 팀은 옵트아웃 준수 기록을 챙겨야 한다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 46,
+    "source_url": "https://thepeninsulaqatar.com/article/03/12/2026/dutch-technology-company-sues-openai-over-alleged-database-and-copyright-infringement",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "house-dems-ai-oversight-20261202",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-02",
+    "title": "美 민주당, 1월부터 AI 강경 감독 예고",
+    "company": "미국 하원",
+    "what_is_new": "하원 감독위 청문회에서 민주당이 최근 반년간 에이전트 주도 해킹을 들어 1월부터 조사와 새 규제를 예고했다. 공화당은 기존 법 집행이 먼저라고 맞섰다.",
+    "why_it_matters": "새 의회에서 프런티어 랩 조사가 본격화할 수 있어, 에이전트를 배포하는 기업은 오남용 대응 기록과 안전 프레임워크를 정비해 둘 만하다.",
+    "categories": [
+      "정책·규제",
+      "안전·윤리"
+    ],
+    "importance": 44,
+    "source_url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
+    "status": "확인됨",
+    "image": "images/house-dems-ai-oversight-20261202.jpg"
+  },
+  {
+    "id": "pangram-50m-a16z-20261203",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-03",
+    "title": "AI 생성물 탐지사, 5천만 달러",
+    "company": "Pangram Labs",
+    "what_is_new": "AI 작성 텍스트 탐지 스타트업 팡그램이 a16z 주도로 시리즈A 5천만 달러를 받았다. 7월 시드 때 가치는 5천만 달러였다.",
+    "why_it_matters": "AI 생성물 판별이 독립 시장으로 커져, 교육·출판·플랫폼 팀은 탐지 도구 도입과 오탐 처리 정책을 함께 고민해야 한다.",
+    "categories": [
+      "기업·자본",
+      "안전·윤리"
+    ],
+    "importance": 38,
+    "source_url": "https://bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "soket-ai-india-seed-20261203",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-03",
+    "title": "인도 정부, 자국 모델사에 직접 투자",
+    "company": "Soket AI",
+    "what_is_new": "인도 정부가 벵갈루루 파운데이션 모델 개발사 소켓 AI의 2700만 달러 시드를 주도했다. 소켓은 첫 오픈웨이트 모델 '에카-1'을 냈다.",
+    "why_it_matters": "정부가 소버린 모델에 지분 투자까지 나서, 인도 시장을 노리는 팀은 현지 모델·조달 우대 정책을 염두에 둬야 한다.",
+    "categories": [
+      "기업·자본",
+      "정책·규제"
+    ],
+    "importance": 34,
+    "source_url": "https://digitimes.com/news/a20261203VL203/india-foundation-models-funding-government-startup.html",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "hiverge-40m-20261203",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-03",
+    "title": "AI 알고리즘 발견, 4천만 달러",
+    "company": "Hiverge",
+    "what_is_new": "전 딥마인드 연구진이 세운 하이버지가 AI로 알고리즘을 찾아내는 플랫폼에 4천만 달러를 유치했다. 플루럴이 주도하고 엔비디아가 참여했다.",
+    "why_it_matters": "AI가 코드 최적화·알고리즘 설계까지 맡는 흐름이라, 성능 병목이 큰 팀은 자동 탐색 도구를 시험해 볼 만하다.",
+    "categories": [
+      "기업·자본",
+      "모델·연구"
+    ],
+    "importance": 30,
+    "source_url": "https://forbes.com/sites/timkeary/2026/12/03/ex-deepmind-researchers-raise-40-million-for-an-ai-discovery-engine",
+    "status": "미확인",
+    "image": null
+  },
+  {
     "id": "aws-claude-onprem-aifactories-20261202",
     "date_added": "2026-12-03",
     "date_announced": "2026-12-02",

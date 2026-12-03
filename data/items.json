@@ -1,5 +1,109 @@
 [
   {
+    "id": "openai-chatgpt-dots-plus-20261202",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-02",
+    "title": "대신 장보고 결제하는 비서",
+    "company": "OpenAI",
+    "product": "ChatGPT dots Plus 확대 + ChatGPT Wallet",
+    "price": "월 20달러(Plus)",
+    "availability": "출시",
+    "what_is_new": "늘 켜져 있는 AI 비서를 월 20달러 요금제에도 열었어요. 미국에선 내 카드로 승인 후 대신 결제까지 해요.",
+    "categories": [
+      "쇼핑·결제"
+    ],
+    "idea": "AI 비서가 바로 주문할 수 있는 결제창 만들기",
+    "novelty": 3,
+    "popularity": 72,
+    "source_url": "https://thenextweb.com/news/openai-dots-chatgpt-plus-worldwide-europe-wallet",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "anthropic-claude-apple-watch-20261201",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-01",
+    "title": "손목에 말 거는 AI 비서",
+    "company": "Anthropic",
+    "product": "Claude for Apple Watch",
+    "price": "무료(유료 요금제 포함)",
+    "availability": "출시",
+    "what_is_new": "애플워치에서 Claude와 목소리로 바로 대화해요. 폰 없이도 일정·위치를 보고 답해요.",
+    "categories": [
+      "웨어러블·안경",
+      "새 입력 방식"
+    ],
+    "idea": "손목에서 말로 묻는 매장 안내 넣기",
+    "novelty": 2,
+    "popularity": 72,
+    "source_url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
+    "status": "확인됨",
+    "image": "images/anthropic-claude-apple-watch-20261201.jpg"
+  },
+  {
+    "id": "instagram-ai-realistic-content-rule-20261202",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-02",
+    "title": "표시 없는 AI 영상 추천 제외",
+    "company": "Instagram",
+    "product": "실사형 AI 콘텐츠 미표시 추천 제외",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "진짜처럼 보이는 AI 게시물에 표시가 없으면 추천에서 빠져요. 올리기 전에 AI 흔적이 보이면 알려 줘요.",
+    "categories": [
+      "SNS 트렌드",
+      "참고(규제)"
+    ],
+    "idea": "AI로 만든 광고 영상에 표시 꼭 넣기",
+    "novelty": 2,
+    "popularity": 66,
+    "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "google-pixel-watch-create-my-widget-20261201",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-12-01",
+    "title": "말하면 위젯 만드는 시계",
+    "company": "Google",
+    "product": "Pixel Watch Create My Widget (Wear OS 7.1)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "원하는 시계 위젯을 글로 설명하면 AI가 바로 만들어 줘요. 폰을 풀면 시계도 같이 풀려요.",
+    "categories": [
+      "웨어러블·안경",
+      "새 입력 방식"
+    ],
+    "idea": "고객이 말로 꾸미는 맞춤 화면 만들기",
+    "novelty": 3,
+    "popularity": 52,
+    "source_url": "https://www.androidauthority.com/pixel-watch-wear-os-december-update-3741936/",
+    "status": "확인됨",
+    "image": "images/google-pixel-watch-create-my-widget-20261201.jpg"
+  },
+  {
+    "id": "youtube-ask-youtube-live-20261130",
+    "date_added": "2026-12-04",
+    "date_announced": "2026-11-30",
+    "title": "늦게 와도 묻는 라이브 요약",
+    "company": "YouTube",
+    "product": "Ask YouTube 라이브 스트림 확대",
+    "price": "무료",
+    "availability": "출시",
+    "what_is_new": "라이브 중간에 들어와도 AI에게 물으면 지금까지 내용을 알려 줘요. 방송을 멈추거나 채팅할 필요가 없어요.",
+    "categories": [
+      "SNS 트렌드",
+      "콘텐츠 제작"
+    ],
+    "idea": "라이브 쇼핑에 지금까지 요약 버튼 넣기",
+    "novelty": 3,
+    "popularity": 45,
+    "source_url": "https://www.etvbharat.com/en/technology/youtube-ask-youtube-feature-how-to-use-google-gemini-neal-mohan-enn26120104450",
+    "status": "확인됨",
+    "image": false
+  },
+  {
     "id": "google-gboard-sign-to-text-20261201",
     "date_added": "2026-12-03",
     "date_announced": "2026-12-01",
