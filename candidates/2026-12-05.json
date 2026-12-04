@@ -1,0 +1,53 @@
+[
+  {
+    "id": "google-pillowfort-20261203",
+    "date_announced": "2026-12-03",
+    "title": "그림으로 게임 만드는 캔버스",
+    "company": "Google",
+    "product": "Pillowfort (Google Labs)",
+    "price": "무료(미리보기)",
+    "availability": "출시",
+    "what_is_new": "말이나 손 그림만으로 2D·3D 게임을 만들어요. 멈춘 화면에 표시하면 그 부분만 고쳐요.",
+    "categories": ["콘텐츠 제작"],
+    "idea": "고객이 그린 그림으로 매장 미니게임 만들기",
+    "novelty": 4,
+    "popularity": 62,
+    "source_url": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/",
+    "status": "확인됨",
+    "evidence": "SiliconANGLE 2026-12-03·The Verge·TechRepublic·Betanews: Google Labs 실험 출시, labs.google/pillowfort, 7개국 18세 이상 무료 미리보기, 프롬프트·스케치로 게임 생성·리믹스·ZIP 내보내기"
+  },
+  {
+    "id": "amazon-ai-toy-preapproval-20261203",
+    "date_announced": "2026-12-03",
+    "title": "AI 장난감 판매 전 안전심사",
+    "company": "Amazon",
+    "product": "AI 아동 장난감 사전 승인제",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "14세 미만용 AI 장난감은 안전 심사를 통과해야 팔 수 있어요. 대화 필터와 부모 관리 기능이 필수예요.",
+    "categories": ["참고(규제)", "쇼핑·결제"],
+    "idea": "AI 굿즈에 보호자 설정 기능 꼭 넣기",
+    "novelty": 1,
+    "popularity": 64,
+    "source_url": "https://www.consumeraffairs.com/news/amazon-pulls-most-childrens-ai-toys-and-tightens-rules-for-sellers-120426.html",
+    "status": "확인됨",
+    "evidence": "Ars Technica·The Verge·ConsumerAffairs·Malwarebytes 2026-12-03~04: 14세 미만 생성형 AI 장난감 'enhanced safety listing compliance' 사전 승인 의무, 콘텐츠 필터·부모 통제·데이터 삭제 요구, 캘리포니아 16세 미만 판매 중단"
+  },
+  {
+    "id": "eu-nudifier-ban-20261202",
+    "date_announced": "2026-12-02",
+    "title": "합성 누드 AI 유럽서 금지",
+    "company": "EU",
+    "product": "AI Act 성적 딥페이크·누드 합성 도구 금지",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "동의 없이 사람을 벗긴 사진·영상을 만드는 AI가 금지됐어요. 만든 회사도 쓴 사람도 대상이에요.",
+    "categories": ["참고(규제)", "콘텐츠 제작"],
+    "idea": "사진 합성 기능에 본인 동의 확인 넣기",
+    "novelty": 1,
+    "popularity": 72,
+    "source_url": "https://france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes",
+    "status": "확인됨",
+    "evidence": "France 24 2026-12-03·SRF·EU Perspectives·X 트렌딩: 개정 AI Act의 누드 합성·성적 딥페이크 금지 2026-12-02 발효, 최대 3,500만 유로/매출 7% 과징금, 앱스토어·Meta에 DSA 정보 요청"
+  }
+]
