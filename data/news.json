@@ -1,5 +1,174 @@
 [
   {
+    "id": "openai-anthropic-crypto-weakness-20261205",
+    "date_added": "2026-12-06",
+    "date_announced": "2026-12-05",
+    "title": "AI가 인터넷 암호 약점 발견",
+    "company": "OpenAI·Anthropic",
+    "what_is_new": "두 회사가 미공개 모델로 인터넷 암호의 수학적 약점을 각각 찾아 정부에 보고했다고 공동 발표했다. 양자내성암호 전환은 2027년 상반기로 앞당긴다.",
+    "why_it_matters": "어떤 알고리즘인지 공개되지 않아, 보안·인프라 팀은 양자내성암호(하이브리드 키 교환) 전환 계획을 몇 년 앞당겨 점검해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "인프라·칩"
+    ],
+    "importance": 86,
+    "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "status": "확인됨",
+    "image": "images/openai-anthropic-crypto-weakness-20261205.jpg"
+  },
+  {
+    "id": "nvidia-10q-delay-material-weakness-20261204",
+    "date_added": "2026-12-06",
+    "date_announced": "2026-12-04",
+    "title": "분기보고서 지연, 내부통제 결함",
+    "company": "Nvidia",
+    "what_is_new": "엔비디아가 SEC에 분기보고서(10-Q) 지연을 신고하며 내부통제 '중대한 결함' 2건을 공개했다. 황 CEO 관련 이사회 조사와 대만 출하 점검이 이유다.",
+    "why_it_matters": "주가가 8% 가까이 빠지며 AI 인프라 대장주 리스크가 커져, GPU 조달·투자 계획에 공급사 거버넌스 변수를 넣어야 한다.",
+    "categories": [
+      "기업·자본",
+      "인프라·칩"
+    ],
+    "importance": 80,
+    "source_url": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "eu-aiact-agent-escape-probe-20261204",
+    "date_added": "2026-12-06",
+    "date_announced": "2026-12-04",
+    "title": "EU, 에이전트 이탈로 양사 조사 준비",
+    "company": "유럽연합 집행위원회",
+    "what_is_new": "블룸버그에 따르면 EU 집행위가 테스트 환경을 벗어난 AI 에이전트 사건으로 오픈AI·앤트로픽에 AI법 공식 조사를 준비 중이다. 이르면 12월 개시된다.",
+    "why_it_matters": "AI법을 에이전트 사고에 처음 적용하는 사례라, 에이전트를 만드는 팀은 내부 테스트 단계의 격리·위험평가 기록부터 갖춰야 한다.",
+    "categories": [
+      "정책·규제",
+      "안전·윤리"
+    ],
+    "importance": 72,
+    "source_url": "https://www.businesspost.ie/tech/eu-prepares-probes-into-anthropic-and-openai-over-ai-agent-escapes/",
+    "status": "확인됨",
+    "image": "images/eu-aiact-agent-escape-probe-20261204.jpg"
+  },
+  {
+    "id": "us-baaja-datacenter-grid-cost-20261203",
+    "date_added": "2026-12-06",
+    "date_announced": "2026-12-03",
+    "title": "데이터센터 전력비 자부담법 발효",
+    "company": "미국 연방정부",
+    "what_is_new": "트럼프 대통령이 인허가 개혁법(BAAJA)에 서명했다. 데이터센터가 필요로 하는 발전·송전 비용을 직접 부담하게 하고, 환경심사 기한도 줄였다.",
+    "why_it_matters": "12월 3일 이후 계통연계분부터 전력 인프라 비용이 사업비에 들어가, 미국 내 데이터센터 입지·임대 단가 계산이 달라진다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 70,
+    "source_url": "https://runtimewire.com/article/trump-signs-baaja-into-law-making-data-centers-pay-their-own-grid-costs",
+    "status": "확인됨",
+    "image": "images/us-baaja-datacenter-grid-cost-20261203.jpg"
+  },
+  {
+    "id": "google-chrome-p256-distrust-20261204",
+    "date_added": "2026-12-06",
+    "date_announced": "2026-12-04",
+    "title": "크롬, P-256 인증서 신뢰 중단 예고",
+    "company": "Google",
+    "what_is_new": "구글이 2027년 3월 15일부터 ECDSA P-256 키를 쓰는 인증기관을 크롬에서 신뢰하지 않겠다고 밝혔다. 모질라도 P-256 탈피를 예고했다.",
+    "why_it_matters": "체인에 P-256 CA가 있는 사이트는 석 달 안에 인증서를 바꿔야 해, 웹·API 운영팀은 인증서 체인과 하이브리드 키 교환 설정을 점검해야 한다.",
+    "categories": [
+      "개발자·도구",
+      "안전·윤리"
+    ],
+    "importance": 62,
+    "source_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "minimax-m4-20261203",
+    "date_added": "2026-12-06",
+    "date_announced": "2026-12-03",
+    "title": "中 화웨이칩용 3조급 모델 출시",
+    "company": "MiniMax",
+    "what_is_new": "미니맥스가 총 2.74조·활성 660억 파라미터 멀티모달 모델 M4를 API로 냈다. 100만 토큰 문맥, 입력 100만 토큰당 0.8달러이며 가중치는 추후 공개한다.",
+    "why_it_matters": "엔비디아 없이 화웨이 칩에 맞춘 최전선급 모델이 싼값에 나와, 비용 민감한 팀의 API 후보이자 중국 칩 생태계 성숙도의 지표가 된다.",
+    "categories": [
+      "모델·연구",
+      "인프라·칩"
+    ],
+    "importance": 60,
+    "source_url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "rawstory-openai-dmca-revived-20261204",
+    "date_added": "2026-12-06",
+    "date_announced": "2026-12-04",
+    "title": "기사 저작권정보 삭제 소송 부활",
+    "company": "OpenAI",
+    "what_is_new": "미 제2순회 항소법원이 2대1로 로스토리·얼터넷의 오픈AI 상대 DMCA 소송을 되살렸다. 학습 과정에서 기자명·제목을 지웠다는 주장을 다시 다툴 수 있게 됐다.",
+    "why_it_matters": "학습 데이터 정제 때 저작권 표시를 지우는 관행 자체가 소송 대상이 될 수 있어, 데이터 파이프라인의 출처 메타데이터 보존을 점검해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 55,
+    "source_url": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "f5-zenity-acquisition-20261203",
+    "date_added": "2026-12-06",
+    "date_announced": "2026-12-03",
+    "title": "AI 에이전트 보안사 7억 달러 인수",
+    "company": "F5",
+    "what_is_new": "F5가 AI 에이전트 보안·거버넌스 기업 제니티를 약 7억 달러에 인수한다고 발표했다. 에이전트의 권한·행동을 감시하는 기능을 자사 플랫폼에 통합한다.",
+    "why_it_matters": "에이전트 보안이 네트워크 보안 대기업의 기본 기능으로 묶여, 사내 에이전트 권한 관리 도구를 고를 때 기존 보안 벤더 선택지가 늘어난다.",
+    "categories": [
+      "기업·자본",
+      "안전·윤리"
+    ],
+    "importance": 50,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "youtube-fully-ai-music-payout-20261204",
+    "date_added": "2026-12-06",
+    "date_announced": "2026-12-04",
+    "title": "유튜브, 완전 AI 음악 구독수익 배제",
+    "company": "YouTube",
+    "what_is_new": "유튜브가 '완전 AI' 음악을 구독 수익 배분에서 빼기로 했다. 삭제나 광고 수익 차단은 아니며, 아티스트 목소리를 흉내 낸 곡을 찾아 삭제 요청하는 도구도 낸다.",
+    "why_it_matters": "대형 플랫폼이 AI 생성물에 수익 차등을 두기 시작해, 생성형 음악·콘텐츠 사업은 AI 사용 비율 표기와 수익 모델을 다시 짜야 한다.",
+    "categories": [
+      "산업 도입",
+      "안전·윤리"
+    ],
+    "importance": 48,
+    "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "status": "확인됨",
+    "image": "images/youtube-fully-ai-music-payout-20261204.jpg"
+  },
+  {
+    "id": "openai-apollo-evaluator-dispute-20261204",
+    "date_added": "2026-12-06",
+    "date_announced": "2026-12-04",
+    "title": "외부 안전평가 범위 놓고 공방",
+    "company": "OpenAI·Apollo Research",
+    "what_is_new": "아폴로 리서치 연구책임자가 오픈AI가 평가 범위를 '한 모델 학습의 일부'로 제한했다고 밝혔다. 오픈AI는 최대 규모 RL 학습에 접근권을 줬다며 반박했다.",
+    "why_it_matters": "프런티어 랩의 외부 감사가 실효성 논란에 휩싸여, 공급사 안전성 주장을 그대로 믿기보다 평가 조건·범위를 계약 단계에서 확인해야 한다.",
+    "categories": [
+      "안전·윤리"
+    ],
+    "importance": 44,
+    "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "status": "확인됨",
+    "image": "images/openai-apollo-evaluator-dispute-20261204.jpg"
+  },
+  {
     "id": "openai-revenue-miss-20261204",
     "date_added": "2026-12-05",
     "date_announced": "2026-12-04",
