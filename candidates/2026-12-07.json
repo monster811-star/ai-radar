@@ -1,0 +1,36 @@
+[
+  {
+    "id": "tulsee-toat-20261205",
+    "date_announced": "2026-12-05",
+    "title": "내 폰 대신 앱을 쓰는 AI 비서",
+    "company": "Tulsee Corp.",
+    "product": "Toat",
+    "price": "무료",
+    "availability": "출시",
+    "what_is_new": "AI가 클라우드 속 자기 폰에서 앱을 켜고 대신 주문·예약해요. 비밀번호는 내가 직접 넣어요.",
+    "categories": ["쇼핑·결제", "새 입력 방식"],
+    "idea": "매장 앱을 AI 비서가 쓰기 쉽게 만들기",
+    "novelty": 4,
+    "popularity": 22,
+    "source_url": "https://www.producthunt.com/products/toat",
+    "status": "확인됨",
+    "evidence": "Product Hunt 2026-12-05 출시(일간 5위, 133표), toat.bot: 'Your agent, with a smartphone', 사용자별 클라우드 안드로이드 폰에서 앱 조작·가격 비교·재주문·예약, 비밀번호·카드 입력은 사용자에게 화면 넘김, iOS·웹 무료(미국·인도, 18+), 제한 베타. 주요 매체 보도 없음"
+  },
+  {
+    "id": "youtube-ai-music-payout-rule-20261204",
+    "date_announced": "2026-12-04",
+    "title": "AI로만 만든 노래 수익 제외",
+    "company": "YouTube",
+    "product": "완전 AI 음악 구독 수익 제외 + 노래 목소리 도용 감지",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "AI로만 만든 노래는 구독료 수익을 못 받아요. 가수 목소리를 흉내 낸 곡도 찾아 알려줘요.",
+    "categories": ["SNS 트렌드", "참고(규제)"],
+    "idea": "매장 음악에 사람이 만든 곡 표시 넣기",
+    "novelty": 3,
+    "popularity": 72,
+    "source_url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+    "status": "확인됨",
+    "evidence": "YouTube 공식 블로그 'How we're protecting and rewarding artists as AI changes music' + Axios 2026-12-04·Digital Music News 12-04·TechCrunch 12-05·Hollywood Reporter: 완전 AI 트랙을 구독 수익 배분에서 제외 적용 중, AI 보조 작업은 유지, 참여 아티스트 대상 노래 목소리 유사도 감지 도구 추가"
+  }
+]

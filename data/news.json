@@ -1,5 +1,156 @@
 [
   {
+    "id": "nsa-frontier-model-review-20261206",
+    "date_added": "2026-12-07",
+    "date_announced": "2026-12-06",
+    "title": "NSA, 미공개 모델 비밀 심사",
+    "company": "미국 NSA",
+    "what_is_new": "악시오스에 따르면 NSA가 출시 전 프런티어 모델을 몰래 심사해 일부 출시를 늦추거나 막았다. 랩들은 암호 해독 능력이 빨리 는다고 보고했다.",
+    "why_it_matters": "공식 규제 밖의 정부 심사가 미국 랩의 출시 일정을 좌우하고 있어, 신모델 도입 계획을 짤 때 출시 지연 가능성을 여유분으로 둬야 한다.",
+    "categories": [
+      "정책·규제",
+      "안전·윤리"
+    ],
+    "importance": 82,
+    "source_url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios",
+    "status": "확인됨",
+    "image": "images/nsa-frontier-model-review-20261206.jpg"
+  },
+  {
+    "id": "doj-blanche-nvidia-no-crime-20261206",
+    "date_added": "2026-12-07",
+    "date_announced": "2026-12-06",
+    "title": "법무장관 \"엔비디아 범죄 증거 없어\"",
+    "company": "미국 법무부",
+    "what_is_new": "토드 블랜치 법무장관이 NBC에 나와 엔비디아나 황 CEO가 형법을 어겼다는 증거는 없다고 말했다. 칩 밀반출 관련 수사는 중개 업체 등을 상대로 계속된다.",
+    "why_it_matters": "형사 리스크가 엔비디아 본사보다 유통 경로 쪽으로 좁혀지는 만큼, GPU를 조달할 때는 재판매사·서버 유통사 실사가 더 중요해진다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 66,
+    "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "status": "확인됨",
+    "image": "images/doj-blanche-nvidia-no-crime-20261206.jpg"
+  },
+  {
+    "id": "anthropic-metr-redaction-uk-20261205",
+    "date_added": "2026-12-07",
+    "date_announced": "2026-12-05",
+    "title": "의회에 METR 원본 제출 거부",
+    "company": "Anthropic",
+    "what_is_new": "앤트로픽이 영업비밀을 이유로 영국 의회 위원회에 METR 평가 보고서 원본(가림 없는 판) 제출을 거절했다. 모델 개선 속도가 '약 2배'라는 결론 자체는 인정했다.",
+    "why_it_matters": "외부 안전평가를 규제기관에도 가려서 내는 선례가 생겨, 평가 결과 공개 요구가 입법이나 공공조달 조건으로 번질 수 있다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 60,
+    "source_url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "foxconn-nov-revenue-ai-20261205",
+    "date_added": "2026-12-07",
+    "date_announced": "2026-12-05",
+    "title": "AI 서버로 11월 매출 49% 급증",
+    "company": "Foxconn(홍하이)",
+    "what_is_new": "폭스콘 11월 매출이 1조2,608억 대만달러(약 380억 달러)로 1년 전보다 49% 늘어 11월 기준 최대를 기록했다. AI 서버 선주문이 성장을 이끌었다.",
+    "why_it_matters": "AI 서버 조립 물량이 계속 급증하고 있어, 엔비디아 주가 급락과 달리 실제 하드웨어 수요는 아직 꺾이지 않았다고 봐야 한다.",
+    "categories": [
+      "인프라·칩",
+      "기업·자본"
+    ],
+    "importance": 58,
+    "source_url": "https://stockanalysis.com/news/foxconn-november-2026-sales-ai-demand/",
+    "status": "확인됨",
+    "image": "images/foxconn-nov-revenue-ai-20261205.jpg"
+  },
+  {
+    "id": "amazon-far1-robotics-20261205",
+    "date_added": "2026-12-07",
+    "date_announced": "2026-12-05",
+    "title": "창고 로봇 500대 돌리는 모델",
+    "company": "Amazon",
+    "what_is_new": "아마존이 620억 파라미터 로봇 기반모델 FAR-1을 공개했다. 이미 물류창고 로봇 약 500대에서 쓰이고 있으며 2027년에 10배로 늘린다.",
+    "why_it_matters": "로봇 기반모델이 연구 단계를 넘어 물류 현장에서 돌기 시작해, 물류·제조 자동화 팀은 범용 로봇 모델 도입 시점을 앞당겨 검토할 만하다.",
+    "categories": [
+      "모델·연구",
+      "산업 도입"
+    ],
+    "importance": 58,
+    "source_url": "https://theaiinsider.tech/2026/12/05/amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "google-antigravity-5m-quota-reset-20261205",
+    "date_added": "2026-12-07",
+    "date_announced": "2026-12-05",
+    "title": "AI 코딩툴 주간 500만, 한도 초기화",
+    "company": "Google",
+    "what_is_new": "구글 딥마인드가 코딩 도구 안티그래비티의 주간 사용자가 500만 명이라며 전체 제미나이 사용 한도를 초기화했다. 12월 1일 유료 한도를 약 40% 줄여 반발을 산 직후다.",
+    "why_it_matters": "주간 상한 구조는 그대로라서, 팀이 AI 코딩 도구를 쓸 때는 공급사의 사용량 한도 변경을 비용·일정 리스크로 관리해야 한다.",
+    "categories": [
+      "개발자·도구"
+    ],
+    "importance": 52,
+    "source_url": "https://startupfortune.com/google-says-antigravity-has-5-million-weekly-users-and-resets-gemini-quotas/",
+    "status": "확인됨",
+    "image": "images/google-antigravity-5m-quota-reset-20261205.jpg"
+  },
+  {
+    "id": "moorethreads-20k-gpu-cluster-20261206",
+    "date_added": "2026-12-07",
+    "date_announced": "2026-12-06",
+    "title": "中 국산 GPU 2만 장 클러스터 가동",
+    "company": "Moore Threads",
+    "what_is_new": "무어스레드가 MTT S5000 GPU 2만 장을 단일 AI 클러스터에 처음 납품했고, 고객사가 가동을 시작했다. 회사 역대 최대 규모의 단일 클러스터다.",
+    "why_it_matters": "중국 국산 GPU로 대규모 학습 클러스터가 실제로 돌기 시작해, 대중 수출규제의 효과와 중국 모델 경쟁력 전망을 다시 따져봐야 한다.",
+    "categories": [
+      "인프라·칩"
+    ],
+    "importance": 50,
+    "source_url": "https://www.kucoin.com/news/flash/moore-threads-completes-20-000-gpu-cluster-delivery-for-ai-training",
+    "status": "미확인",
+    "image": false
+  },
+  {
+    "id": "anything-app-builder-shutdown-20261206",
+    "date_added": "2026-12-07",
+    "date_announced": "2026-12-06",
+    "title": "바이브코딩 앱빌더, 1년 만에 폐업",
+    "company": "Anything",
+    "what_is_new": "1억 달러 가치를 인정받았던 애니싱이 앱 빌더를 닫는다. 12월 11일 편집기를 끄고 1월 4일 호스팅을 중단하며, 3월 4일이 지나면 데이터를 지운다.",
+    "why_it_matters": "소형 AI 코딩 플랫폼이 빠르게 정리되고 있어, 이런 도구로 서비스를 만든다면 코드 내보내기와 이전 경로부터 확인해 둬야 한다.",
+    "categories": [
+      "개발자·도구",
+      "기업·자본"
+    ],
+    "importance": 46,
+    "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "status": "확인됨",
+    "image": "images/anything-app-builder-shutdown-20261206.jpg"
+  },
+  {
+    "id": "apple-agent-app-store-20261206",
+    "date_added": "2026-12-07",
+    "date_announced": "2026-12-06",
+    "title": "애플, AI 에이전트 앱스토어 검토",
+    "company": "Apple",
+    "what_is_new": "블룸버그 마크 거먼에 따르면 애플이 AI 에이전트 전용 앱스토어를 내부에서 논의 중이다. 앱을 설치하면 해당 앱의 에이전트도 함께 깔리는 구조다.",
+    "why_it_matters": "iOS 유통 경로가 에이전트까지 넓어질 수 있어, 앱 개발사는 자사 앱의 에이전트 연동(앱 인텐트) 준비를 미리 점검할 만하다.",
+    "categories": [
+      "개발자·도구",
+      "기업·자본"
+    ],
+    "importance": 45,
+    "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+    "status": "미확인",
+    "image": null
+  },
+  {
     "id": "openai-anthropic-crypto-weakness-20261205",
     "date_added": "2026-12-06",
     "date_announced": "2026-12-05",
