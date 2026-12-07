@@ -1,5 +1,68 @@
 [
   {
+    "id": "spotify-wrapped-audio-twin-20261202",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-02",
+    "title": "음악 취향 쌍둥이 찾아주는 연말결산",
+    "company": "Spotify",
+    "product": "Wrapped 2026 Audio Twin",
+    "price": "무료",
+    "availability": "출시",
+    "what_is_new": "올해 들은 음악을 분석해 취향이 꼭 닮은 낯선 사람을 익명으로 짝지어 줘요. 그 사람의 노래도 추천해요.",
+    "categories": [
+      "SNS 트렌드",
+      "콘텐츠 제작"
+    ],
+    "idea": "취향이 닮은 고객끼리 이어주는 이벤트 만들기",
+    "novelty": 3,
+    "popularity": 88,
+    "source_url": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
+    "status": "확인됨",
+    "image": "images/spotify-wrapped-audio-twin-20261202.jpg"
+  },
+  {
+    "id": "meta-muse-eu-20261207",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-07",
+    "title": "할 일 대신하는 AI 비서, 유럽 출시",
+    "company": "Meta",
+    "product": "Muse (EU 출시)",
+    "price": "무료(사용량 제한, 유료 플랜 별도)",
+    "availability": "출시",
+    "what_is_new": "앱·웹·왓츠앱에서 일을 대신 처리하는 AI 비서가 EU 성인에게 열렸어요. 기본은 무료예요.",
+    "categories": [
+      "쇼핑·결제",
+      "SNS 트렌드"
+    ],
+    "idea": "유럽 고객이 AI 비서로 주문하는 창구 만들기",
+    "novelty": 2,
+    "popularity": 74,
+    "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/meta-brings-muse-ai-assistant-to-the-eu-upping-global-rivalry",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "tossplace-toss-kiosk-20261201",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-01",
+    "title": "얼굴로 결제하는 매장 키오스크",
+    "company": "Toss Place",
+    "product": "토스 키오스크 (페이스페이 일체형)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "얼굴 인식 카메라가 몸체에 들어 있어 화면 앞에 서면 얼굴만으로 결제돼요. 카페·식당부터 깔려요.",
+    "categories": [
+      "매장·리테일",
+      "쇼핑·결제"
+    ],
+    "idea": "매장 주문 화면에 얼굴 결제 넣기",
+    "novelty": 3,
+    "popularity": 42,
+    "source_url": "https://www.etnews.com/20261201000238",
+    "status": "확인됨",
+    "image": "images/tossplace-toss-kiosk-20261201.jpg"
+  },
+  {
     "id": "youtube-ai-music-payout-rule-20261204",
     "date_added": "2026-12-07",
     "date_announced": "2026-12-04",

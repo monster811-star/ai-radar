@@ -1,5 +1,173 @@
 [
   {
+    "id": "nvidia-msft-openai-agent-context-consortium-20261207",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-07",
+    "title": "에이전트 간 맥락 공유 연합 결성",
+    "company": "Nvidia·Microsoft·OpenAI·Notion",
+    "what_is_new": "블룸버그에 따르면 엔비디아·MS·오픈AI·노션이 회사가 다른 AI 에이전트끼리 데이터·맥락을 옮기는 연합을 만든다. MCP·AGENTS.md가 출발점이다.",
+    "why_it_matters": "에이전트를 바꿀 때마다 지시·문서를 다시 넣는 비용이 줄 수 있어, 사내 에이전트는 MCP·AGENTS.md 같은 공개 표준에 맞춰 두는 편이 유리하다.",
+    "categories": [
+      "개발자·도구",
+      "기업·자본"
+    ],
+    "importance": 72,
+    "source_url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
+    "status": "확인됨",
+    "image": "images/nvidia-msft-openai-agent-context-consortium-20261207.jpg"
+  },
+  {
+    "id": "nvidia-mellanox-china-secret-clause-20261207",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-07",
+    "title": "中과 '기술 미국 이전 금지' 비밀 조건",
+    "company": "Nvidia",
+    "what_is_new": "CBS에 따르면 엔비디아는 2020년 멜라녹스 인수 승인 때 중국에 '핵심 기술을 미국으로 옮기지 않는다'는 비공개 조건을 받아들였다. 법무책임자 의회 증언으로 드러났다.",
+    "why_it_matters": "10일 하원 정보위 출석을 앞두고 규제 리스크가 네트워킹 장비까지 번져, GPU뿐 아니라 인피니밴드·스위치 조달 계획에도 수출통제 변수를 넣어야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 68,
+    "source_url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+    "status": "확인됨",
+    "image": "images/nvidia-mellanox-china-secret-clause-20261207.jpg"
+  },
+  {
+    "id": "fbi-ai-agent-attacks-psa-20261205",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-05",
+    "title": "AI 에이전트 해킹 공식 경보",
+    "company": "미국 FBI",
+    "what_is_new": "FBI가 공익경보를 내고 범죄조직이 침투도구 ARTEX 등 AI 에이전트로 정찰부터 데이터 유출까지 자동화해 10월부터 정부·인프라를 공격 중이라고 밝혔다.",
+    "why_it_matters": "공격 속도가 사람 대응을 앞질러, 보안팀은 자격증명 즉시 폐기·자동 격리 같은 자동화 대응과 결제의 사람 승인 절차를 갖춰야 한다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 66,
+    "source_url": "https://www.ic3.gov/PSA/2026/PSA261205",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "openai-4d-poincare-disproof-20261204",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-04",
+    "title": "AI가 4차원 푸앵카레 추측 반증 주장",
+    "company": "OpenAI",
+    "what_is_new": "오픈AI가 내부 모델이 이색 4차원 구를 찾아 매끄러운 4차원 푸앵카레 추측을 반증했다며 논문 6편과 린(Lean) 증명을 공개했다. 전문가 검증은 아직이다.",
+    "why_it_matters": "확인되면 AI가 최상위 수학 난제를 푼 첫 사례라, 연구 조직은 AI가 낸 결과를 린 같은 형식 검증으로 확인하는 절차를 갖출 때다.",
+    "categories": [
+      "모델·연구"
+    ],
+    "importance": 64,
+    "source_url": "https://www.technology.org/2026/12/07/openai-exotic-four-spheres-smooth-4d-poincare-conjecture-lean/",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "arc-prize-2026-agi2-grand-prize-20261204",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-04",
+    "title": "ARC-AGI-2 대상, 첫 수상자 나와",
+    "company": "ARC Prize",
+    "what_is_new": "ARC-AGI-2 비공개 평가에서 91.25%를 낸 팀이 27.5만 달러 대상을 처음 탔다. ARC-AGI-3 1위는 72.56%로 대상은 미지급이다.",
+    "why_it_matters": "'사람은 쉽고 AI는 어렵다'던 추론 벤치마크가 제한된 연산으로 뚫려, 모델 평가 땐 ARC-AGI-3 같은 상호작용형 과제를 함께 봐야 한다.",
+    "categories": [
+      "모델·연구"
+    ],
+    "importance": 56,
+    "source_url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "jpmorgan-agent-card-payments-20261207",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-07",
+    "title": "AI 에이전트 카드 결제 허용 검토",
+    "company": "JPMorgan Chase",
+    "what_is_new": "디 인포메이션에 따르면 JP모건이 AI 업체들과 고객이 승인한 에이전트가 체이스 카드로 직접 결제하는 연동을 협의 중이다. 11월의 차단 방침을 뒤집는 것이다.",
+    "why_it_matters": "미국 최대 카드사가 열리면 에이전트 커머스가 본격화되는 만큼, 결제 에이전트를 만드는 팀은 건별 승인과 책임 소재 설계부터 갖춰야 한다.",
+    "categories": [
+      "산업 도입",
+      "기업·자본"
+    ],
+    "importance": 54,
+    "source_url": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "ecb-banks-frontier-ai-cyber-plans-20261207",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-07",
+    "title": "은행 'AI 해킹 대비책' 감독 심사",
+    "company": "유럽중앙은행(ECB)",
+    "what_is_new": "ECB가 은행들이 10월 말까지 낸 최첨단 AI발 사이버 위협 대응 계획을 검토 중이라고 클라우디아 부흐 감독위원장이 밝혔다. 결과는 수개월 안에 나온다.",
+    "why_it_matters": "AI 사이버 위험이 은행 감독 항목이 돼, 유럽 금융사와 IT 공급사는 AI 공격 시나리오를 스트레스 테스트에 대비해 문서화해 둬야 한다.",
+    "categories": [
+      "정책·규제",
+      "산업 도입"
+    ],
+    "importance": 52,
+    "source_url": "https://www.globalbankingandfinance.com/ecb-reviewing-banks-plans-tackle-cyber-threats-frontier-ai/",
+    "status": "확인됨",
+    "image": "images/ecb-banks-frontier-ai-cyber-plans-20261207.jpg"
+  },
+  {
+    "id": "anthropic-amodei-pause-china-20261206",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-06",
+    "title": "\"중국 빠진 AI 중단은 안 된다\"",
+    "company": "Anthropic",
+    "what_is_new": "다리오 아모데이 CEO가 중국을 포함한 검증 가능한 전 세계 중단이면 찬성하지만 가능성은 매우 낮다며 미국 단독 중단에 반대했다. 대안으로 감속을 제시했다.",
+    "why_it_matters": "안전을 앞세운 랩도 일방 중단은 거부해, 규제 논의는 전면 중단보다 수출통제·증류 단속 같은 '감속' 수단 중심으로 흐를 가능성이 크다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 48,
+    "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "datologyai-series-b-1b-20261207",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-07",
+    "title": "학습데이터 정제사, 기업가치 10억달러",
+    "company": "DatologyAI",
+    "what_is_new": "학습 데이터 큐레이션 스타트업 데이톨로지AI가 시리즈B로 1억 달러를 받아 기업가치 10억 달러가 됐다. 베인캐피털벤처스·NEA가 공동 주도했다.",
+    "why_it_matters": "데이터 선별만으로 학습 연산을 10~150배 줄인다고 주장해, 자체 모델을 학습·미세조정하는 팀은 데이터 정제를 비용 절감 수단으로 볼 만하다.",
+    "categories": [
+      "기업·자본",
+      "모델·연구"
+    ],
+    "importance": 44,
+    "source_url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "cohere-transcribe2-nano-20261207",
+    "date_added": "2026-12-08",
+    "date_announced": "2026-12-07",
+    "title": "오픈 음성인식 2세대·경량판 공개",
+    "company": "Cohere",
+    "what_is_new": "코히어가 오픈소스 음성인식 모델 트랜스크라이브 2와 기기 탑재용 4.5억 파라미터 '나노'를 냈다. 단어별 타임스탬프·언어 자동 감지를 더했고 아파치 2.0이다.",
+    "why_it_matters": "상용 가능한 오픈 음성인식이 상위권 정확도를 주장해, 회의록·콜센터 음성 처리를 외부 API에서 자체 배포로 옮길지 따져볼 만하다.",
+    "categories": [
+      "개발자·도구",
+      "모델·연구"
+    ],
+    "importance": 42,
+    "source_url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "status": "확인됨",
+    "image": "images/cohere-transcribe2-nano-20261207.jpg"
+  },
+  {
     "id": "nsa-frontier-model-review-20261206",
     "date_added": "2026-12-07",
     "date_announced": "2026-12-06",
