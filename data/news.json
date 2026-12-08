@@ -1,5 +1,157 @@
 [
   {
+    "id": "microsoft-smith-ai-safety-law-20261208",
+    "date_added": "2026-12-09",
+    "date_announced": "2026-12-08",
+    "title": "\"AI 안전법 내년 상반기에 만들라\"",
+    "company": "Microsoft",
+    "what_is_new": "브래드 스미스 MS 사장이 의회에 2027년 상반기 AI 안전법 처리를 요구했다. 위험 능력 법적 제한, 정부의 모델 출시 중단·연기 권한 등 5개안을 냈다.",
+    "why_it_matters": "빅테크가 '출시 중단 권한'까지 먼저 꺼내 규제 논의가 빨라질 수 있어, 프런티어 모델을 쓰는 기업은 출시 지연·정부 평가 시나리오를 계획에 넣어야 한다.",
+    "categories": [
+      "정책·규제",
+      "안전·윤리"
+    ],
+    "importance": 76,
+    "source_url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+    "status": "확인됨",
+    "image": "images/microsoft-smith-ai-safety-law-20261208.jpg"
+  },
+  {
+    "id": "anthropic-claude-crypto-breaking-ban-20261208",
+    "date_added": "2026-12-09",
+    "date_announced": "2026-12-08",
+    "title": "클로드로 암호 해독 연구 금지",
+    "company": "Anthropic",
+    "what_is_new": "앤트로픽이 이용정책을 바꿔 클로드로 실사용 암호를 깨는 새 방법을 연구하는 것을 막았다. 전 모델·사이버 검증 파트너에도 적용된다.",
+    "why_it_matters": "모델 능력이 암호 해독까지 닿자 사용 제한이 생긴 만큼, 보안 연구팀은 차단 범위를 확인하고 낡은 암호 교체 같은 허용 작업 위주로 워크플로를 짜야 한다.",
+    "categories": [
+      "안전·윤리",
+      "개발자·도구"
+    ],
+    "importance": 70,
+    "source_url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+    "status": "확인됨",
+    "image": "images/anthropic-claude-crypto-breaking-ban-20261208.jpg"
+  },
+  {
+    "id": "nyt-spacexai-grok-copyright-20261207",
+    "date_added": "2026-12-09",
+    "date_announced": "2026-12-07",
+    "title": "그록 학습에 기사 무단 사용 피소",
+    "company": "SpaceX AI",
+    "what_is_new": "뉴욕타임스가 그록이 기사 수백만 건을 허락 없이 학습하고 그대로 재현한다며 스페이스X AI 부문을 샌프란시스코 연방법원에 제소했다. 수십억 달러 배상을 요구한다.",
+    "why_it_matters": "오픈AI·MS에 이어 소송 전선이 넓어져, 뉴스 데이터를 학습·검색에 쓰는 팀은 라이선스 확보와 원문 재현 방지 장치를 점검해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "기업·자본"
+    ],
+    "importance": 64,
+    "source_url": "https://www.claimsjournal.com/news/national/2026/12/08/341704.htm",
+    "status": "확인됨",
+    "image": "images/nyt-spacexai-grok-copyright-20261207.jpg"
+  },
+  {
+    "id": "lambda-blackstone-coatue-pass-20261208",
+    "date_added": "2026-12-09",
+    "date_announced": "2026-12-08",
+    "title": "GPU 클라우드 상장 전 투자 무산",
+    "company": "Lambda",
+    "what_is_new": "디 인포메이션에 따르면 블랙스톤·코튜가 람다의 최대 40억 달러 상장 전 라운드 주도를 접었다. 수주잔고 500억 달러 중 350억이 앤트로픽 몫이다.",
+    "why_it_matters": "네오클라우드 자금줄이 조여 GPU 임대 가격·공급이 흔들릴 수 있어, 장기 계약 땐 공급사 재무 상태와 고객 집중도를 함께 봐야 한다.",
+    "categories": [
+      "기업·자본",
+      "인프라·칩"
+    ],
+    "importance": 60,
+    "source_url": "https://dealroom.co/news/180084-blackstone-and-coatue-walk-away-from-lambda-s-4b-pre-ipo-round/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "blue-origin-10b-orbital-datacenter-20261207",
+    "date_added": "2026-12-09",
+    "date_announced": "2026-12-07",
+    "title": "궤도 데이터센터에 100억 달러",
+    "company": "Blue Origin",
+    "what_is_new": "블루오리진이 첫 외부 투자로 100억 달러 이상을 기업가치 1400억 달러에 받았다. 오픈AI·엔비디아·아마존도 참여했고 우주 데이터센터 '선라이즈'에 쓴다.",
+    "why_it_matters": "AI 기업이 전력·부지 한계를 우주에서 풀려 직접 돈을 대기 시작해, 연산 조달 장기 계획에 궤도 데이터센터 경쟁(스페이스X 포함)을 변수로 넣을 만하다.",
+    "categories": [
+      "기업·자본",
+      "인프라·칩"
+    ],
+    "importance": 56,
+    "source_url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+    "status": "확인됨",
+    "image": "images/blue-origin-10b-orbital-datacenter-20261207.jpg"
+  },
+  {
+    "id": "nvidia-b300-sellers-us-only-20261208",
+    "date_added": "2026-12-09",
+    "date_announced": "2026-12-08",
+    "title": "B300 서버, 미국 고객 우선 판매",
+    "company": "Nvidia",
+    "what_is_new": "CNBC에 따르면 11월 원격접속 규제 뒤 엔비디아 칩 유통사들이 미국 구매자를 우선한다. B300 거래 5~10건은 '미국 내 출하'를 조건으로 달았다.",
+    "why_it_matters": "규정 준수 부담이 리셀러·네오클라우드로 내려와, 아시아 데이터센터에서 GPU를 빌리는 팀은 공급 축소와 고객 신원 확인 요구에 대비해야 한다.",
+    "categories": [
+      "인프라·칩",
+      "정책·규제"
+    ],
+    "importance": 50,
+    "source_url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+    "status": "확인됨",
+    "image": "images/nvidia-b300-sellers-us-only-20261208.jpg"
+  },
+  {
+    "id": "samsung-skhynix-tool-orders-20261208",
+    "date_added": "2026-12-09",
+    "date_announced": "2026-12-08",
+    "title": "메모리 양강, 장비 발주 앞당겨",
+    "company": "Samsung·SK hynix",
+    "what_is_new": "디지타임스에 따르면 삼성전자는 평택 P5 핵심 장비 반입을 약 두 달 당기고, SK하이닉스는 용인 1기 팹 장비 발주를 서두른다. AI 메모리 수요가 공급을 앞선 탓이다.",
+    "why_it_matters": "증설이 2027년에야 효과를 내 그 전까지 HBM·DRAM 가격 강세가 이어질 공산이 커, 서버·GPU 예산은 메모리 단가 인상을 반영해 잡아야 한다.",
+    "categories": [
+      "인프라·칩"
+    ],
+    "importance": 44,
+    "source_url": "https://www.digitimes.com/news/a20261208VL211/equipment-samsung-sk-hynix-fab-2027.html",
+    "status": "확인됨",
+    "image": "images/samsung-skhynix-tool-orders-20261208.jpg"
+  },
+  {
+    "id": "viktor-series-b-2b-20261207",
+    "date_added": "2026-12-09",
+    "date_announced": "2026-12-07",
+    "title": "'AI 직원' 에이전트, 20억 달러 가치",
+    "company": "Viktor",
+    "what_is_new": "슬랙·팀즈에서 일하는 AI 직원 에이전트를 만드는 폴란드 빅토르가 DST글로벌 주도로 1억 달러를 받아 기업가치 20억 달러가 됐다. 이용 기업은 8만 곳이 넘는다.",
+    "why_it_matters": "메신저 안에서 업무를 대신하는 에이전트에 큰돈이 몰려, 사내 협업툴에 붙는 에이전트의 권한·감사 기록 정책을 미리 정해 둘 때다.",
+    "categories": [
+      "기업·자본",
+      "산업 도입"
+    ],
+    "importance": 40,
+    "source_url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation",
+    "status": "확인됨",
+    "image": "images/viktor-series-b-2b-20261207.jpg"
+  },
+  {
+    "id": "concept-operator-seed-18m-20261208",
+    "date_added": "2026-12-09",
+    "date_announced": "2026-12-08",
+    "title": "'동료처럼 일하는' 에이전트 시드",
+    "company": "Concept",
+    "what_is_new": "컨셉트가 a16z 주도로 시드 1800만 달러를 받고 등장했다. 신입처럼 온보딩해 쓰는 업무 대체 에이전트 '오퍼레이터'를 초기 스타트업에 배포 중이다.",
+    "why_it_matters": "에이전트 경쟁이 성능에서 '팀에 녹아드는 소통'으로 옮겨가, 도입팀은 온보딩 문서·업무 맥락을 에이전트가 읽을 수 있게 정리해 둘 필요가 있다.",
+    "categories": [
+      "개발자·도구",
+      "기업·자본"
+    ],
+    "importance": 30,
+    "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "status": "확인됨",
+    "image": "images/concept-operator-seed-18m-20261208.jpg"
+  },
+  {
     "id": "nvidia-msft-openai-agent-context-consortium-20261207",
     "date_added": "2026-12-08",
     "date_announced": "2026-12-07",

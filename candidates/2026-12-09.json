@@ -1,0 +1,53 @@
+[
+  {
+    "id": "nothing-ear-note-launch-20261208",
+    "date_announced": "2026-12-08",
+    "title": "회의 녹음 이어폰, 199달러 확정",
+    "company": "Nothing",
+    "product": "Ear (note) 가격 공개·판매 일정",
+    "price": "$199 (출시 기념가, 정가 $249) · £179",
+    "availability": "사전예약",
+    "what_is_new": "케이스가 5m 떨어진 대화까지 녹음해 글로 옮겨요. 매달 300분 받아쓰기가 무료고 15일부터 팔아요.",
+    "categories": ["웨어러블·안경", "새 입력 방식"],
+    "idea": "매장 상담 내용을 이어폰으로 기록하기",
+    "novelty": 3,
+    "popularity": 80,
+    "source_url": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/",
+    "status": "확인됨",
+    "evidence": "Engadget·Android Authority·Notebookcheck 2026-12-08: Ear (note) 정식 공개, $199(정가 $249에서 출시 할인, 12개월 Unlimited 번들 포함)·£179, 매달 300분 무료 받아쓰기, 케이스 녹음 반경 16피트, 12-15부터 nothing.tech 초대형 대기 명단으로 판매. TechCrunch·The Verge도 같은 날 헤드라인 보도. 11-24 사전 공개 항목의 가격·판매 일정 공개라는 새 사건"
+  },
+  {
+    "id": "canva-cora-20261208",
+    "date_announced": "2026-12-08",
+    "title": "말 한마디로 디자인 다 만드는 비서",
+    "company": "Canva",
+    "product": "Cora",
+    "price": "무료(유료 플랜 별도)",
+    "availability": "출시",
+    "what_is_new": "아이디어 하나를 말하면 발표자료·웹페이지·SNS 글을 한 대화에서 다 만들어요. 무료 이용자도 써요.",
+    "categories": ["콘텐츠 제작"],
+    "idea": "신상품 소개 자료를 대화로 한번에 만들기",
+    "novelty": 3,
+    "popularity": 72,
+    "source_url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+    "status": "확인됨",
+    "evidence": "Canva 뉴스룸·공식 X 2026-12-08 'Meet Cora', TechCrunch 12-08 'Canva launches Cora', 9to5Mac 12-08, Computerworld·Forbes AU 보도: 기존 십여 개 전문 에이전트를 하나로 합친 창작 비서, 한 프롬프트로 발표자료·웹사이트·스프레드시트·SNS 게시물 생성, 무료 포함 전 세계 사용자에게 순차 배포"
+  },
+  {
+    "id": "central-skin-ai-20261202",
+    "date_announced": "2026-12-02",
+    "title": "피부 점수 매겨주는 매장 키오스크",
+    "company": "Central Department Store",
+    "product": "CENTRAL SKIN AI",
+    "price": "무료(매장 체험)",
+    "availability": "출시",
+    "what_is_new": "매장 태블릿으로 얼굴을 찍으면 피부 타입·나이·점수를 쉬운 말로 알려줘요. 추천의 10% 넘게 구매로 이어졌어요.",
+    "categories": ["매장·리테일", "패션·뷰티"],
+    "idea": "매장 상담대에 피부 진단 화면 넣기",
+    "novelty": 3,
+    "popularity": 22,
+    "source_url": "https://press.aboutamazon.com/aws/2026/12/central-department-store-reinvents-beauty-retail-with-ai-skin-analysis-on-aws",
+    "status": "확인됨",
+    "evidence": "AWS 미디어 알림 2026-12-02: 태국 센트럴 백화점이 Amazon Bedrock(Claude) 기반 매장 아이패드 키오스크 CENTRAL SKIN AI 공개, 사진으로 피부 타입·피부 나이·종합 점수와 6개 세부 점수 제공, 10월 29일 센트럴 칫롬 Beauty Galerie에서 시작해 추천의 10% 이상 구매 전환, 다른 매장·온라인 확대 예정. 첫 공개 발표일은 12-02, 보도는 AWS 자료 외 거의 없음"
+  }
+]
