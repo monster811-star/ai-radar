@@ -1,5 +1,127 @@
 [
   {
+    "id": "samsung-intelligent-eyewear-onsale-20261210",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-10",
+    "title": "보이는 걸 묻는 AI 안경, 오늘 판매",
+    "company": "Samsung",
+    "product": "Intelligent Eyewear (미국·한국 판매 시작)",
+    "price": "$395부터 (워비파커) · $449~$489 (젠틀몬스터)",
+    "availability": "출시",
+    "what_is_new": "화면 없는 AI 안경을 오늘부터 미국·한국에서 팔아요. 안경 브랜드 30가지 테에 담겼고 매장에서 써볼 수 있어요.",
+    "categories": [
+      "웨어러블·안경"
+    ],
+    "idea": "안경 매장에 AI 안경 체험대 넣기",
+    "novelty": 3,
+    "popularity": 86,
+    "source_url": "https://news.samsung.com/us/samsung-announces-december-10-u-s-release-for-intelligent-eyewear-bringing-a-smart-way-to-see-the-world/",
+    "status": "확인됨",
+    "image": "images/samsung-intelligent-eyewear-onsale-20261210.jpg"
+  },
+  {
+    "id": "roblox-build-us-20261208",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-08",
+    "title": "말로 게임 만드는 폰 앱",
+    "company": "Roblox",
+    "product": "Build (미국 출시)",
+    "price": "무료(고급 기능 유료 예정)",
+    "availability": "출시",
+    "what_is_new": "휴대폰에서 원하는 게임을 글로 적으면 바로 할 수 있는 게임이 돼요. 9세 이상 미국 이용자에게 풀려요.",
+    "categories": [
+      "콘텐츠 제작"
+    ],
+    "idea": "브랜드 체험 미니게임을 말로 만들기",
+    "novelty": 3,
+    "popularity": 68,
+    "source_url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "openai-chatgpt-popup-seongsu-20261207",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-07",
+    "title": "AI 비서 체험하는 성수 팝업",
+    "company": "OpenAI",
+    "product": "ChatGPT 팝업스토어 '닷생본부'",
+    "price": "무료(네이버 지도 예약)",
+    "availability": "공개만",
+    "what_is_new": "17~20일 성수동에서 AI 비서로 쇼핑·여행·일정을 직접 해보는 첫 팝업을 열어요. 국내 8개 회사 서비스를 써봐요.",
+    "categories": [
+      "매장·리테일",
+      "쇼핑·결제"
+    ],
+    "idea": "AI 비서로 장보기 체험하는 팝업 만들기",
+    "novelty": 3,
+    "popularity": 60,
+    "source_url": "https://koreatimes.co.kr/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "google-gemini-notebook-comics-20261208",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-08",
+    "title": "메모를 만화로 바꾸는 노트",
+    "company": "Google",
+    "product": "Gemini Notebook 만화(Comic) 만들기",
+    "price": "유료 구독자 먼저 (Pro·Ultra)",
+    "availability": "출시",
+    "what_is_new": "모아둔 메모와 자료를 그림 만화로 바꿔 이야기나 개념을 설명해줘요. 폰에서 한 장씩 넘겨 봐요.",
+    "categories": [
+      "콘텐츠 제작"
+    ],
+    "idea": "상품 설명서를 한 장짜리 만화로 만들기",
+    "novelty": 3,
+    "popularity": 55,
+    "source_url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/",
+    "status": "확인됨",
+    "image": "images/google-gemini-notebook-comics-20261208.jpg"
+  },
+  {
+    "id": "nori-supernori-20261208",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-08",
+    "title": "집안일 챙기는 가족 AI 비서",
+    "company": "Nori",
+    "product": "SuperNori",
+    "price": "연 $59.99 (부가 기능 월 $6.79 별도)",
+    "availability": "출시",
+    "what_is_new": "거실 가족 화면에서 식단을 짜고 장보기 목록을 보내고 전화까지 대신 걸어요. 결제는 허락을 받고 해요.",
+    "categories": [
+      "홈·로봇",
+      "쇼핑·결제"
+    ],
+    "idea": "가족 장보기 목록을 매장 앱과 잇기",
+    "novelty": 3,
+    "popularity": 42,
+    "source_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "status": "확인됨",
+    "image": "images/nori-supernori-20261208.jpg"
+  },
+  {
+    "id": "hyundai-hmall-ai-shopping-assistant-20261208",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-08",
+    "title": "방송 요약해주는 쇼핑 비서",
+    "company": "Hyundai Home Shopping",
+    "product": "현대H몰 AI 쇼핑 어시스턴트",
+    "price": "무료",
+    "availability": "출시",
+    "what_is_new": "상품 페이지에서 말로 물으면 비교·후기 요약을 해줘요. 홈쇼핑 방송의 시연 장면도 짧게 요약해 보여줘요.",
+    "categories": [
+      "쇼핑·결제"
+    ],
+    "idea": "라이브 방송 하이라이트를 AI로 요약해 넣기",
+    "novelty": 2,
+    "popularity": 33,
+    "source_url": "https://www.news1.kr/industry/distribution/6379198",
+    "status": "확인됨",
+    "image": false
+  },
+  {
     "id": "nothing-ear-note-launch-20261208",
     "date_added": "2026-12-09",
     "date_announced": "2026-12-08",

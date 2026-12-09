@@ -1,5 +1,175 @@
 [
   {
+    "id": "google-gemini-agent-multimodel-20261209",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-09",
+    "title": "업무 에이전트에 클로드·GPT 탑재",
+    "company": "Google",
+    "what_is_new": "구글이 기업용 제미나이 에이전트를 전 세계로 넓히고, 관리자가 클로드 오퍼스·소네트 5.5를 고를 수 있게 했다. 오픈AI 모델도 다음 주 프리뷰로 들어온다.",
+    "why_it_matters": "경쟁사 프런티어 모델을 한 업무 플랫폼에서 고르는 구도가 열려, 기업은 모델 단위 계약보다 에이전트 플랫폼 선택과 모델 라우팅 정책을 먼저 정해야 한다.",
+    "categories": [
+      "산업 도입",
+      "개발자·도구"
+    ],
+    "importance": 74,
+    "source_url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "us-megaspeed-indictment-20261208",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-08",
+    "title": "25억 달러 GPU 우회 수출 기소",
+    "company": "US DOJ",
+    "what_is_new": "미 검찰이 B200·H200 서버 약 25억 달러어치를 싱가포르 메가스피드에 우회 판매한 혐의로 3명을 기소했다.",
+    "why_it_matters": "칩 수출통제가 형사 사건으로 번져, GPU를 재판매·임대받는 기업은 최종 사용자 확인과 거래처 실사 기록을 갖춰 두지 않으면 공급 차질에 휘말릴 수 있다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 64,
+    "source_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "status": "확인됨",
+    "image": "images/us-megaspeed-indictment-20261208.jpg"
+  },
+  {
+    "id": "google-nano-banana3-20261208",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-08",
+    "title": "레이어로 편집하는 이미지 모델",
+    "company": "Google",
+    "what_is_new": "구글이 이미지 모델 나노 바나나 3를 내놨다. 배경·글자·그래픽을 편집 가능한 SVG 레이어로 나눠 주고, 가격은 1K 이미지당 0.034달러로 이전과 같다.",
+    "why_it_matters": "생성 이미지를 바로 디자인 파일로 쓸 수 있게 돼, 광고·상품 이미지 파이프라인을 만드는 팀은 후편집 단계를 줄이는 쪽으로 워크플로를 다시 짤 만하다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 62,
+    "source_url": "https://www.theneuron.ai/news/googles-nano-banana-3-is-built-for-real-design-work/",
+    "status": "확인됨",
+    "image": "images/google-nano-banana3-20261208.jpg"
+  },
+  {
+    "id": "ramp-citadel-token-spend-flat-20261209",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-09",
+    "title": "토큰 사용 89%↑, 지출은 제자리",
+    "company": "Ramp·Citadel Securities",
+    "what_is_new": "램프·시타델증권 분석 결과 7월 말 이후 기업 토큰 사용은 89% 늘었지만 단가가 47% 떨어져 총지출은 제자리였다.",
+    "why_it_matters": "가격 인하가 수요 증가를 상쇄해 AI 인프라 투자 논리가 흔들리고, 기업 70%가 1년 안에 여러 공급사를 쓰는 만큼 모델 교체가 쉬운 구조로 설계해 두는 게 유리하다.",
+    "categories": [
+      "기업·자본",
+      "개발자·도구"
+    ],
+    "importance": 60,
+    "source_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "status": "확인됨",
+    "image": "images/ramp-citadel-token-spend-flat-20261209.jpg"
+  },
+  {
+    "id": "exa-series-d-7b-20261209",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-09",
+    "title": "에이전트용 검색엔진 70억 달러",
+    "company": "Exa",
+    "what_is_new": "AI 에이전트 전용 검색엔진 엑사가 멘로벤처스 주도로 5억 달러를 받아 기업가치 70억 달러가 됐다. 7개월 만에 세 배 넘게 뛰었고 고객사는 7000곳이 넘는다.",
+    "why_it_matters": "에이전트가 사람보다 검색을 더 많이 하는 시대를 겨냥한 인프라에 돈이 몰려, 에이전트를 만드는 팀은 웹 검색 API 선택지와 비용을 다시 비교해 볼 때다.",
+    "categories": [
+      "기업·자본",
+      "개발자·도구"
+    ],
+    "importance": 58,
+    "source_url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
+    "status": "확인됨",
+    "image": "images/exa-series-d-7b-20261209.jpg"
+  },
+  {
+    "id": "uk-osa-ai-chatbots-consultation-20261208",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-08",
+    "title": "영국, 챗봇도 온라인안전법 적용",
+    "company": "UK DCMS",
+    "what_is_new": "영국 정부가 웹 검색 없이 답을 만드는 독립형 챗봇과 이미지·영상 생성 도구, 에이전트까지 온라인안전법에 넣는 방안을 내년 1월 26일까지 의견 수렴한다.",
+    "why_it_matters": "위반 시 전 세계 매출 10%까지 벌금이 걸려, 영국에 서비스하는 챗봇·생성 도구는 불법 콘텐츠 위험 평가와 차단 장치를 미리 문서화해야 한다.",
+    "categories": [
+      "정책·규제",
+      "안전·윤리"
+    ],
+    "importance": 56,
+    "source_url": "https://www.resultsense.com/news/2026-12-09-ai-chatbots-online-safety-act-consultation/",
+    "status": "확인됨",
+    "image": "images/uk-osa-ai-chatbots-consultation-20261208.jpg"
+  },
+  {
+    "id": "nhn-korea-ai-datacenter-breach-20261208",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-08",
+    "title": "국가 AI 데이터센터, 드라이버로 뚫려",
+    "company": "NHN Cloud",
+    "what_is_new": "NHN클라우드가 운영하는 광주 국가 AI 데이터센터가 해킹됐다. 업데이트 안 한 엔비디아 드라이버를 통해 하이퍼바이저까지 장악당했고 일부 데이터가 유출됐다.",
+    "why_it_matters": "GPU 클라우드의 약한 고리가 드라이버라는 게 드러나, GPU 서버를 운영하거나 빌려 쓰는 팀은 드라이버 패치 주기와 테넌트 격리 상태를 바로 점검해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "인프라·칩"
+    ],
+    "importance": 52,
+    "source_url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+    "status": "확인됨",
+    "image": "images/nhn-korea-ai-datacenter-breach-20261208.jpg"
+  },
+  {
+    "id": "meta-muse-ember-11-20261208",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-08",
+    "title": "초저가 모델 개선판, 환각은 늘어",
+    "company": "Meta",
+    "what_is_new": "메타 경량 모델 뮤즈 엠버 1.1이 30% 싸지고 지능지수가 5점 올랐다. 다만 환각률은 17.4%에서 24.2%로 높아졌다.",
+    "why_it_matters": "저가 모델 성능이 오르는 대신 사실 오류가 늘어, 대량 처리에 쓰려는 팀은 비용 이점만 보지 말고 사실 검증 단계를 붙여 평가해야 한다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 48,
+    "source_url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "alibaba-happywan-video-20261208",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-08",
+    "title": "한 번에 45초 영상 생성 모델",
+    "company": "Alibaba",
+    "what_is_new": "알리바바가 영상 모델 해피완을 냈다. 대사·음악까지 담은 45초 영상을 한 번에 만들고 참조 자료를 70개까지 받는다.",
+    "why_it_matters": "긴 컷과 인물 일관성이 한 모델로 풀려, 광고·콘텐츠 제작팀은 fal 등 API로 기존 영상 파이프라인과 품질·비용을 비교해 볼 만하다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 44,
+    "source_url": "https://technode.com/2026/12/08/alibaba-launches-happywan-video-model-with-45-second-generation-and-70-reference-inputs/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "mecka-series-c-126m-20261208",
+    "date_added": "2026-12-10",
+    "date_announced": "2026-12-08",
+    "title": "로봇 학습 데이터 회사 14억 달러",
+    "company": "Mecka",
+    "what_is_new": "사람 작업 영상을 로봇 학습용으로 파는 메카가 1억2600만 달러를 받아 14억 달러 가치가 됐다. 두 달 만의 후속 투자다.",
+    "why_it_matters": "로봇 모델 경쟁의 병목이 데이터로 옮겨가 데이터 공급사 몸값이 뛰고 있어, 피지컬 AI를 준비하는 팀은 학습 데이터 확보 비용과 조달 경로를 미리 따져야 한다.",
+    "categories": [
+      "기업·자본",
+      "모델·연구"
+    ],
+    "importance": 40,
+    "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "status": "확인됨",
+    "image": "images/mecka-series-c-126m-20261208.jpg"
+  },
+  {
     "id": "microsoft-smith-ai-safety-law-20261208",
     "date_added": "2026-12-09",
     "date_announced": "2026-12-08",
