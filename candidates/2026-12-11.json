@@ -1,0 +1,36 @@
+[
+  {
+    "id": "meta-muse-korea-20261210",
+    "date_announced": "2026-12-10",
+    "title": "앱 넘나들며 대신 사는 AI 비서",
+    "company": "Meta",
+    "product": "Muse (한국 출시)",
+    "price": "무료 (유료 플랜 별도, 국내 가격 미공개)",
+    "availability": "출시",
+    "what_is_new": "목표만 말하면 무신사·올리브영·요기요 같은 국내 앱에서 찾고 예약하고 사요. 결제처럼 중요한 일은 허락을 받아요.",
+    "categories": ["쇼핑·결제"],
+    "idea": "우리 몰을 AI 비서 연동 파트너로 넣기",
+    "novelty": 3,
+    "popularity": 60,
+    "source_url": "https://zdnet.co.kr/view/?no=20261210103449",
+    "status": "확인됨",
+    "evidence": "ZDNet Korea·머니투데이·바이라인네트워크·AI타임스·MTN·이투데이·서울경제·디지털데일리 2026-12-10: 메타가 개인 AI 에이전트 뮤즈를 10일 한국 정식 출시, 11번가·G마켓·무신사·29CM·CJ올리브영·CJ온스타일·요기요·쏘카·마이리얼트립·지니뮤직 연동, 구매 등은 사용자 승인. 12-07 EU 출시 사흘 뒤의 국내 출시라는 새 사건. 국내 주요 매체 10곳 가까이 보도, 해외 주요 매체 보도는 못 찾음, 헤럴드는 'Muse Korea' 검색 급상승 언급"
+  },
+  {
+    "id": "xiaomi-ai-glasses-pro-20261210",
+    "date_announced": "2026-12-10",
+    "title": "보는 곳을 알아채는 AI 안경",
+    "company": "Xiaomi",
+    "product": "AI Glasses Pro",
+    "price": "2,799위안 (약 $420)",
+    "availability": "출시",
+    "what_is_new": "눈이 향하는 곳을 읽어 그 물건에 대해 답해줘요. 4K 영상을 찍고 홍채로 결제도 해요.",
+    "categories": ["웨어러블·안경"],
+    "idea": "시선이 머문 상품을 안경으로 설명하기",
+    "novelty": 3,
+    "popularity": 52,
+    "source_url": "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/",
+    "status": "확인됨",
+    "evidence": "Gizmochina 2026-12-10, Gizbot·PhoneBunch·gagadget·vr.org 등: 샤오미 18 발표회(12-10)에서 AI Glasses Pro 중국 출시, 2,799위안(보조금 적용 2,379위안), 코받침 시선 추적·4K 촬영·홍채 결제. 해외 출시 미정. 테크 블로그 위주 보도, TechCrunch·Verge급 주요 매체는 확인 못 함"
+  }
+]

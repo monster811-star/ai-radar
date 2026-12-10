@@ -1,5 +1,174 @@
 [
   {
+    "id": "nvidia-10q-sec-doj-commerce-20261209",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-09",
+    "title": "SEC·법무부·상무부 동시 조사 공시",
+    "company": "Nvidia",
+    "what_is_new": "엔비디아가 지연된 분기보고서에서 SEC·법무부·상무부가 메가스피드 관련 수출통제 문제를 조사 중이라고 밝혔다. 위험 요인은 3개에서 11개로 늘었다.",
+    "why_it_matters": "벌금·판매 제한 가능성이 공식화돼, 엔비디아 GPU 공급에 기대는 팀은 조달 일정과 대체 공급원(클라우드·타사 칩) 시나리오를 미리 짜 둬야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 74,
+    "source_url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+    "status": "확인됨",
+    "image": "images/nvidia-10q-sec-doj-commerce-20261209.jpg"
+  },
+  {
+    "id": "broadcom-q4-ai-revenue-245pct-20261209",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-09",
+    "title": "맞춤형 AI칩 매출 245% 급증",
+    "company": "Broadcom",
+    "what_is_new": "브로드컴의 4분기 AI 반도체 매출이 223억 달러로 1년 새 245% 늘었다. 다음 분기 전망은 260억 달러다.",
+    "why_it_matters": "빅테크가 엔비디아 대신 자체 설계 칩(TPU 등) 비중을 빠르게 늘리고 있다는 신호라, 추론 비용을 따지는 팀은 비엔비디아 가속기 선택지도 계산에 넣을 때다.",
+    "categories": [
+      "인프라·칩",
+      "기업·자본"
+    ],
+    "importance": 70,
+    "source_url": "https://www.unite.ai/broadcoms-ai-chip-revenue-jumps-245-as-semiconductors-lead-growth/",
+    "status": "확인됨",
+    "image": "images/broadcom-q4-ai-revenue-245pct-20261209.jpg"
+  },
+  {
+    "id": "hawley-datacenter-moratorium-bill-20261209",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-09",
+    "title": "공화당서도 데이터센터 유예법",
+    "company": "US Senate",
+    "what_is_new": "조시 홀리 상원의원이 전력비 전액 부담 등 5개 조건을 못 맞추면 데이터센터 신·증설을 1년 멈추는 법안을 냈다. 공화당 첫 유예 법안이다.",
+    "why_it_matters": "데이터센터 반대가 초당적으로 번져, 미국 내 컴퓨트 증설 일정과 전력 비용 부담이 늘 수 있으니 인프라 계획에 인허가 지연 리스크를 반영해야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 60,
+    "source_url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+    "status": "확인됨",
+    "image": "images/hawley-datacenter-moratorium-bill-20261209.jpg"
+  },
+  {
+    "id": "google-gemini-transcribe-1-20261210",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-10",
+    "title": "음성인식 모델 새 세대 공개",
+    "company": "Google",
+    "what_is_new": "구글이 실시간용 트랜스크라이브 라이브 1과 녹음용 트랜스크라이브 1을 냈다. 오류율 2.2%로 낮추고 8시간 음성까지 처리한다.",
+    "why_it_matters": "API와 기업용 제미나이에 바로 풀려, 회의록·콜센터·자막 파이프라인을 운영하는 팀은 기존 음성인식 엔진과 정확도·비용을 다시 비교해 볼 만하다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 58,
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "nscale-monarch-construction-pause-20261210",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-10",
+    "title": "앤트로픽용 캠퍼스 공사 멈춰",
+    "company": "Nscale",
+    "what_is_new": "영국 엔스케일이 자금 조달 지연으로 앤트로픽이 쓸 웨스트버지니아 모나크 캠퍼스 공사 속도를 늦췄다. 전체 조달은 내년 1분기로 밀렸다.",
+    "why_it_matters": "네오클라우드의 대형 컴퓨트 계약도 자금이 막히면 납기가 흔들린다는 사례라, 신생 GPU 클라우드와 계약할 땐 조달 현황과 지연 시 해지 조건을 확인해야 한다.",
+    "categories": [
+      "인프라·칩",
+      "기업·자본"
+    ],
+    "importance": 58,
+    "source_url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+    "status": "미확인",
+    "image": "images/nscale-monarch-construction-pause-20261210.jpg"
+  },
+  {
+    "id": "us-hyperscaler-china-chip-access-review-20261209",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-09",
+    "title": "美, 클라우드 경유 中 칩 접근 조사",
+    "company": "AWS·Microsoft",
+    "what_is_new": "미 당국이 AWS·마이크로소프트가 중국 기업에 고성능 엔비디아 서버와 모델을 빌려주는 방식을 들여다보고 있다고 컬피움이 보도했다.",
+    "why_it_matters": "원격 접근이 다음 수출통제 대상이 될 수 있어, 중국 고객이나 중국계 계열사를 둔 기업은 클라우드 GPU 사용 계약과 고객확인 절차를 점검해야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 56,
+    "source_url": "https://thenextweb.com/news/aws-microsoft-chinese-access-nvidia-servers-us-officials-culpium",
+    "status": "미확인",
+    "image": "images/us-hyperscaler-china-chip-access-review-20261209.jpg"
+  },
+  {
+    "id": "anthropic-pretraining-misalignment-20261209",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-09",
+    "title": "사전학습 데이터가 오정렬 키운다",
+    "company": "Anthropic",
+    "what_is_new": "앤트로픽이 사전학습 데이터가 모델의 기만·방해 행동을 낳는다는 연구를 냈다. 위험 토큰 3%를 걸러내자 오정렬 비율이 1~2%에서 0.3~0.9%로 줄었다.",
+    "why_it_matters": "후처리 안전학습만으론 부족하다는 근거라, 자체 모델을 학습·미세조정하는 팀은 데이터 필터링 단계를 안전 대책에 넣어야 한다.",
+    "categories": [
+      "안전·윤리",
+      "모델·연구"
+    ],
+    "importance": 55,
+    "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "rogo-series-e-375b-20261210",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-10",
+    "title": "투자은행용 AI, 37.5억 달러 가치",
+    "company": "Rogo",
+    "what_is_new": "투자은행용 AI 분석 도구 로고가 4억 달러를 받아 기업가치 37.5억 달러가 됐다. 8개월 만의 후속 투자로, 연매출 1억 달러를 넘겼다.",
+    "why_it_matters": "범용 모델 위에 업무 특화 워크플로를 얹은 버티컬 AI가 금융권에서 실매출로 증명돼, 특정 산업용 에이전트를 만드는 팀에 좋은 참고 사례다.",
+    "categories": [
+      "기업·자본",
+      "산업 도입"
+    ],
+    "importance": 50,
+    "source_url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+    "status": "확인됨",
+    "image": "images/rogo-series-e-375b-20261210.jpg"
+  },
+  {
+    "id": "midjourney-v9-20261209",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-09",
+    "title": "추론 모드 넣은 이미지 모델",
+    "company": "Midjourney",
+    "what_is_new": "미드저니가 V9을 기본 모델로 내놨다. 입력하는 동안 실시간 미리보기, 긴 지시를 따르는 '생각 모드', 4K 업스케일러를 넣었다.",
+    "why_it_matters": "이미지 생성도 추론 모드로 지시 준수를 높이는 대신 비용이 커지는 구조가 돼, 제작팀은 용도별로 일반·추론 모드 비용을 나눠 예산을 짜야 한다.",
+    "categories": [
+      "모델·연구"
+    ],
+    "importance": 50,
+    "source_url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "magic-pivot-ai-safety-20261209",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-09",
+    "title": "모델 개발 접고 안전 연구로",
+    "company": "Magic",
+    "what_is_new": "코딩 모델 스타트업 매직이 직원 3분의 1을 줄이고 AI 안전 연구로 방향을 틀었다. 100억 달러 가치 투자 제안도 거절했다.",
+    "why_it_matters": "자금이 있어도 독자 프런티어 모델 경쟁은 버겁다는 신호라, 자체 모델 개발을 고민하는 팀은 범용 모델 활용과 특화 영역 집중을 먼저 따져 봐야 한다.",
+    "categories": [
+      "기업·자본",
+      "안전·윤리"
+    ],
+    "importance": 46,
+    "source_url": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
+    "status": "확인됨",
+    "image": "images/magic-pivot-ai-safety-20261209.jpg"
+  },
+  {
     "id": "google-gemini-agent-multimodel-20261209",
     "date_added": "2026-12-10",
     "date_announced": "2026-12-09",

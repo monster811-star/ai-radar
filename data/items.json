@@ -1,5 +1,45 @@
 [
   {
+    "id": "meta-muse-korea-20261210",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-10",
+    "title": "앱 넘나들며 대신 사는 AI 비서",
+    "company": "Meta",
+    "product": "Muse (한국 출시)",
+    "price": "무료 (유료 플랜 별도, 국내 가격 미공개)",
+    "availability": "출시",
+    "what_is_new": "목표만 말하면 무신사·올리브영·요기요 같은 국내 앱에서 찾고 예약하고 사요. 결제처럼 중요한 일은 허락을 받아요.",
+    "categories": [
+      "쇼핑·결제"
+    ],
+    "idea": "우리 몰을 AI 비서 연동 파트너로 넣기",
+    "novelty": 3,
+    "popularity": 60,
+    "source_url": "https://zdnet.co.kr/view/?no=20261210103449",
+    "status": "확인됨",
+    "image": "images/meta-muse-korea-20261210.jpg"
+  },
+  {
+    "id": "xiaomi-ai-glasses-pro-20261210",
+    "date_added": "2026-12-11",
+    "date_announced": "2026-12-10",
+    "title": "보는 곳을 알아채는 AI 안경",
+    "company": "Xiaomi",
+    "product": "AI Glasses Pro",
+    "price": "2,799위안 (약 $420)",
+    "availability": "출시",
+    "what_is_new": "눈이 향하는 곳을 읽어 그 물건에 대해 답해줘요. 4K 영상을 찍고 홍채로 결제도 해요.",
+    "categories": [
+      "웨어러블·안경"
+    ],
+    "idea": "시선이 머문 상품을 안경으로 설명하기",
+    "novelty": 3,
+    "popularity": 52,
+    "source_url": "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/",
+    "status": "확인됨",
+    "image": "images/xiaomi-ai-glasses-pro-20261210.jpg"
+  },
+  {
     "id": "samsung-intelligent-eyewear-onsale-20261210",
     "date_added": "2026-12-10",
     "date_announced": "2026-12-10",
