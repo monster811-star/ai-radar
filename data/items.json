@@ -1,5 +1,87 @@
 [
   {
+    "id": "rivian-assistant-starbucks-voice-order-20261209",
+    "date_added": "2026-12-12",
+    "date_announced": "2026-12-09",
+    "title": "도착 맞춰 커피 주문하는 차",
+    "company": "Rivian",
+    "product": "Rivian Assistant (Starbucks 음성 주문·Claude 연동)",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "운전 중 말로 커피를 시키면 길 위 매장을 골라 도착 시간에 맞춰 준비해요. 차 안에서 업무 앱도 말로 다뤄요.",
+    "categories": [
+      "쇼핑·결제",
+      "새 입력 방식"
+    ],
+    "idea": "이동 경로에 맞춰 픽업 주문 받기",
+    "novelty": 4,
+    "popularity": 66,
+    "source_url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+    "status": "확인됨",
+    "image": "images/rivian-assistant-starbucks-voice-order-20261209.jpg"
+  },
+  {
+    "id": "perfect-generative-shopping-20261208",
+    "date_added": "2026-12-12",
+    "date_announced": "2026-12-08",
+    "title": "나만 보는 상품 영상 쇼핑",
+    "company": "Perfect",
+    "product": "생성형 쇼핑 플랫폼 (베타)",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "쇼핑객마다 좋아할 상품을 골라 그 사람만을 위한 소개 영상을 바로 만들어 보여줘요.",
+    "categories": [
+      "쇼핑·결제",
+      "콘텐츠 제작"
+    ],
+    "idea": "고객마다 다른 상품 소개 영상 넣기",
+    "novelty": 4,
+    "popularity": 40,
+    "source_url": "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "oliveandjune-alta-nail-tryon-20261209",
+    "date_added": "2026-12-12",
+    "date_announced": "2026-12-09",
+    "title": "내 옷에 맞춰 네일 입혀보기",
+    "company": "Olive & June × Alta",
+    "product": "Alta 앱 프레스온 네일 가상 착용",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "내 옷장 옷을 입힌 아바타에 네일 100여 종을 함께 입혀봐요. 옷과 손톱을 한 번에 맞춰봐요.",
+    "categories": [
+      "패션·뷰티"
+    ],
+    "idea": "옷 코디에 네일·액세서리까지 입혀보기",
+    "novelty": 3,
+    "popularity": 32,
+    "source_url": "https://glossy.co/beauty/olive-june-alta-ai-virtual-try-on",
+    "status": "확인됨",
+    "image": "images/oliveandjune-alta-nail-tryon-20261209.jpg"
+  },
+  {
+    "id": "fullbeauty-ai-bra-visualization-20261211",
+    "date_added": "2026-12-12",
+    "date_announced": "2026-12-11",
+    "title": "내 사이즈 모델로 보는 브라",
+    "company": "FullBeauty Brands",
+    "product": "AI 브라 시각화 툴 (Woman Within·Roaman's)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "고른 밑가슴·컵 사이즈와 같은 체형의 AI 모델에 브라를 입혀 보여줘요.",
+    "categories": [
+      "패션·뷰티"
+    ],
+    "idea": "고객 사이즈 모델로 상품 사진 바꾸기",
+    "novelty": 3,
+    "popularity": 12,
+    "source_url": "https://www.citybiz.co/article/945619/fullbeauty-brands-launches-ai-bra-visualization-tool-on-woman-within-and-roamans/",
+    "status": "미확인",
+    "image": null
+  },
+  {
     "id": "meta-muse-korea-20261210",
     "date_added": "2026-12-11",
     "date_announced": "2026-12-10",
