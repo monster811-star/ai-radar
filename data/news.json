@@ -1,5 +1,172 @@
 [
   {
+    "id": "us-states-unemployment-ai-attacks-20261211",
+    "date_added": "2026-12-13",
+    "date_announced": "2026-12-11",
+    "title": "AI 공격에 17개 주 실업급여 마비",
+    "company": "US States",
+    "what_is_new": "AI를 쓴 공격이 미국 최소 17개 주 실업급여 시스템을 노려 7곳 이상이 접수를 멈췄다. 메릴랜드는 비상사태를 선포하고 주방위군을 투입했다.",
+    "why_it_matters": "AI 공격이 실제 공공 인프라를 멈춘 사례라, 공공·금융 시스템을 운영하는 팀은 자동화된 대량 사기·계정 탈취를 전제로 방어를 다시 짜야 한다.",
+    "categories": [
+      "안전·윤리",
+      "산업 도입"
+    ],
+    "importance": 76,
+    "source_url": "https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline",
+    "status": "확인됨",
+    "image": "images/us-states-unemployment-ai-attacks-20261211.jpg"
+  },
+  {
+    "id": "openai-enterprise-revenue-miss-42pct-20261212",
+    "date_added": "2026-12-13",
+    "date_announced": "2026-12-12",
+    "title": "기업용 매출 목표 42% 미달",
+    "company": "OpenAI",
+    "what_is_new": "WSJ에 따르면 오픈AI는 11월 매출 목표 대부분을 놓쳤고, 기업용 제품은 목표보다 42% 적었다. 기업 매출은 전월 대비 1% 느는 데 그쳤다.",
+    "why_it_matters": "가격 인하에도 기업 수요가 둔화했다는 신호라, 오픈AI의 추가 가격·번들 공세가 예상되고 모델 공급사와의 계약 협상력도 커질 수 있다.",
+    "categories": [
+      "기업·자본"
+    ],
+    "importance": 74,
+    "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "status": "확인됨",
+    "image": "images/openai-enterprise-revenue-miss-42pct-20261212.jpg"
+  },
+  {
+    "id": "deepseek-ipo-250b-shanghai-20261210",
+    "date_added": "2026-12-13",
+    "date_announced": "2026-12-10",
+    "title": "딥시크, 2,500억 달러 상장 추진",
+    "company": "DeepSeek",
+    "what_is_new": "딥시크가 상하이 과학혁신판 상장에서 약 2,500억 달러 가치를 노린다고 로이터가 보도했다. 2월 6일까지 서류를 내고 2027년 중반 상장이 목표다.",
+    "why_it_matters": "10월 투자 때의 약 3배 가치로 중국 AI 자본시장이 급팽창하고 있어, 오픈웨이트 경쟁사의 자금력과 가격 공세가 더 거세질 것을 감안해야 한다.",
+    "categories": [
+      "기업·자본",
+      "모델·연구"
+    ],
+    "importance": 72,
+    "source_url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
+    "status": "확인됨",
+    "image": "images/deepseek-ipo-250b-shanghai-20261210.jpg"
+  },
+  {
+    "id": "huawei-ascend-1m-shipments-20261212",
+    "date_added": "2026-12-13",
+    "date_announced": "2026-12-12",
+    "title": "어센드 칩 올해 100만 개 넘게 출하",
+    "company": "Huawei",
+    "what_is_new": "화웨이 쉬즈쥔 순환회장이 어센드 AI 칩 출하가 올해 100만 개를 넘어 예상을 웃돌았다고 밝혔다. 5년간 약 10배 성장을 내다봤다.",
+    "why_it_matters": "중국이 엔비디아 없이도 대규모 연산 공급망을 굳히고 있어, 미국 수출통제의 실효성과 중국 모델들의 학습·추론 비용 전망을 다시 봐야 한다.",
+    "categories": [
+      "인프라·칩"
+    ],
+    "importance": 66,
+    "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+    "status": "미확인",
+    "image": "images/huawei-ascend-1m-shipments-20261212.jpg"
+  },
+  {
+    "id": "whitehouse-nspm19-ai-cyber-20261211",
+    "date_added": "2026-12-13",
+    "date_announced": "2026-12-11",
+    "title": "연방망 방어에 AI 투입 지시",
+    "company": "White House",
+    "what_is_new": "트럼프 대통령이 국가안보 메모(NSPM-19)로 연방 기관에 AI로 취약점을 찾아 고치라고 지시했다. 기업에도 해킹 사고 정보 공유를 더 요구했다.",
+    "why_it_matters": "정부가 AI 기반 보안을 공식 표준으로 밀면서 사고 공유 압박도 커져, 연방·기간산업 고객을 둔 기업은 보안 도구와 공시 체계를 미리 맞춰야 한다.",
+    "categories": [
+      "정책·규제",
+      "안전·윤리"
+    ],
+    "importance": 64,
+    "source_url": "https://www.spokesman.com/stories/2026/dec/11/trump-signs-memo-to-boost-use-of-ai-to-protect-fed/",
+    "status": "확인됨",
+    "image": "images/whitehouse-nspm19-ai-cyber-20261211.jpg"
+  },
+  {
+    "id": "uk-court-getty-stability-weights-20261210",
+    "date_added": "2026-12-13",
+    "date_announced": "2026-12-10",
+    "title": "英 법원 \"모델 가중치는 복제물 아냐\"",
+    "company": "Stability AI",
+    "what_is_new": "영국 항소법원이 게티이미지의 항소를 만장일치로 기각했다. 학습한 이미지를 저장하지 않는 모델 가중치는 저작권 침해 복제물이 아니라고 봤다.",
+    "why_it_matters": "영국에서 학습된 모델을 들여와 배포하는 것만으로는 침해가 아니라는 판례가 생겨, 모델 배포 리스크 평가가 가벼워진다. 단 기기 내장 모델은 다를 수 있다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 60,
+    "source_url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
+    "status": "확인됨",
+    "image": "images/uk-court-getty-stability-weights-20261210.jpg"
+  },
+  {
+    "id": "anthropic-music-publishers-torrent-107m-20261210",
+    "date_added": "2026-12-13",
+    "date_announced": "2026-12-10",
+    "title": "음악 해적판 학습에 1억 달러 소송",
+    "company": "Anthropic",
+    "what_is_new": "UMPG 등 음악 출판사들이 앤트로픽이 토렌트로 받은 곡 714개에 1억 700만 달러를 청구했다. 아모데이 CEO가 직접 승인했다고 주장한다.",
+    "why_it_matters": "학습 데이터 '취득 경로'가 소송의 핵심이 되고 있어, 모델을 학습·미세조정하는 팀은 데이터 출처 기록과 라이선스 증빙을 갖춰 둬야 한다.",
+    "categories": [
+      "안전·윤리"
+    ],
+    "importance": 56,
+    "source_url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "thinkingmachines-inkling2-mini-base-20261211",
+    "date_added": "2026-12-13",
+    "date_announced": "2026-12-11",
+    "title": "정렬 연구용 베이스 모델 공개",
+    "company": "Thinking Machines Lab",
+    "what_is_new": "싱킹머신즈가 인클링 2 미니의 사전학습 체크포인트를 아파치 2.0으로 풀었다. 총 264억·활성 34억 파라미터의 반복형 MoE다.",
+    "why_it_matters": "후처리 전 깨끗한 베이스 모델이 공개돼, 자체 페르소나·RL 기법을 실험하려는 팀은 적은 비용으로 정렬·미세조정 연구를 시작할 수 있다.",
+    "categories": [
+      "개발자·도구",
+      "모델·연구"
+    ],
+    "importance": 54,
+    "source_url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "uk-aisi-frontier-practices-drafts-20261211",
+    "date_added": "2026-12-13",
+    "date_announced": "2026-12-11",
+    "title": "英 AI안전연구소, 첫 개발 지침 초안",
+    "company": "UK AISI",
+    "what_is_new": "영국 AI보안연구소가 프런티어 개발사용 기술 지침 초안 3건을 냈다. 고위험 내부 사용 감시, AI 연구 자동화 투명성, 대형 학습 전 위험 문서화를 다룬다.",
+    "why_it_matters": "대형 학습 전 책임 임원 지정 같은 구체 요구가 처음 나와, 프런티어 모델을 만드는 조직은 향후 규제 기준선이 될 내부 절차를 미리 갖출 필요가 있다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 50,
+    "source_url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+    "status": "확인됨",
+    "image": "images/uk-aisi-frontier-practices-drafts-20261211.jpg"
+  },
+  {
+    "id": "encode-sb27-ex-lab-insiders-20261212",
+    "date_added": "2026-12-13",
+    "date_announced": "2026-12-12",
+    "title": "전직 랩 안전팀, 규제 입법 앞장",
+    "company": "Encode",
+    "what_is_new": "앤트로픽·오픈AI 안전팀 출신이 시민단체 인코드에 합류해 캘리포니아 SB 27을 밀고 있다. 주정부가 프런티어 연구 연산을 제한하는 법안이다.",
+    "why_it_matters": "내부자 증언이 입법 근거로 쓰이기 시작해, 캘리포니아에서 프런티어 모델을 개발하는 팀은 연산 한도·가중치 변경 후 대기기간 같은 규제 가능성에 대비해야 한다.",
+    "categories": [
+      "정책·규제",
+      "안전·윤리"
+    ],
+    "importance": 42,
+    "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "status": "확인됨",
+    "image": "images/encode-sb27-ex-lab-insiders-20261212.jpg"
+  },
+  {
     "id": "openai-gpt63-astra-20261211",
     "date_added": "2026-12-12",
     "date_announced": "2026-12-11",
@@ -65,7 +232,7 @@
     "importance": 60,
     "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill",
     "status": "미확인",
-    "image": null
+    "image": "images/china-retaliation-ndaa-chip-curbs-20261210.jpg"
   },
   {
     "id": "salesforce-noma-acquisition-talks-20261210",
@@ -791,7 +958,7 @@
     "importance": 48,
     "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins",
     "status": "확인됨",
-    "image": null
+    "image": "images/anthropic-amodei-pause-china-20261206.jpg"
   },
   {
     "id": "datologyai-series-b-1b-20261207",
@@ -976,7 +1143,7 @@
     "importance": 45,
     "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
     "status": "미확인",
-    "image": null
+    "image": "images/apple-agent-app-store-20261206.jpg"
   },
   {
     "id": "openai-anthropic-crypto-weakness-20261205",
