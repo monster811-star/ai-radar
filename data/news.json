@@ -1,5 +1,171 @@
 [
   {
+    "id": "ercot-18-datacenters-11gw-delay-20261211",
+    "date_added": "2026-12-14",
+    "date_announced": "2026-12-11",
+    "title": "텍사스, 데이터센터 11GW 연결 보류",
+    "company": "ERCOT",
+    "what_is_new": "텍사스 전력망 운영사가 감사 끝에 AI 데이터센터 18곳(11GW) 연결 심사를 미뤘다. 신청 429곳 중 67%는 입주 고객이 없었다.",
+    "why_it_matters": "고객 없는 '유령 수요'가 걸러지기 시작해, 연산 확보 계획을 짜는 팀은 전력 연결 일정이 늦어질 가능성과 지역별 공급 차이를 다시 따져야 한다.",
+    "categories": [
+      "인프라·칩",
+      "정책·규제"
+    ],
+    "importance": 70,
+    "source_url": "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm",
+    "status": "확인됨",
+    "image": "images/ercot-18-datacenters-11gw-delay-20261211.jpg"
+  },
+  {
+    "id": "anthropic-lockup-303m-nasdaq100-20261213",
+    "date_added": "2026-12-14",
+    "date_announced": "2026-12-13",
+    "title": "상장 첫 대규모 보호예수 해제",
+    "company": "Anthropic",
+    "what_is_new": "앤트로픽 주식 최대 3억 300만 주(유통 물량의 약 25%)가 15일 매도 가능해진다. 14일 골드만삭스·모건스탠리가 분석을 시작하고 21일 나스닥100에 편입된다.",
+    "why_it_matters": "상장 AI 랩의 주가가 처음으로 대량 매물과 지수 자금 유입을 동시에 맞아, 이 흐름이 AI 기업 가치평가와 후속 상장·투자 분위기를 가늠하는 잣대가 된다.",
+    "categories": [
+      "기업·자본"
+    ],
+    "importance": 66,
+    "source_url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/",
+    "status": "확인됨",
+    "image": "images/anthropic-lockup-303m-nasdaq100-20261213.jpg"
+  },
+  {
+    "id": "google-mercor-pause-distillation-20261212",
+    "date_added": "2026-12-14",
+    "date_announced": "2026-12-12",
+    "title": "구글, 데이터 라벨링사 협업 중단설",
+    "company": "Mercor",
+    "what_is_new": "포브스에 따르면 구글이 주요 데이터 공급사 머코어와의 작업을 멈췄다. 머코어가 중국 업체의 미국 모델 증류를 도왔다는 의혹이 돈 직후다.",
+    "why_it_matters": "학습 데이터 공급사가 증류·보안 문제로 한순간에 끊길 수 있어, 데이터 외주를 쓰는 팀은 공급사 분산과 데이터 유출 통제 조항을 점검해야 한다.",
+    "categories": [
+      "기업·자본",
+      "안전·윤리"
+    ],
+    "importance": 62,
+    "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "status": "미확인",
+    "image": "images/google-mercor-pause-distillation-20261212.jpg"
+  },
+  {
+    "id": "counterpoint-hbm-share-gap-9pt-20261213",
+    "date_added": "2026-12-14",
+    "date_announced": "2026-12-13",
+    "title": "HBM 1·2위 격차 9%p로 좁혀져",
+    "company": "Counterpoint Research",
+    "what_is_new": "3분기 HBM 매출 점유율이 SK하이닉스 44%, 삼성 35%, 마이크론 21%로 집계됐다. 1년 전 33%p였던 격차가 9%p로 줄었다.",
+    "why_it_matters": "HBM4에서 삼성·마이크론 공급이 늘며 독점 구도가 풀리고 있어, GPU 공급 병목과 메모리 가격 협상력이 내년에 완화될 여지가 생긴다.",
+    "categories": [
+      "인프라·칩"
+    ],
+    "importance": 60,
+    "source_url": "https://www.koreatimes.co.kr/business/tech-science/20261213/gap-between-sk-samsung-in-hbm-market-share-narrows-to-single-digits",
+    "status": "확인됨",
+    "image": "images/counterpoint-hbm-share-gap-9pt-20261213.jpg"
+  },
+  {
+    "id": "us-copyright-register-presidential-appointment-20261212",
+    "date_added": "2026-12-14",
+    "date_announced": "2026-12-12",
+    "title": "저작권청장, 대통령이 임명한다",
+    "company": "US Congress",
+    "what_is_new": "트럼프가 서명한 임시 예산법에 저작권청장을 대통령이 임명하는 조항이 담겼다. 저작권청이 의회도서관 감독에서 떨어져 나가고 임기는 10년이다.",
+    "why_it_matters": "AI 학습의 공정이용 판단을 이끌 기관 수장이 정부 성향에 맞춰 바뀔 수 있어, 학습 데이터 저작권 리스크를 보는 팀은 향후 저작권청 지침 변화를 주시해야 한다.",
+    "categories": [
+      "정책·규제"
+    ],
+    "importance": 58,
+    "source_url": "https://www.unite.ai/senate-advances-bill-to-let-president-appoint-copyright-chief/",
+    "status": "확인됨",
+    "image": "images/us-copyright-register-presidential-appointment-20261212.jpg"
+  },
+  {
+    "id": "kaiser-nurses-ai-strike-20261212",
+    "date_added": "2026-12-14",
+    "date_announced": "2026-12-12",
+    "title": "간호사 2만 5천 명, AI 반대 파업",
+    "company": "Kaiser Permanente",
+    "what_is_new": "캘리포니아 카이저 간호사 약 2만 5천 명이 21~22일 파업을 예고했다. 환자 분류 등에 AI를 쓰는 문제로 임금협상이 결렬됐다.",
+    "why_it_matters": "현장 인력이 AI 도입 범위를 단체협약 의제로 올리기 시작해, 의료 등 면허 직군에 AI를 넣는 기업은 노사 합의와 사람 감독 설계를 먼저 챙겨야 한다.",
+    "categories": [
+      "산업 도입",
+      "안전·윤리"
+    ],
+    "importance": 55,
+    "source_url": "https://www.spokesman.com/stories/2026/dec/12/25000-kaiser-nurses-plan-short-strike-over-ai/",
+    "status": "확인됨",
+    "image": "images/kaiser-nurses-ai-strike-20261212.jpg"
+  },
+  {
+    "id": "moonshot-kimi-flash-domestic-chips-20261211",
+    "date_added": "2026-12-14",
+    "date_announced": "2026-12-11",
+    "title": "중국산 칩으로 돌리는 경량 키미",
+    "company": "Moonshot AI",
+    "what_is_new": "문샷AI가 첫 경량 모델 '키미 플래시'를 준비 중이며 시험판이 나왔다고 레이트포스트가 보도했다. 추론을 중국산 칩에서 돌리도록 설계됐다.",
+    "why_it_matters": "딥시크·미니맥스에 이어 중국 랩들이 추론을 국산 칩으로 옮기고 있어, 저가 중국 모델의 가격 공세와 미국 수출통제 효과를 함께 다시 봐야 한다.",
+    "categories": [
+      "모델·연구",
+      "인프라·칩"
+    ],
+    "importance": 50,
+    "source_url": "https://technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips/",
+    "status": "미확인",
+    "image": false
+  },
+  {
+    "id": "c4ads-megaspeed-tip-of-iceberg-20261213",
+    "date_added": "2026-12-14",
+    "date_announced": "2026-12-13",
+    "title": "GPU 우회수출, \"빙산의 일각\"",
+    "company": "C4ADS",
+    "what_is_new": "메가스피드 수사를 도운 비영리단체 C4ADS가 드러난 건 일부라고 밝혔다. 메가스피드의 엔비디아 수입은 2022~2025년 46억 달러에 달했다.",
+    "why_it_matters": "공개 무역 데이터로 칩 유통 경로를 추적하는 감시가 늘어, GPU를 재판매·임대하는 클라우드·리셀러는 최종 사용자 확인과 거래 기록을 더 엄격히 갖춰야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 48,
+    "source_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+    "status": "확인됨",
+    "image": "images/c4ads-megaspeed-tip-of-iceberg-20261213.jpg"
+  },
+  {
+    "id": "anthropic-490k-user-interviews-safety-20261213",
+    "date_added": "2026-12-14",
+    "date_announced": "2026-12-13",
+    "title": "사용자 49만 명 \"안전부터\"",
+    "company": "Anthropic",
+    "what_is_new": "앤트로픽이 클로드 사용자 49만 명을 인터뷰한 결과 가장 많은 요구는 '더 안전한 AI 개발'(32%)이었다. 다음은 접근성 확대(27%)였다.",
+    "why_it_matters": "실사용자 다수가 기능보다 안전을 원한다는 대규모 근거가 나와, 제품팀은 안전·신뢰 기능을 차별화 요소로 앞세우고 규제 논의에서도 이 수치가 쓰일 것을 감안해야 한다.",
+    "categories": [
+      "안전·윤리"
+    ],
+    "importance": 45,
+    "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "ai-data-supplier-concentration-study-20261212",
+    "date_added": "2026-12-14",
+    "date_announced": "2026-12-12",
+    "title": "빅3 랩, 같은 데이터 공급사에 의존",
+    "company": "arXiv study",
+    "what_is_new": "공급 관계 1,950건 분석 결과 주요 랩들이 소수 데이터 공급사를 함께 쓴다. 스케일AI·머코어가 최대 단일 실패 지점이다.",
+    "why_it_matters": "한 공급사의 유출·중단이 여러 랩에 동시에 번질 수 있어, 학습 데이터를 외주하는 팀은 공급사 집중도와 대체 경로를 리스크 항목으로 관리해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "기업·자본"
+    ],
+    "importance": 42,
+    "source_url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+    "status": "확인됨",
+    "image": "images/ai-data-supplier-concentration-study-20261212.jpg"
+  },
+  {
     "id": "us-states-unemployment-ai-attacks-20261211",
     "date_added": "2026-12-13",
     "date_announced": "2026-12-11",
