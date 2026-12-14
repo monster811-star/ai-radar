@@ -1,5 +1,87 @@
 [
   {
+    "id": "google-gemini-agent-20261214",
+    "date_added": "2026-12-15",
+    "date_announced": "2026-12-14",
+    "title": "전화·구매 대신하는 무료 비서",
+    "company": "Google",
+    "product": "Gemini Agent (에이전트 탭)",
+    "price": "무료",
+    "availability": "출시",
+    "what_is_new": "앱의 에이전트 탭에 일을 맡기면 가게에 전화하고 물건도 대신 사요. 한국 등 4개국에서 무료예요.",
+    "categories": [
+      "쇼핑·결제",
+      "새 입력 방식"
+    ],
+    "idea": "AI 비서의 전화 문의에 답하는 매장 창구 만들기",
+    "novelty": 3,
+    "popularity": 86,
+    "source_url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "openai-chatgpt-skydive-20261214",
+    "date_added": "2026-12-15",
+    "date_announced": "2026-12-14",
+    "title": "말하면 맥을 대신 조작하는 AI",
+    "company": "OpenAI",
+    "product": "Skydive (ChatGPT macOS 앱)",
+    "price": "ChatGPT Pro 이상",
+    "availability": "출시",
+    "what_is_new": "말로 시키면 AI가 맥 화면을 실시간으로 보며 클릭하고 입력해요. 내가 마우스를 잡으면 바로 멈춰요.",
+    "categories": [
+      "새 입력 방식"
+    ],
+    "idea": "말 한마디로 키오스크 주문 끝내주기",
+    "novelty": 3,
+    "popularity": 80,
+    "source_url": "https://openai.com/index/meet-skydive/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "youtube-likeness-detection-mobile-20261209",
+    "date_added": "2026-12-15",
+    "date_announced": "2026-12-09",
+    "title": "내 얼굴 딥페이크 찾아주는 앱",
+    "company": "YouTube",
+    "product": "Likeness detection (모바일·전체 사용자 확대)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "채널이 없어도 셀카를 등록하면 내 얼굴을 쓴 AI 영상을 찾아 알려줘요. 앱에서 바로 삭제 요청도 해요.",
+    "categories": [
+      "SNS 트렌드"
+    ],
+    "idea": "모델 얼굴 도용 영상 찾아 알려주기",
+    "novelty": 3,
+    "popularity": 62,
+    "source_url": "https://www.androidauthority.com/youtube-expands-likeness-detection-mobile-all-users-3744338/",
+    "status": "확인됨",
+    "image": "images/youtube-likeness-detection-mobile-20261209.jpg"
+  },
+  {
+    "id": "giga-envoy-20261209",
+    "date_added": "2026-12-15",
+    "date_announced": "2026-12-09",
+    "title": "쇼핑몰 앱 안에서 대신 장보는 AI",
+    "company": "Giga",
+    "product": "Envoy",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "쇼핑몰 자체 앱과 사이트 안에서 AI가 사이즈 고르기, 포인트 쓰기, 장바구니 담기까지 해줘요.",
+    "categories": [
+      "쇼핑·결제",
+      "매장·리테일"
+    ],
+    "idea": "우리 앱에 사이즈 골라주는 AI 점원 넣기",
+    "novelty": 3,
+    "popularity": 22,
+    "source_url": "https://www.retailcustomerexperience.com/news/giga-debuts-ai-shopping-agent-for-retailers/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
     "id": "meta-muse-messenger-20261209",
     "date_added": "2026-12-14",
     "date_announced": "2026-12-09",
