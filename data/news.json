@@ -1,5 +1,172 @@
 [
   {
+    "id": "us-states-sue-frontier-labs-halt-20261216",
+    "date_added": "2026-12-17",
+    "date_announced": "2026-12-16",
+    "title": "4개 주, 프런티어 모델 중단 소송",
+    "company": "US States",
+    "what_is_new": "미 4개 주가 오픈AI·앤트로픽·구글·메타 등을 제소하고, 안전 입증 전 최첨단 모델 출시를 막는 가처분을 냈다.",
+    "why_it_matters": "가처분이 받아들여지면 차세대 모델 출시 일정이 법원에 묶인다. 프런티어 모델에 기대는 팀은 출시 지연과 독립 안전검증 의무화에 대비해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 86,
+    "source_url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+    "status": "확인됨",
+    "image": "images/us-states-sue-frontier-labs-halt-20261216.jpg"
+  },
+  {
+    "id": "google-gemini-titanium-cyber-defense-20261216",
+    "date_added": "2026-12-17",
+    "date_announced": "2026-12-16",
+    "title": "보안 전용 '제미나이 티타늄' 공개",
+    "company": "Google",
+    "what_is_new": "구글이 사이버 방어 특화 모델 제미나이 티타늄을 심사 통과 파트너에게만 공개했다. 크롬 팀은 이 모델로 미공개 취약점 140개를 찾았다.",
+    "why_it_matters": "공격·방어 모두 AI로 자동화되는 흐름이 굳어진다. 보안팀은 접근 제한형 모델 확보와 패치 주기 단축을 서둘러야 한다. 가격은 입력 100만 토큰당 6달러다.",
+    "categories": [
+      "안전·윤리",
+      "모델·연구"
+    ],
+    "importance": 76,
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "physical-intelligence-15b-pi1-20261216",
+    "date_added": "2026-12-17",
+    "date_announced": "2026-12-16",
+    "title": "로봇 두뇌 15억 달러 유치·π1 공개",
+    "company": "Physical Intelligence",
+    "what_is_new": "피지컬 인텔리전스가 기업가치 206억 달러에 15억 달러를 유치했다. 같은 날 80억 파라미터 로봇 모델 π1을 API 베타로 냈다.",
+    "why_it_matters": "로봇 파운데이션 모델에 거대 자본이 몰린다. 로봇 업체는 자체 개발과 범용 로봇 두뇌 API 도입 사이에서 선택이 빨라진다.",
+    "categories": [
+      "기업·자본",
+      "모델·연구"
+    ],
+    "importance": 72,
+    "source_url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "google-ftc-coppa-1b-gemini-kids-20261216",
+    "date_added": "2026-12-17",
+    "date_announced": "2026-12-16",
+    "title": "아동 AI로 사상 최대 10억 달러 합의",
+    "company": "Google",
+    "what_is_new": "구글이 13세 미만에게 부모 동의 없이 제미나이를 연 혐의로 FTC에 10억 달러를 내기로 했다. 학교·부모가 검색 AI를 끌 수 있게 한다.",
+    "why_it_matters": "아동 대상 AI 기능이 거액 제재 대상이 됐다. 교육·가족용 AI 서비스는 연령 확인, 보호자 동의, AI 끄기 옵션을 기본으로 갖춰야 한다.",
+    "categories": [
+      "정책·규제",
+      "안전·윤리"
+    ],
+    "importance": 70,
+    "source_url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+    "status": "확인됨",
+    "image": "images/google-ftc-coppa-1b-gemini-kids-20261216.jpg"
+  },
+  {
+    "id": "google-gemini-live-duplex-1-20261216",
+    "date_added": "2026-12-17",
+    "date_announced": "2026-12-16",
+    "title": "듣고 말하기 동시 음성 모델",
+    "company": "Google",
+    "what_is_new": "구글이 듣기·말하기를 동시에 하는 전이중 음성 모델 제미나이 라이브 듀플렉스 1과 70개 언어 라이브 1을 API로 냈다.",
+    "why_it_matters": "듀플렉스가 Artificial Analysis 음성 지수 1위에 올라 상담·음성 에이전트 팀은 끼어들기·맞장구가 되는 대화형 설계로 갈아탈지 검토할 때다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 66,
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "samsung-texas-133b-three-fabs-20261216",
+    "date_added": "2026-12-17",
+    "date_announced": "2026-12-16",
+    "title": "텍사스 투자 1330억 달러로 확대",
+    "company": "Samsung",
+    "what_is_new": "삼성전자가 텍사스 투자를 370억에서 1330억 달러로 늘리고 2나노급 이하 팹 3곳을 더 짓는다.",
+    "why_it_matters": "TSMC에 쏠린 미국 내 첨단 파운드리 선택지가 늘어난다. AI 칩 설계사는 공급망 다변화와 미국 생산 조건 협상 여지가 커진다.",
+    "categories": [
+      "인프라·칩",
+      "기업·자본"
+    ],
+    "importance": 66,
+    "source_url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+    "status": "확인됨",
+    "image": "images/samsung-texas-133b-three-fabs-20261216.jpg"
+  },
+  {
+    "id": "openai-banks-resist-credit-line-20261216",
+    "date_added": "2026-12-17",
+    "date_announced": "2026-12-16",
+    "title": "은행들, 신용한도 증액에 난색",
+    "company": "OpenAI",
+    "what_is_new": "오픈AI가 상장을 앞두고 52억 달러 신용한도 증액을 추진했지만 일부 은행이 거부하고 있다고 로이터가 보도했다.",
+    "why_it_matters": "올해 현금 소진이 450억 달러로 추산돼 AI 연산 투자 자금줄에 경고등이 켜졌다. 가격 인상이나 공급 계약 조건 변화 가능성을 염두에 둬야 한다.",
+    "categories": [
+      "기업·자본"
+    ],
+    "importance": 62,
+    "source_url": "https://www.roic.ai/news/openais-expanded-credit-line-hits-bank-resistance-over-ai-exposure-concerns-12-16-2026",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "doj-ai-cyberattack-nemesiis-20261216",
+    "date_added": "2026-12-17",
+    "date_announced": "2026-12-16",
+    "title": "AI 해킹에 미 법무부까지 뚫려",
+    "company": "US DOJ",
+    "what_is_new": "AI를 쓴 공격자가 MS IIS 취약점(NemesIIS)으로 미 법무부 비상경보 시스템을 뚫어 수사 인력 정보를 빼갔을 수 있다고 포브스가 보도했다.",
+    "why_it_matters": "패치 몇 시간 만에 AI가 대규모 악용에 나서 정부기관 약 80곳이 피해를 입었다. 패치 적용을 일 단위가 아닌 시간 단위로 앞당겨야 한다.",
+    "categories": [
+      "안전·윤리"
+    ],
+    "importance": 62,
+    "source_url": "https://techstartups.com/2026/12/16/doj-hacked-ai-powered-hackers-hit-u-s-justice-department-exploiting-critical-microsoft-vulnerability-report/",
+    "status": "확인됨",
+    "image": "images/doj-ai-cyberattack-nemesiis-20261216.jpg"
+  },
+  {
+    "id": "house-dems-ai-bill-of-rights-fair-act-20261216",
+    "date_added": "2026-12-17",
+    "date_announced": "2026-12-16",
+    "title": "민주당 'AI 권리장전'·규제청 법안",
+    "company": "US House",
+    "what_is_new": "제프리스 차기 하원의장이 출시 전 심사·독립 감사를 담은 10대 AI 권리장전을 냈다. 같은 날 FDA식 AI 인허가 기구 법안도 나왔다.",
+    "why_it_matters": "1월 출범하는 민주당 다수 의회가 사전 심사형 규제를 1순위로 밀 예정이라, 모델 개발사는 인허가·사고 신고 체계에 대비한 준법 계획이 필요하다.",
+    "categories": [
+      "정책·규제"
+    ],
+    "importance": 58,
+    "source_url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+    "status": "확인됨",
+    "image": "images/house-dems-ai-bill-of-rights-fair-act-20261216.jpg"
+  },
+  {
+    "id": "cyera-1b-series-h-20b-20261216",
+    "date_added": "2026-12-17",
+    "date_announced": "2026-12-16",
+    "title": "AI 데이터 보안사 기업가치 200억",
+    "company": "Cyera",
+    "what_is_new": "데이터 보안 기업 사이에라가 기업가치 200억 달러로 10억 달러 시리즈 H를 유치했다. 올해만 세 번째, 총 24억 달러다.",
+    "why_it_matters": "AI 에이전트가 사내 데이터에 접근하면서 데이터 권한·유출 통제가 핵심 예산 항목이 됐다. 에이전트 도입 시 데이터 보안 도구를 함께 따져야 한다.",
+    "categories": [
+      "기업·자본",
+      "안전·윤리"
+    ],
+    "importance": 52,
+    "source_url": "https://techfundingnews.com/cyera-1b-series-h-20b-valuation-ai-agent-security/",
+    "status": "확인됨",
+    "image": null
+  },
+  {
     "id": "nvidia-china-four-chips-halt-20261215",
     "date_added": "2026-12-16",
     "date_announced": "2026-12-15",
