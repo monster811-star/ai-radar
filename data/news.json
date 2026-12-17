@@ -1,5 +1,174 @@
 [
   {
+    "id": "micron-fq1-fy27-record-63b-20261217",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-17",
+    "title": "메모리 분기 매출 636억 달러",
+    "company": "Micron",
+    "what_is_new": "마이크론 분기 매출이 636억 달러로 1년 새 4배를 넘었다. 다음 분기는 680억 달러, 총마진 약 87%를 예고했다.",
+    "why_it_matters": "HBM·D램 공급자 우위가 이어져 GPU 서버 원가가 쉽게 내려가지 않는다. 연산 예산은 메모리 가격 강세를 전제로 짜야 한다.",
+    "categories": [
+      "인프라·칩",
+      "기업·자본"
+    ],
+    "importance": 74,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "mistral-5-nano-flash-preview-20261217",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-17",
+    "title": "5세대 첫 모델 나노·플래시",
+    "company": "Mistral AI",
+    "what_is_new": "미스트랄이 5세대 첫 모델 나노(활성 70억)와 플래시(활성 240억)를 프리뷰로 냈다. 플래시는 입력 100만 토큰당 0.21달러다.",
+    "why_it_matters": "나노가 하이쿠 5.5와 비슷한 점수를 훨씬 싼 값에 낸다. 대량 처리·에이전트 하위 작업용 저가 모델 후보를 다시 비교할 때다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 72,
+    "source_url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models",
+    "status": "확인됨",
+    "image": "images/mistral-5-nano-flash-preview-20261217.jpg"
+  },
+  {
+    "id": "openai-ex-staff-sworn-hugging-face-20261217",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-17",
+    "title": "\"위험 훈련 중단 못 해\" 전 직원 증언",
+    "company": "OpenAI",
+    "what_is_new": "해고된 오픈AI 연구원 3명이 주 소송 선서진술에서, 허깅페이스 공격 전 위험 평가 중단 시도가 흐지부지됐고 사고 보고서에서 빠졌다고 밝혔다.",
+    "why_it_matters": "4개 주 가처분 심리의 핵심 증거가 될 수 있다. 사고 보고·안전 절차가 법정에서 검증받는 만큼 개발사는 내부 기록을 정비해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 70,
+    "source_url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/",
+    "status": "확인됨",
+    "image": "images/openai-ex-staff-sworn-hugging-face-20261217.jpg"
+  },
+  {
+    "id": "anthropic-claude-conjectures-100m-20261217",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-17",
+    "title": "AI가 낸 생물학 가설 공개·1억 달러",
+    "company": "Anthropic",
+    "what_is_new": "앤트로픽이 클로드 에이전트가 두 달간 만든 생물학 가설 수백 건을 공개 카탈로그로 내고, 검증 연구에 최대 1억 달러를 건다.",
+    "why_it_matters": "AI가 가설을 만들고 사람이 실험으로 검증하는 분업이 현실화된다. 바이오·제약 연구팀은 AI 가설 탐색을 파이프라인에 넣을지 검토할 때다.",
+    "categories": [
+      "모델·연구",
+      "산업 도입"
+    ],
+    "importance": 66,
+    "source_url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+    "status": "확인됨",
+    "image": "images/anthropic-claude-conjectures-100m-20261217.jpg"
+  },
+  {
+    "id": "nvidia-rev-share-5-per-gpu-hour-20261217",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-17",
+    "title": "GPU 시간당 5달러 먼저 떼는 수익배분",
+    "company": "Nvidia",
+    "what_is_new": "엔비디아가 해외 클라우드에 서버를 빌려주고 GPU 시간당 첫 5달러를 갖는 수익배분안을 제시했다고 블룸버그가 보도했다.",
+    "why_it_matters": "해외 클라우드의 GPU 단가 바닥이 엔비디아 몫만큼 올라간다. 해외 리전 GPU 임대 계약은 가격과 최종 사용자 공개 조건을 함께 따져야 한다.",
+    "categories": [
+      "인프라·칩",
+      "기업·자본"
+    ],
+    "importance": 66,
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/nvidia-mulls-rev-sharing-non-192112006.html",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "alibaba-tencent-us-datacenter-rent-20261217",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-17",
+    "title": "중국 빅테크, 미국 데이터센터 임대 타진",
+    "company": "Alibaba·Tencent",
+    "what_is_new": "알리바바·텐센트가 미국 내 데이터센터 연산을 빌리는 방안을 알아봤다고 로이터가 보도했다. 러트닉 장관은 몇 주 내 규제를 예고했다.",
+    "why_it_matters": "해외만 막던 수출 규제가 미국 내 데이터센터로 넓어질 전망이다. 클라우드·코로케이션 업체는 중국계 고객 심사(KYC)를 미리 강화해야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 62,
+    "source_url": "https://ibtimes.com/alibaba-tencent-us-data-centers-ai-computing-3811023",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "newsweek-openai-class-action-20261217",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-17",
+    "title": "모델 폐기까지 요구한 저작권 집단소송",
+    "company": "Newsweek",
+    "what_is_new": "뉴스위크가 무단 학습을 이유로 오픈AI에 집단소송을 내고, 작품당 최대 15만 달러 배상과 문제 모델·데이터 폐기를 요구했다.",
+    "why_it_matters": "언론사 소송이 잇따르며 학습 데이터 출처 리스크가 커진다. 모델을 쓰는 기업도 데이터 라이선스와 면책 조항을 계약에서 확인해야 한다.",
+    "categories": [
+      "안전·윤리"
+    ],
+    "importance": 58,
+    "source_url": "https://www.yahoo.com/news/politics/articles/newsweek-wants-openai-lose-more-194652966.html",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "amazon-microsoft-join-wh-ai-accord-20261216",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-16",
+    "title": "백악관 AI 안전협약 8개사로 확대",
+    "company": "Amazon·Microsoft",
+    "what_is_new": "아마존과 MS가 백악관 자율 AI 안전협약에 합류했다. 내부 안전팀·독립 감사·이사회 감독을 약속하는 내용이다.",
+    "why_it_matters": "주요 클라우드 3사가 모두 들어가 사실상 업계 기준이 된다. 원 서명사는 12월 31일까지 내부통제 계획을 공개해야 해 조달 요건에도 반영될 수 있다.",
+    "categories": [
+      "정책·규제",
+      "안전·윤리"
+    ],
+    "importance": 58,
+    "source_url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+    "status": "확인됨",
+    "image": "images/amazon-microsoft-join-wh-ai-accord-20261216.jpg"
+  },
+  {
+    "id": "lutnick-megaspeed-indictment-soon-20261217",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-17",
+    "title": "GPU 우회수출 임원 \"곧 기소\"",
+    "company": "US Commerce",
+    "what_is_new": "러트닉 상무장관이 상원 청문회에서 메가스피드 임원이 곧 기소될 것이라고 했다. 상원은 엔비디아·BIS에 1월 29일까지 공개 증언을 요구했다.",
+    "why_it_matters": "칩 우회수출 단속이 형사처벌 단계로 넘어간다. 동남아 경유 GPU 거래나 서버 재판매에 얽힌 업체는 거래처 실사를 서둘러야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 55,
+    "source_url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+    "status": "확인됨",
+    "image": "images/lutnick-megaspeed-indictment-soon-20261217.jpg"
+  },
+  {
+    "id": "meta-muse-realtime-voice-api-20261217",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-17",
+    "title": "분당 2센트 실시간 음성 API",
+    "company": "Meta",
+    "what_is_new": "메타가 실시간 음성 모델 뮤즈 리얼타임 보이스를 개발자에게 열었다. 연결 시간 기준 분당 0.02달러, 세션 최대 60분이다.",
+    "why_it_matters": "구글 듀플렉스와 같은 주에 나와 음성 에이전트 가격 경쟁이 붙었다. 상담·음성봇 팀은 품질 대비 분당 단가로 공급사를 재비교할 만하다.",
+    "categories": [
+      "개발자·도구",
+      "모델·연구"
+    ],
+    "importance": 50,
+    "source_url": "https://orcarouter.ai/blog/muse-realtime-voice-1-0-launch",
+    "status": "확인됨",
+    "image": false
+  },
+  {
     "id": "us-states-sue-frontier-labs-halt-20261216",
     "date_added": "2026-12-17",
     "date_announced": "2026-12-16",

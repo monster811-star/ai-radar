@@ -1,5 +1,209 @@
 [
   {
+    "id": "meta-muse-ai-glasses-us-20261216",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-16",
+    "title": "이름 부르면 일 맡는 AI 안경",
+    "company": "Meta",
+    "product": "Muse (Meta AI 안경 미국 베타)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "내가 지은 이름으로 안경 속 AI를 불러 일을 맡기면, 카메라로 보고 뒤에서 처리한 뒤 알려줘요.",
+    "categories": [
+      "웨어러블·안경",
+      "새 입력 방식"
+    ],
+    "idea": "매장 전단 보면 안경이 할인 알림 넣기",
+    "novelty": 3,
+    "popularity": 80,
+    "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "status": "확인됨",
+    "image": "images/meta-muse-ai-glasses-us-20261216.jpg"
+  },
+  {
+    "id": "anthropic-claude-home-screen-widgets-20261214",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-14",
+    "title": "말로 설명하면 생기는 폰 위젯",
+    "company": "Anthropic",
+    "product": "Claude 홈 화면 위젯 (베타)",
+    "price": "Pro·Max·Ultra 구독",
+    "availability": "출시",
+    "what_is_new": "원하는 위젯을 말로 설명하면 AI가 폰 홈 화면용으로 만들어요. 앱을 닫아도 알아서 새로 고쳐져요.",
+    "categories": [
+      "새 입력 방식",
+      "콘텐츠 제작"
+    ],
+    "idea": "단골 주문 현황 위젯 만들어 주기",
+    "novelty": 3,
+    "popularity": 68,
+    "source_url": "https://claude.com/blog/make-widgets",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "meta-instagram-photo-story-video-20261216",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-16",
+    "title": "사진을 짧은 영상으로 바꾸는 스토리",
+    "company": "Meta",
+    "product": "Instagram 사진→스토리 영상 (Muse Image 2·Video 2)",
+    "price": "무료",
+    "availability": "출시",
+    "what_is_new": "인스타 스토리에서 사진 한 장을 스타일 입힌 짧은 영상으로 바꿔요. 메신저 속 AI로 이미지도 고쳐요.",
+    "categories": [
+      "콘텐츠 제작",
+      "SNS 트렌드"
+    ],
+    "idea": "신상 사진을 움직이는 스토리로 만들기",
+    "novelty": 3,
+    "popularity": 66,
+    "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "status": "확인됨",
+    "image": "images/meta-instagram-photo-story-video-20261216.jpg"
+  },
+  {
+    "id": "meta-muse-india-20261215",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-15",
+    "title": "배달·예매까지 대신하는 AI 비서",
+    "company": "Meta",
+    "product": "Muse (인도 출시)",
+    "price": "무료 (유료 월 ₹1,599·₹8,999)",
+    "availability": "출시",
+    "what_is_new": "인도에서 조마토·스위기 배달, 여행·영화 예매를 대신하고 UPI로 결제해요. 아이폰부터 열렸어요.",
+    "categories": [
+      "쇼핑·결제"
+    ],
+    "idea": "AI 비서가 우리 앱으로 주문하게 열기",
+    "novelty": 2,
+    "popularity": 62,
+    "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "status": "확인됨",
+    "image": "images/meta-muse-india-20261215.jpg"
+  },
+  {
+    "id": "google-search-ai-off-schools-20261216",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-16",
+    "title": "학생용 AI 없는 검색 선택권",
+    "company": "Google",
+    "product": "학교용 AI 끈 검색 (FTC 합의)",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "학교가 학생 검색에서 AI 요약·AI 모드·렌즈를 끌 수 있게 돼요. 부모용 설정도 뒤따라요.",
+    "categories": [
+      "참고(규제)"
+    ],
+    "idea": "아이 계정엔 AI 끄기 옵션 넣기",
+    "novelty": 1,
+    "popularity": 58,
+    "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "status": "확인됨",
+    "image": "images/google-search-ai-off-schools-20261216.jpg"
+  },
+  {
+    "id": "johnlewis-chatgpt-sponsored-agent-20261214",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-14",
+    "title": "챗GPT 광고 속 선물 고르는 점원",
+    "company": "John Lewis",
+    "product": "ChatGPT 스폰서 에이전트 (선물 추천 테스트)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "챗GPT 광고에서 대화를 누르면 백화점 AI 점원이 받는 사람·예산을 묻고 선물을 골라줘요.",
+    "categories": [
+      "쇼핑·결제",
+      "매장·리테일"
+    ],
+    "idea": "챗봇 광고에 우리 매장 점원 넣기",
+    "novelty": 4,
+    "popularity": 52,
+    "source_url": "https://www.retailgazette.co.uk/blog/2026/12/john-lewis-sponsored-agent-chatgpt/",
+    "status": "확인됨",
+    "image": "images/johnlewis-chatgpt-sponsored-agent-20261214.jpg"
+  },
+  {
+    "id": "lovable-native-mobile-apps-20261217",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-17",
+    "title": "말로 만드는 내 폰 앱",
+    "company": "Lovable",
+    "product": "네이티브 iOS·Android 앱 만들기",
+    "price": "기존 구독 크레딧 (연말까지 첫 앱 무료)",
+    "availability": "출시",
+    "what_is_new": "만들고 싶은 앱을 글로 설명하면 아이폰·안드로이드 앱과 서버까지 만들고 스토어 제출도 도와줘요.",
+    "categories": [
+      "콘텐츠 제작"
+    ],
+    "idea": "단골 적립 앱 직접 만들어 보기",
+    "novelty": 3,
+    "popularity": 48,
+    "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "google-gemini-live-1-20261216",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-16",
+    "title": "전화 끊어도 일 마치는 음성 AI",
+    "company": "Google",
+    "product": "Gemini Live 1 (Gemini 앱 음성 대화)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "제미나이와 말로 더 자연스럽게 대화하고, 대화를 끝낸 뒤에도 맡긴 일을 마저 해줘요.",
+    "categories": [
+      "새 입력 방식"
+    ],
+    "idea": "음성 상담 끝나도 예약 마저 잡기",
+    "novelty": 2,
+    "popularity": 48,
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "debenhams-virtual-stylist-20261215",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-15",
+    "title": "내 사진에 옷 입혀보는 스타일리스트",
+    "company": "Debenhams Group",
+    "product": "Virtual Stylist (전 패션 상품 가상 착용)",
+    "price": "무료",
+    "availability": "출시",
+    "what_is_new": "내 사진을 올리면 그룹 전 브랜드 옷을 입은 모습을 몇 초 만에 보여줘요. 색·무늬도 바꿔 봐요.",
+    "categories": [
+      "패션·뷰티"
+    ],
+    "idea": "전 상품에 내 사진 입어보기 넣기",
+    "novelty": 3,
+    "popularity": 45,
+    "source_url": "https://365retail.co.uk/debenhams-group-google-cloud-virtual-stylist/",
+    "status": "확인됨",
+    "image": "images/debenhams-virtual-stylist-20261215.jpg"
+  },
+  {
+    "id": "google-flow-agent-20261215",
+    "date_added": "2026-12-18",
+    "date_announced": "2026-12-15",
+    "title": "대화로 짧은 영화 찍는 AI 감독",
+    "company": "Google",
+    "product": "Flow 에이전트 (얼리 액세스)",
+    "price": "Google AI Ultra 구독",
+    "availability": "출시",
+    "what_is_new": "채팅 한 곳에서 장면 계획·촬영·음악·편집까지 해 1분짜리 영상을 만들어요. 부분만 고칠 수도 있어요.",
+    "categories": [
+      "콘텐츠 제작"
+    ],
+    "idea": "신제품 1분 영상 대화로 만들기",
+    "novelty": 3,
+    "popularity": 44,
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "status": "확인됨",
+    "image": "images/google-flow-agent-20261215.jpg"
+  },
+  {
     "id": "amazon-echo-show-16-20261216",
     "date_added": "2026-12-17",
     "date_announced": "2026-12-16",
