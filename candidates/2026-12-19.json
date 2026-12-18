@@ -1,0 +1,36 @@
+[
+  {
+    "id": "openai-chatgpt-dots-apple-watch-20261218",
+    "date_announced": "2026-12-18",
+    "title": "손목에서 부르는 내 AI 비서",
+    "company": "OpenAI",
+    "product": "ChatGPT Apple Watch 앱 (Dots 전용)",
+    "price": "ChatGPT 유료 구독 (Plus·Pro·Business)",
+    "availability": "출시",
+    "what_is_new": "애플워치에서 내 AI 비서에게 전화·메시지로 일을 맡겨요. 집 조명·알림·연락처도 연결돼요.",
+    "categories": ["웨어러블·안경", "새 입력 방식"],
+    "idea": "손목에 말 걸어 픽업 주문 넣기",
+    "novelty": 3,
+    "popularity": 72,
+    "source_url": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/",
+    "status": "확인됨",
+    "evidence": "TechTimes 2026-12-18 05:40 EST·MacRumors 2026-12-18·9to5Mac 2026-12-17: watchOS 26+ ChatGPT 워치 앱, Dot에 메시지·음성 통화·받아쓰기, 컴플리케이션, Apple Home·연락처·미리알림·알람 연동, Plus·Pro·Business 유료 플랜, 순차 배포. 인기: MacRumors·Engadget·9to5Mac·TechTimes·iGeeksBlog·TalkAndroid 등 10곳+ → 72"
+  },
+  {
+    "id": "anthropic-claude-voice-tasks-quick-write-20261217",
+    "date_announced": "2026-12-17",
+    "title": "말로 일 맡기고 받아쓰는 AI",
+    "company": "Anthropic",
+    "product": "Claude 음성 작업·Quick Write·Live Translate (베타)",
+    "price": "무료 (작업·통역은 Pro·Max·Ultra)",
+    "availability": "출시",
+    "what_is_new": "말하는 도중 문서·슬라이드 작업을 맡기고, 컴퓨터 어디서든 말로 글을 써요. 폰 하나로 두 사람 통역도 해요.",
+    "categories": ["새 입력 방식", "콘텐츠 제작"],
+    "idea": "외국인 손님과 폰 하나로 통역하기",
+    "novelty": 3,
+    "popularity": 70,
+    "source_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "status": "확인됨",
+    "evidence": "TechCrunch 2026-12-17 10:00 PST: 음성 모드로 프레젠테이션·문서·스프레드시트 작업 시작(Pro·Max·Ultra·Team), 데스크톱 Quick Write 받아쓰기(Mac·Windows·Linux, Free 포함), Live Translate 베타(iOS·Android, Pro 이상), 받아쓰기 60개·음성 50개 언어. 인기: TechCrunch·MacRumors·Tom's Guide·Engadget·Yahoo Tech·Unite.AI 등 → 70"
+  }
+]
