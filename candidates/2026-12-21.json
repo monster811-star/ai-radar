@@ -1,0 +1,19 @@
+[
+  {
+    "id": "openai-chatgpt-gpt-live-1-2-video-20261218",
+    "date_announced": "2026-12-18",
+    "title": "보면서 동시에 말하는 음성 AI",
+    "company": "OpenAI",
+    "product": "ChatGPT Voice GPT-Live-1.2 (실시간 영상·화면 공유)",
+    "price": "Plus·Pro 이상 (무료·Go는 음성만)",
+    "availability": "출시",
+    "what_is_new": "말하는 도중에도 카메라나 휴대폰 화면을 계속 보며 대답해요. 보여주면서 끼어들어 물어볼 수 있어요.",
+    "categories": ["새 입력 방식"],
+    "idea": "카메라로 상품 비추며 직원처럼 상담하기",
+    "novelty": 3,
+    "popularity": 72,
+    "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "status": "확인됨",
+    "evidence": "OpenAI 발표·ChatGPT 릴리스 노트(2026-12-18): GPT-Live-1.2가 ChatGPT Voice에 배포, Plus·Pro·Business·Enterprise는 iOS·Android에서 카메라·화면 공유 가능, 무료·Go는 GPT-Live-1.2 Quip 음성만, 새 음성 15종. 인기: 9to5Mac·The Next Web·Android Headlines·Neowin·Tom's Guide(AOL)·Unite.AI·Crypto Briefing 등 → 72"
+  }
+]
