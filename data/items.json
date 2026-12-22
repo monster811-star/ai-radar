@@ -1,5 +1,89 @@
 [
   {
+    "id": "amazon-photos-alexa-plus-20261216",
+    "date_added": "2026-12-23",
+    "date_announced": "2026-12-16",
+    "title": "말로 찾고 정리하는 사진첩",
+    "company": "Amazon",
+    "product": "Amazon Photos 앱 Alexa+ 사진 검색·요약",
+    "price": "Prime 회원 또는 Alexa+ 구독 ($19.99/월)",
+    "availability": "출시",
+    "what_is_new": "\"일본 여행 사진 정리해줘\"라고 말하면 찾아서 앨범과 슬라이드쇼로 만들어 줘요.",
+    "categories": [
+      "콘텐츠 제작",
+      "홈·로봇"
+    ],
+    "idea": "고객 사진을 말 한마디로 앨범 만들어 주기",
+    "novelty": 3,
+    "popularity": 60,
+    "source_url": "https://www.androidheadlines.com/2026/12/amazon-brings-alexa-to-amazon-photos-app-us.html",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "friend-pendant-agent-20261222",
+    "date_added": "2026-12-23",
+    "date_announced": "2026-12-22",
+    "title": "심부름까지 해주는 목걸이 AI",
+    "company": "Friend",
+    "product": "Friend 펜던트 에이전트 (월 999달러 플랜)",
+    "price": "펜던트+소프트웨어 월 $999 · 웹 챗봇 월 $199",
+    "availability": "공개만",
+    "what_is_new": "말동무 목걸이가 웹을 뒤지고 대신 물건도 사요. 기기를 사는 대신 월 구독으로 빌려 써요.",
+    "categories": [
+      "웨어러블·안경",
+      "쇼핑·결제"
+    ],
+    "idea": "목걸이에 말하면 주문까지 끝내는 서비스 만들기",
+    "novelty": 4,
+    "popularity": 58,
+    "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "status": "확인됨",
+    "image": "images/friend-pendant-agent-20261222.jpg"
+  },
+  {
+    "id": "kakao-kanana-business-connect-20261216",
+    "date_added": "2026-12-23",
+    "date_announced": "2026-12-16",
+    "title": "카톡 채널 속 주문받는 AI 점원",
+    "company": "카카오",
+    "product": "Kanana Business Connect (카나나 비즈니스 커넥트)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "브랜드 카톡 채널에서 AI가 상품을 추천하고 주문·결제까지 받아요. 결제는 내가 확인 후 승인해요.",
+    "categories": [
+      "쇼핑·결제",
+      "매장·리테일"
+    ],
+    "idea": "카톡 채널에 상담부터 결제까지 AI 점원 두기",
+    "novelty": 3,
+    "popularity": 55,
+    "source_url": "https://www.kakaocorp.com/page/detail/12231",
+    "status": "확인됨",
+    "image": "images/kakao-kanana-business-connect-20261216.jpg"
+  },
+  {
+    "id": "youtube-effect-maker-make-with-ai-20261220",
+    "date_added": "2026-12-23",
+    "date_announced": "2026-12-20",
+    "title": "말로 설명하면 쇼츠 효과 제작",
+    "company": "YouTube",
+    "product": "Effect Maker 'Make with AI' (Shorts 효과 만들기)",
+    "price": "무료",
+    "availability": "출시",
+    "what_is_new": "만들고 싶은 카메라 효과를 대화로 설명하면 AI가 대신 만들어요. 다른 사람도 그 효과를 쓸 수 있어요.",
+    "categories": [
+      "콘텐츠 제작",
+      "SNS 트렌드"
+    ],
+    "idea": "브랜드 쇼츠 필터를 말로 만들어 배포하기",
+    "novelty": 3,
+    "popularity": 45,
+    "source_url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/",
+    "status": "확인됨",
+    "image": "images/youtube-effect-maker-make-with-ai-20261220.jpg"
+  },
+  {
     "id": "openai-chatgpt-gpt-live-1-2-video-20261218",
     "date_added": "2026-12-21",
     "date_announced": "2026-12-18",
