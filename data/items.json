@@ -1,5 +1,45 @@
 [
   {
+    "id": "amazon-instinct-alexa-shopping-20261221",
+    "date_added": "2026-12-24",
+    "date_announced": "2026-12-21",
+    "title": "문자로 물으면 상품 골라주는 비서",
+    "company": "Amazon",
+    "product": "Alexa for Shopping × Instinct 연동",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "문자 속 AI 비서에게 물으면 아마존 상품을 골라 줘요. 결제는 아마존 앱으로 넘어가서 해요.",
+    "categories": [
+      "쇼핑·결제"
+    ],
+    "idea": "문자 대화로 추천하고 결제는 자사 앱에 잇기",
+    "novelty": 3,
+    "popularity": 72,
+    "source_url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    "status": "확인됨",
+    "image": "images/amazon-instinct-alexa-shopping-20261221.jpg"
+  },
+  {
+    "id": "snap-camera-roll-understanding-20261217",
+    "date_added": "2026-12-24",
+    "date_announced": "2026-12-17",
+    "title": "내 사진첩 보고 피드 맞추는 AI",
+    "company": "Snap",
+    "product": "Snapchat Camera Roll understanding (업데이트)",
+    "price": "무료",
+    "availability": "출시",
+    "what_is_new": "허락하면 AI가 폰 사진과 스크린샷을 읽어 보여줄 콘텐츠와 광고를 골라요. 스크린샷만 허용도 돼요.",
+    "categories": [
+      "SNS 트렌드"
+    ],
+    "idea": "고객이 고른 사진으로 추천 맞춤하기",
+    "novelty": 2,
+    "popularity": 35,
+    "source_url": "https://socialmediatoday.com/news/snapchat-wants-to-scan-devices-for-user-information/886272/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
     "id": "amazon-photos-alexa-plus-20261216",
     "date_added": "2026-12-23",
     "date_announced": "2026-12-16",
