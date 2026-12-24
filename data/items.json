@@ -1,5 +1,46 @@
 [
   {
+    "id": "meta-muse-network-20261221",
+    "date_added": "2026-12-25",
+    "date_announced": "2026-12-21",
+    "title": "친구 AI끼리 약속 잡는 네트워크",
+    "company": "Meta",
+    "product": "Muse Network (+ 공유 Spaces)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "내 AI 비서가 친구의 AI 비서와 직접 대화해 일정과 계획을 맞춰요. 서로 허락한 친구끼리만 연결돼요.",
+    "categories": [
+      "SNS 트렌드",
+      "새 입력 방식"
+    ],
+    "idea": "고객 AI끼리 예약 시간 맞추게 하기",
+    "novelty": 4,
+    "popularity": 76,
+    "source_url": "https://9to5mac.com/2026/12/21/meta-muse-network/",
+    "status": "확인됨",
+    "image": "images/meta-muse-network-20261221.jpg"
+  },
+  {
+    "id": "gm-onstar-ai-assistant-20261222",
+    "date_added": "2026-12-25",
+    "date_announced": "2026-12-22",
+    "title": "말로 차 기능 다루는 순정 AI 비서",
+    "company": "GM",
+    "product": "OnStar AI Assistant (Cadillac Lyriq 배포 시작)",
+    "price": "OnStar Basics 포함 (추가 요금 없음)",
+    "availability": "출시",
+    "what_is_new": "운전 중 말로 시트·공조·조명을 바꾸고 충전소도 찾아줘요. 신호가 끊겨도 차 안 기능은 그대로 돼요.",
+    "categories": [
+      "새 입력 방식"
+    ],
+    "idea": "매장 기기도 말로 조작하게 만들기",
+    "novelty": 3,
+    "popularity": 60,
+    "source_url": "https://thenextweb.com/news/gm-onstar-ai-assistant-cadillac-lyriq-gemini-rollout",
+    "status": "확인됨",
+    "image": "images/gm-onstar-ai-assistant-20261222.jpg"
+  },
+  {
     "id": "amazon-instinct-alexa-shopping-20261221",
     "date_added": "2026-12-24",
     "date_announced": "2026-12-21",
