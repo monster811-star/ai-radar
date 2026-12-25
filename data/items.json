@@ -1,5 +1,47 @@
 [
   {
+    "id": "kakao-hearts-20261221",
+    "date_added": "2026-12-26",
+    "date_announced": "2026-12-21",
+    "title": "두 손가락으로 부르는 카톡 비서",
+    "company": "카카오",
+    "product": "하츠 (Hearts, 옛 카나나 스페이스) 시범 서비스 사전 신청",
+    "price": null,
+    "availability": "사전예약",
+    "what_is_new": "카톡 어느 화면에서든 두 손가락으로 밀면 비서가 나와 안 읽은 대화 요약·답장·일정 안내를 해줘요.",
+    "categories": [
+      "새 입력 방식",
+      "SNS 트렌드"
+    ],
+    "idea": "앱 어디서든 쓸어 올려 직원 부르기 만들기",
+    "novelty": 4,
+    "popularity": 56,
+    "source_url": "https://www.newsis.com/view/NISX20261222_0003918614",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "deezer-ai-music-filter-20261221",
+    "date_added": "2026-12-26",
+    "date_announced": "2026-12-21",
+    "title": "AI로만 만든 노래 숨기는 스위치",
+    "company": "Deezer",
+    "product": "AI 음악 필터 (Manage AI content)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "설정 한 번만 켜면 AI로만 만든 곡과 그 가수가 검색에서 사라져요. 언제든 다시 끌 수 있어요.",
+    "categories": [
+      "SNS 트렌드",
+      "콘텐츠 제작"
+    ],
+    "idea": "매장 플레이리스트에 AI곡 거르기 넣기",
+    "novelty": 3,
+    "popularity": 52,
+    "source_url": "https://newsroom-deezer.com/2026/12/deezer-activates-ai-music-filter/",
+    "status": "확인됨",
+    "image": "images/deezer-ai-music-filter-20261221.jpg"
+  },
+  {
     "id": "meta-muse-network-20261221",
     "date_added": "2026-12-25",
     "date_announced": "2026-12-21",
