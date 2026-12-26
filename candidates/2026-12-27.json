@@ -1,0 +1,36 @@
+[
+  {
+    "id": "rabbit-r1-os3-20261224",
+    "date_announced": "2026-12-24",
+    "title": "여러 PC의 AI 비서 부리는 리모컨",
+    "company": "Rabbit",
+    "product": "R1 (OS3 업데이트)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "손바닥 기기에 말하면 내 컴퓨터 최대 20대에 깔린 AI 비서가 일을 나눠 해요. 대기 시간도 30시간 넘게 늘었어요.",
+    "categories": ["새 입력 방식"],
+    "idea": "말 한마디로 여러 기기에 일 시키는 리모컨 만들기",
+    "novelty": 3,
+    "popularity": 57,
+    "source_url": "https://chipdispatch.com/articles/20-devices-one-r1-os3-drives-rabbits-claimed-hardware-rebirth",
+    "status": "확인됨",
+    "evidence": "Chip Dispatch(2026-12-24)·AiLookout·Emergent(12-25)가 The Verge 보도를 인용: 9월 PC용으로 나온 OS3가 R1에 업데이트로 배포, 계정당 최대 20대 기기의 에이전트를 R1이 음성 리모컨으로 관리, 대기 6시간→30~40시간(CEO 발언). 인기: The Verge 단독 보도 + 재작성 애그리게이터 다수, 다른 주요 매체 후속 없음 → 57"
+  },
+  {
+    "id": "memomind-one-korea-preorder-20261223",
+    "date_announced": "2026-12-23",
+    "title": "스피커 달린 회의록 AI 안경",
+    "company": "MemoMind",
+    "product": "MemoMind ONE 국내 사전예약",
+    "price": null,
+    "availability": "사전예약",
+    "what_is_new": "안경다리 스피커로 이어폰 없이 듣고, 회의를 요약하고 53개 언어를 바로 번역해줘요. 국내 사전예약이 열렸어요.",
+    "categories": ["웨어러블·안경"],
+    "idea": "직원 안경으로 외국어 손님 응대하기",
+    "novelty": 2,
+    "popularity": 24,
+    "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284390",
+    "status": "확인됨",
+    "evidence": "비즈니스코리아(2026-12-23 09:00 입력): 국내 출시 앞두고 공식 네이버 스마트스토어 사전예약, 정가 20% 할인+3만원 쿠폰, 하만카돈 튜닝 오픈 스피커, AI 회의록·메모리, 53개 언어 실시간 번역·자막. XGIMI 계열 브랜드, 6월 해외 주문 시작 제품의 한국 사전예약이라는 새 사건. 인기: 국내 보도자료성 기사 1건 외 픽업 확인 안 됨 → 24"
+  }
+]

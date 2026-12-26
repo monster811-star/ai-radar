@@ -1,5 +1,45 @@
 [
   {
+    "id": "rabbit-r1-os3-20261224",
+    "date_added": "2026-12-27",
+    "date_announced": "2026-12-24",
+    "title": "여러 PC의 AI 비서 부리는 리모컨",
+    "company": "Rabbit",
+    "product": "R1 (OS3 업데이트)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "손바닥 기기에 말하면 내 컴퓨터 최대 20대에 깔린 AI 비서가 일을 나눠 해요. 대기 시간도 30시간 넘게 늘었어요.",
+    "categories": [
+      "새 입력 방식"
+    ],
+    "idea": "말 한마디로 여러 기기에 일 시키는 리모컨 만들기",
+    "novelty": 3,
+    "popularity": 57,
+    "source_url": "https://chipdispatch.com/articles/20-devices-one-r1-os3-drives-rabbits-claimed-hardware-rebirth",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "memomind-one-korea-preorder-20261223",
+    "date_added": "2026-12-27",
+    "date_announced": "2026-12-23",
+    "title": "스피커 달린 회의록 AI 안경",
+    "company": "MemoMind",
+    "product": "MemoMind ONE 국내 사전예약",
+    "price": null,
+    "availability": "사전예약",
+    "what_is_new": "안경다리 스피커로 이어폰 없이 듣고, 회의를 요약하고 53개 언어를 바로 번역해줘요. 국내 사전예약이 열렸어요.",
+    "categories": [
+      "웨어러블·안경"
+    ],
+    "idea": "직원 안경으로 외국어 손님 응대하기",
+    "novelty": 2,
+    "popularity": 24,
+    "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284390",
+    "status": "확인됨",
+    "image": "images/memomind-one-korea-preorder-20261223.jpg"
+  },
+  {
     "id": "kakao-hearts-20261221",
     "date_added": "2026-12-26",
     "date_announced": "2026-12-21",
