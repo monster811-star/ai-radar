@@ -11,9 +11,16 @@ if ! claude -p "reply with exactly: AUTH_OK" --max-turns 1 2>/dev/null | grep -q
   echo "## ⚠️  인증 만료: claude 로그인 세션이 끊겼습니다. 수집을 건너뜁니다."
   echo "##     해결: 터미널에서 'claude' 실행 후 /login 하면 복구됩니다."
   echo "####################################################################"
+  # macOS 알림: 만료된 날 아침 바로 눈에 띄게 알린다 (만료가 풀릴 때까지 매일 반복).
+  /usr/bin/osascript -e 'display notification "로그인 세션이 만료돼 오늘 수집을 건너뛰었어요. 터미널에서 claude 실행 후 /login 하면 복구됩니다." with title "⚠️ AI 레이더 — 로그인 필요" sound name "Glass"' 2>/dev/null || true
+  # 알림을 놓쳐도 보이도록 데스크톱에 메모 파일을 남긴다.
+  echo "AI 레이더 자동 수집이 로그인 만료로 멈췄습니다 ($(date '+%F %T')).
+터미널에서 'claude' 실행 후 /login 하면 복구됩니다. 복구 뒤 ~/ai-radar/scripts/daily.sh 를 한 번 돌리면 오늘자를 따라잡습니다." > "$HOME/Desktop/AI레이더-로그인필요.txt" 2>/dev/null || true
   echo "=== $(date '+%F %T') 종료 (인증 실패)"
   exit 0
 fi
+# 정상 인증이면 이전에 남긴 '로그인 필요' 메모를 치운다.
+rm -f "$HOME/Desktop/AI레이더-로그인필요.txt" 2>/dev/null || true
 echo "--- [1/2] AI 제품 레이더 ---"
 claude -p "UPDATE.md 절차를 오늘(${TODAY}) 기준으로 그대로 실행해.
 1) 후보는 candidates/${TODAY}.json에 쓰고 merge.py로 반영한다. 각 후보는 UPDATE.md의 '인기 점수 매기기'대로 웹 검색으로 popularity(0~100)를 반드시 채운다. 신규가 0개여도 daily.json은 갱신한다.
