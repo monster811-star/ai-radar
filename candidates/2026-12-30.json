@@ -1,0 +1,36 @@
+[
+  {
+    "id": "tesla-fsd-grok-voice-tap-to-go-20261225",
+    "date_announced": "2026-12-25",
+    "title": "말로 출발시키는 자율주행",
+    "company": "Tesla",
+    "product": "FSD v15.2 (Grok 음성 제어·Tap to Go)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "말 한마디로 자율주행을 켜고 속도·경로·목적지를 바꿔요. 화면 속 빈자리를 누르면 차가 그 자리로 가요.",
+    "categories": ["새 입력 방식"],
+    "idea": "말 한마디로 매장 앞 픽업 자리 안내하기",
+    "novelty": 4,
+    "popularity": 60,
+    "source_url": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
+    "status": "확인됨",
+    "evidence": "Not a Tesla App·TeslaNorth(URL 2026/12/25)·Drive Tesla Canada·Chip Dispatch: 소프트웨어 2026.44.25.15(FSD v15.2)가 12/24 직원, 12/25 얼리액세스 오너(미국·캐나다 HW4)에게 배포. Grok에게 말로 자율주행 시작·속도 프로필·경로·경유지·목적지 변경, Tap to Go(Reality View 터치 → 해당 자리 주차·정차·차고 빠져나오기, 시속 15마일 이하). autoevolution 12/30 확대 배포 보도. 12/8 Electrek 예고 이후 실제 배포라 새 사건. 인기: 테슬라 전문 매체·애그리게이터 다수, 소셜 영상 반응 있으나 Verge·Electrek·CNBC 등 주요 매체 v15.2 단독 보도는 확인 안 됨 → 60"
+  },
+  {
+    "id": "oxtak-watch-20261228",
+    "date_announced": "2026-12-28",
+    "title": "폰 없이 혼자 도는 AI 챗봇 시계",
+    "company": "Oxtak",
+    "product": "Oxtak Watch",
+    "price": "선착순 1,000대 199달러 · 정가 299달러 (예약금 5달러)",
+    "availability": "사전예약",
+    "what_is_new": "휴대폰 연결 없이 시계가 직접 통신하며 AI 챗봇과 대화해요. 1년 해외 데이터가 기본으로 들어 있어요.",
+    "categories": ["웨어러블·안경", "새 입력 방식"],
+    "idea": "폰 없이 손목으로 묻는 매장 직원용 비서 만들기",
+    "novelty": 3,
+    "popularity": 35,
+    "source_url": "https://www.notebookcheck.net/Oxtak-Watch-runs-xAI-s-Grok-Bot-AI-chatbot-in-a-4G-LTE-smartwatch.1490397.0.html",
+    "status": "확인됨",
+    "evidence": "Techaeris(URL 2026/12/28)·GSM Global News(d20261228)·AndroidGuys(12/29)·Notebookcheck: 12월 28일 Omate 디자인 Oxtak Watch 공개, Grok Bot 내장·eSIM LTE 단독 동작·1.6인치 AMOLED·SIMO 1년 글로벌 데이터. oxtak.com에서 5달러 예약, 파운더스 에디션 199달러(1,000대)·정가 299달러, 2027년 3월 구매 링크·5월 첫 배송, CES 2027 전시. 인기: Notebookcheck·AndroidGuys·Techaeris 등 중소 테크 매체와 애그리게이터 위주, 주요 매체 보도 없음 → 35"
+  }
+]

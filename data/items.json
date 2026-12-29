@@ -1,5 +1,46 @@
 [
   {
+    "id": "tesla-fsd-grok-voice-tap-to-go-20261225",
+    "date_added": "2026-12-30",
+    "date_announced": "2026-12-25",
+    "title": "말로 출발시키는 자율주행",
+    "company": "Tesla",
+    "product": "FSD v15.2 (Grok 음성 제어·Tap to Go)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "말 한마디로 자율주행을 켜고 속도·경로·목적지를 바꿔요. 화면 속 빈자리를 누르면 차가 그 자리로 가요.",
+    "categories": [
+      "새 입력 방식"
+    ],
+    "idea": "말 한마디로 매장 앞 픽업 자리 안내하기",
+    "novelty": 4,
+    "popularity": 60,
+    "source_url": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
+    "status": "확인됨",
+    "image": "images/tesla-fsd-grok-voice-tap-to-go-20261225.jpg"
+  },
+  {
+    "id": "oxtak-watch-20261228",
+    "date_added": "2026-12-30",
+    "date_announced": "2026-12-28",
+    "title": "폰 없이 혼자 도는 AI 챗봇 시계",
+    "company": "Oxtak",
+    "product": "Oxtak Watch",
+    "price": "선착순 1,000대 199달러 · 정가 299달러 (예약금 5달러)",
+    "availability": "사전예약",
+    "what_is_new": "휴대폰 연결 없이 시계가 직접 통신하며 AI 챗봇과 대화해요. 1년 해외 데이터가 기본으로 들어 있어요.",
+    "categories": [
+      "웨어러블·안경",
+      "새 입력 방식"
+    ],
+    "idea": "폰 없이 손목으로 묻는 매장 직원용 비서 만들기",
+    "novelty": 3,
+    "popularity": 35,
+    "source_url": "https://www.notebookcheck.net/Oxtak-Watch-runs-xAI-s-Grok-Bot-AI-chatbot-in-a-4G-LTE-smartwatch.1490397.0.html",
+    "status": "확인됨",
+    "image": "images/oxtak-watch-20261228.jpg"
+  },
+  {
     "id": "meizu-ai-cube-preorder-20261228",
     "date_added": "2026-12-29",
     "date_announced": "2026-12-28",
