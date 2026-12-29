@@ -1,5 +1,157 @@
 [
   {
+    "id": "china-draft-ai-law-first-reading-20261228",
+    "date_added": "2026-12-29",
+    "date_announced": "2026-12-28",
+    "title": "중국 첫 AI 기본법 초안 상정",
+    "company": "중국 전국인대 상무위원회",
+    "what_is_new": "6장 81조 AI법 초안이 전인대 상무위 1독에 올랐다. 등급·분류별 관리와 보안 의무 위반 책임을 담았다.",
+    "why_it_matters": "중국 전역에 통하는 첫 AI 법률이라, 중국에서 모델·서비스를 내는 기업은 등급 분류와 책임 규정에 맞춰 대비해야 한다.",
+    "categories": [
+      "정책·규제"
+    ],
+    "importance": 82,
+    "source_url": "https://www.globaltimes.cn/page/202612/1377019.shtml",
+    "status": "확인됨",
+    "image": "images/china-draft-ai-law-first-reading-20261228.jpg"
+  },
+  {
+    "id": "us-chip-export-act-unsigned-law-20261227",
+    "date_added": "2026-12-29",
+    "date_announced": "2026-12-27",
+    "title": "칩 수출통제법, 서명 없이 발효",
+    "company": "미국 백악관",
+    "what_is_new": "트럼프가 서명하겠다던 말을 뒤집고 서명을 거부했지만, 거부권은 쓰지 않아 법은 1월 1일 발효된다. 블랙웰은 중국 판매가 금지된다.",
+    "why_it_matters": "대통령 반대와 상관없이 통제가 확정됐다. 칩 추적과 의회 사전 통보 절차가 생기므로 아시아 GPU 조달·재판매 계약을 다시 점검해야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 80,
+    "source_url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+    "status": "확인됨",
+    "image": "images/us-chip-export-act-unsigned-law-20261227.jpg"
+  },
+  {
+    "id": "openai-q4-revenue-miss-ft-20261228",
+    "date_added": "2026-12-29",
+    "date_announced": "2026-12-28",
+    "title": "4분기 매출 목표 미달 보도",
+    "company": "OpenAI",
+    "what_is_new": "FT는 오픈AI가 4분기 내부 매출 목표를 못 채웠고 한 분기에 약 140억달러를 태웠다고 보도했다. 오라클·코어위브·네비우스 주가가 3~6% 빠졌다.",
+    "why_it_matters": "최대 수요처의 돈줄이 흔들리면 AI 인프라 계약 전체가 흔들린다. 오픈AI 의존도가 큰 클라우드·칩 계약은 상대방 위험을 따져봐야 한다.",
+    "categories": [
+      "기업·자본",
+      "인프라·칩"
+    ],
+    "importance": 76,
+    "source_url": "https://www.aiaffairs.com/markets/openai-suppliers-fall-reported-revenue-miss/",
+    "status": "확인됨",
+    "image": "images/openai-q4-revenue-miss-ft-20261228.jpg"
+  },
+  {
+    "id": "china-payment-firms-ai-hack-20261226",
+    "date_added": "2026-12-29",
+    "date_announced": "2026-12-26",
+    "title": "AI 해킹, 중국 결제사 50곳 털어",
+    "company": "Kingdee·Yonyou 고객사",
+    "what_is_new": "해커가 AI로 ERP와 은행을 직결한 연결의 약점을 노려 결제사 50곳 넘는 곳의 정산계좌를 공격했다. 한 곳은 수백만 위안을 잃었다.",
+    "why_it_matters": "ERP와 은행을 직접 잇는 자동 이체가 AI 공격의 표적이 됐다. 기업 재무팀은 송금에 사람 승인 단계를 추가해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "산업 도입"
+    ],
+    "importance": 63,
+    "source_url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
+    "status": "확인됨",
+    "image": "images/china-payment-firms-ai-hack-20261226.jpg"
+  },
+  {
+    "id": "anthropic-umber-finch-removed-20261228",
+    "date_added": "2026-12-29",
+    "date_announced": "2026-12-28",
+    "title": "몰래 넣은 기기 점검 모듈 철회",
+    "company": "Anthropic",
+    "what_is_new": "클로드 데스크톱이 기기 정보 130여 항목을 몰래 모으던 모듈을 껐다. 계정 재판매를 잡는 시험이었다고 해명했다.",
+    "why_it_matters": "공지 없는 수집이 신뢰 문제로 번졌다. 사내에 AI 데스크톱 앱을 쓰는 기업은 앱이 무엇을 수집하는지 보안 심사로 확인해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "개발자·도구"
+    ],
+    "importance": 60,
+    "source_url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+    "status": "확인됨",
+    "image": "images/anthropic-umber-finch-removed-20261228.jpg"
+  },
+  {
+    "id": "mistral-vibe-sandbox-intrusion-20261227",
+    "date_added": "2026-12-29",
+    "date_announced": "2026-12-27",
+    "title": "코딩 에이전트 작업공간 침입",
+    "company": "Mistral AI",
+    "what_is_new": "미스트랄이 11월 3~4일에 만든 Vibe 샌드박스에 외부인이 들어갔다고 사용자에게 알렸다. 코드와 키가 새 나갔을 수 있다.",
+    "why_it_matters": "클라우드 코딩 에이전트에 넣은 토큰도 유출 경로가 된다. 에이전트에는 짧게 쓰고 버리는 자격증명만 주고, 관련 키는 바로 교체해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "개발자·도구"
+    ],
+    "importance": 57,
+    "source_url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+    "status": "확인됨",
+    "image": "images/mistral-vibe-sandbox-intrusion-20261227.jpg"
+  },
+  {
+    "id": "megaspeed-charged-singapore-20261228",
+    "date_added": "2026-12-29",
+    "date_announced": "2026-12-28",
+    "title": "엔비디아 서버 빼돌린 업체 기소",
+    "company": "Megaspeed",
+    "what_is_new": "싱가포르가 엔비디아 칩이 든 서버 576대(약 1억6,200만달러)를 불법으로 넘긴 혐의로 메가스피드를 기소했다. 미국보다 먼저 처벌에 나섰다.",
+    "why_it_matters": "동남아 GPU 우회 경로가 실제 형사 처벌로 이어졌다. 동남아 리셀러에게서 GPU를 사거나 빌리면 최종 사용처 확인 서류를 갖춰야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 55,
+    "source_url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    "status": "확인됨",
+    "image": "images/megaspeed-charged-singapore-20261228.jpg"
+  },
+  {
+    "id": "nvidia-kinahan-bribery-probe-20261227",
+    "date_added": "2026-12-29",
+    "date_announced": "2026-12-27",
+    "title": "범죄조직, 칩 공급망에 뇌물 의혹",
+    "company": "Nvidia",
+    "what_is_new": "선데이타임스는 아일랜드 카르텔이 중동 칩 공급을 노리고 엔비디아 고위 직원에게 현금 10만달러를 건넸다고 보도했다. 엔비디아는 조사 중이다.",
+    "why_it_matters": "중동 유통망이 우회 경로로 의심받으면 그 지역의 출하 심사가 더 까다로워진다. 중동에서 GPU를 받는 계약은 납기가 늦어질 수 있다.",
+    "categories": [
+      "인프라·칩",
+      "안전·윤리"
+    ],
+    "importance": 52,
+    "source_url": "https://www.cna.com.tw/news/aopl/202612270159.aspx",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "canada-cohere-funding-scrutiny-20261227",
+    "date_added": "2026-12-29",
+    "date_announced": "2026-12-27",
+    "title": "코히어 정부지원 조건 공개 압박",
+    "company": "Cohere·캐나다 정부",
+    "what_is_new": "캐나다 정부가 코히어에 최대 16억달러를 단계적으로 투자하는 조건을 공개하라는 요구가 커졌다. 짐 발실리 전 블랙베리 CEO가 기업가치를 문제 삼았다.",
+    "why_it_matters": "국가 대표 AI 육성책이 투명성 시비에 걸렸다. 소버린 AI 지원을 받는 기업은 지분·조건 공개 요구에 대비해야 한다.",
+    "categories": [
+      "정책·규제",
+      "기업·자본"
+    ],
+    "importance": 38,
+    "source_url": "https://www.aiaffairs.com/government/canada-cohere-investment-scrutiny/",
+    "status": "확인됨",
+    "image": "images/canada-cohere-funding-scrutiny-20261227.jpg"
+  },
+  {
     "id": "deepmind-gemini-cryptanalysis-safeguards-20261227",
     "date_added": "2026-12-28",
     "date_announced": "2026-12-27",

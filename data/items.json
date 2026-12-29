@@ -1,5 +1,26 @@
 [
   {
+    "id": "meizu-ai-cube-preorder-20261228",
+    "date_added": "2026-12-29",
+    "date_announced": "2026-12-28",
+    "title": "폰 옆에 드는 작은 AI 네모 기기",
+    "company": "Meizu",
+    "product": "AI 小方块 (AI Cube) 사전예약",
+    "price": null,
+    "availability": "사전예약",
+    "what_is_new": "99g 정사각 화면 기기가 폰과 따로 AI 비서 역할을 해요. 받침을 바꾸면 책상 로봇·차량 비서가 돼요.",
+    "categories": [
+      "새 입력 방식",
+      "홈·로봇"
+    ],
+    "idea": "받침만 바꿔 계산대·책상용 AI 비서 만들기",
+    "novelty": 4,
+    "popularity": 42,
+    "source_url": "https://news.mydrivers.com/1/1176/1176499.htm",
+    "status": "확인됨",
+    "image": "images/meizu-ai-cube-preorder-20261228.jpg"
+  },
+  {
     "id": "meta-glasses-netherlands-sales-halt-20261224",
     "date_added": "2026-12-28",
     "date_announced": "2026-12-24",
