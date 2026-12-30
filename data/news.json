@@ -1,5 +1,189 @@
 [
   {
+    "id": "spacex-grok-claude-distillation-nyt-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "경쟁사 모델로 그록 학습 의혹",
+    "company": "SpaceX·Anthropic",
+    "what_is_new": "NYT가 스페이스X 직원들이 1년 넘게 클로드 답변을 그록 학습에 썼다고 보도했다. 앤트로픽 항의 뒤 학습팀의 접속이 끊겼다.",
+    "why_it_matters": "경쟁 모델 출력으로 학습하면 약관 위반으로 접속이 끊길 수 있다. 모델을 만드는 팀은 학습 데이터 출처와 API 약관을 점검해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "모델·연구"
+    ],
+    "importance": 79,
+    "source_url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "google-tpu-2027-volume-nvidia-20261229",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-29",
+    "title": "TPU 생산량, 엔비디아급 전망",
+    "company": "Google",
+    "what_is_new": "로이터는 구글이 2027년 자체 AI 칩 위탁생산량이 엔비디아와 비슷할 것으로 본다고 전했다. UBS는 구글 900만, 엔비디아 880만 개로 추정한다.",
+    "why_it_matters": "개수 기준이지만 TPU가 확실한 대안으로 커진다. 대규모 학습·추론 팀은 엔비디아 전용 코드를 줄이고 이중 조달을 검토할 만하다.",
+    "categories": [
+      "인프라·칩"
+    ],
+    "importance": 76,
+    "source_url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+    "status": "확인됨",
+    "image": "images/google-tpu-2027-volume-nvidia-20261229.jpg"
+  },
+  {
+    "id": "oracle-broadcom-15-7b-loan-20261229",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-29",
+    "title": "칩 판매사가 157억달러 대출",
+    "company": "Oracle·Broadcom",
+    "what_is_new": "오라클이 브로드컴에서 최대 157억달러를 연 5.5%로 빌린다고 공시했다. 오픈AI 자체 칩을 사서 다시 빌려주는 용도라고 보도됐다.",
+    "why_it_matters": "칩 공급사가 구매 자금까지 대는 순환 구조가 커진다. 오픈AI 수요에 기댄 인프라 계약은 상대방의 부채와 상환 능력을 따져야 한다.",
+    "categories": [
+      "기업·자본",
+      "인프라·칩"
+    ],
+    "importance": 74,
+    "source_url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+    "status": "확인됨",
+    "image": "images/oracle-broadcom-15-7b-loan-20261229.jpg"
+  },
+  {
+    "id": "korea-frontier-ai-gpu-33000-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "프런티어 AI에 4.6조원 투입",
+    "company": "과학기술정보통신부",
+    "what_is_new": "정부가 2조 파라미터 이상 모델을 만들 민관 합작사 계획을 확정했다. 내년 GPU 3만3천 장도 배분하며 공모는 3월 30일까지다.",
+    "why_it_matters": "국내 AI 자금과 GPU가 소수 컨소시엄에 몰린다. 국내 팀은 컨소시엄 참여와 산학연 GPU 지원 신청 일정을 바로 확인해야 한다.",
+    "categories": [
+      "정책·규제",
+      "인프라·칩"
+    ],
+    "importance": 70,
+    "source_url": "https://news.jkn.co.kr/post/1213505",
+    "status": "확인됨",
+    "image": "images/korea-frontier-ai-gpu-33000-20261230.jpg"
+  },
+  {
+    "id": "bytedance-ui-tars-mcp-rce-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "MCP 서버 만점 취약점 악용",
+    "company": "ByteDance",
+    "what_is_new": "UI-TARS의 MCP 서버에서 인증 없이 명령을 실행하는 취약점(CVSS 10)이 공격받고 있다. npm엔 수정판 없이 사용 중단 경고만 붙었다.",
+    "why_it_matters": "최신 버전으로 올려도 막히지 않는다. mcp-http-server와 @agent-infra 패키지를 쓰는 팀은 제거하거나 외부 접속을 차단해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "개발자·도구"
+    ],
+    "importance": 68,
+    "source_url": "https://phoenix.security/ui-tars-rce-cve-2026-81735/",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "openai-jalapeno-external-sales-20261228",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-28",
+    "title": "자체 AI 칩 외부 판매 검토",
+    "company": "OpenAI",
+    "what_is_new": "FT는 오픈AI가 브로드컴과 만든 추론 칩 할라페뇨를 2027년 다른 회사에 파는 방안을 검토한다고 전했다. 확정된 고객·가격은 없다.",
+    "why_it_matters": "모델 회사가 칩 공급사로도 나설 수 있다. 추론 칩 선택지가 늘 가능성은 있지만, 아직 구매 계획에 넣기는 이르다.",
+    "categories": [
+      "인프라·칩",
+      "기업·자본"
+    ],
+    "importance": 64,
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/openai-may-soon-compete-nvidia-150834540.html",
+    "status": "확인됨",
+    "image": "images/openai-jalapeno-external-sales-20261228.jpg"
+  },
+  {
+    "id": "anthropic-foiled-breakin-reuters-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "제미나이 도난 무렵 침입 차단",
+    "company": "Anthropic",
+    "what_is_new": "로이터는 앤트로픽이 구글 코드 도난과 비슷한 시기에 침입 시도를 막았다고 전했다. 코드·고객 데이터·모델 가중치 피해는 없었다고 한다.",
+    "why_it_matters": "여러 AI 랩이 비슷한 시기에 표적이 됐다. 동일범인지는 미확인이나, 모델 개발사는 직원 계정과 테스트 환경을 함께 점검해야 한다.",
+    "categories": [
+      "안전·윤리"
+    ],
+    "importance": 62,
+    "source_url": "https://www.aiaffairs.com/news/anthropic-break-in-attempts-google-gemini-code-theft/",
+    "status": "확인됨",
+    "image": "images/anthropic-foiled-breakin-reuters-20261230.jpg"
+  },
+  {
+    "id": "moorethreads-mtt-s6000-20261229",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-29",
+    "title": "중국산 학습용 GPU 새로 공개",
+    "company": "Moore Threads",
+    "what_is_new": "무어스레드가 전작보다 AI 연산이 3배라는 학습용 GPU MTT S6000을 공개했다. 양산 일정은 밝히지 않았다.",
+    "why_it_matters": "1월 1일 미국의 새 수출통제를 앞두고 중국의 자국 칩 전환이 빨라진다. 다만 성능은 회사 주장이라 실제 납품과 검증을 지켜봐야 한다.",
+    "categories": [
+      "인프라·칩"
+    ],
+    "importance": 56,
+    "source_url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/",
+    "status": "확인됨",
+    "image": "images/moorethreads-mtt-s6000-20261229.jpg"
+  },
+  {
+    "id": "alibaba-qwen-image-3-5-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "100번 고쳐도 유지되는 이미지",
+    "company": "Alibaba",
+    "what_is_new": "알리바바가 100회 넘게 편집해도 나머지 부분이 유지된다는 Qwen-Image-3.5를 냈다. 1K 출력은 장당 0.012달러, 가중치는 비공개다.",
+    "why_it_matters": "반복 수정이 많은 디자인·커머스 작업의 비용이 낮아진다. 일관성은 회사 주장이고 해당 옵션이 기본 꺼짐이라 직접 시험해야 한다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 52,
+    "source_url": "https://www.aiaffairs.com/technology/alibaba-qwen-image-3-5-long-edit-chains-developers/",
+    "status": "확인됨",
+    "image": "images/alibaba-qwen-image-3-5-20261230.jpg"
+  },
+  {
+    "id": "xiaomi-robotics-2-factory-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "공장서 20시간 일한 로봇 모델",
+    "company": "Xiaomi",
+    "what_is_new": "샤오미가 로봇 모델 Robotics-2를 발표했다. 전기차 공장에서 로봇 2대가 20시간 연속 상자 3,294개를 접었다고 밝혔다.",
+    "why_it_matters": "단순 반복 공정은 실증 단계에 왔지만 48개 작업 성공률은 54%다. 도입 팀은 작업을 좁혀 시험하고 예고된 오픈소스 공개를 지켜볼 만하다.",
+    "categories": [
+      "모델·연구",
+      "산업 도입"
+    ],
+    "importance": 45,
+    "source_url": "https://www.aiaffairs.com/technology/xiaomi-robotics-2-factory-run-open-source/",
+    "status": "확인됨",
+    "image": "images/xiaomi-robotics-2-factory-20261230.jpg"
+  },
+  {
+    "id": "india-gov-ai-sensitive-data-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "공무원 외부 AI에 기밀 금지",
+    "company": "인도 전자정보기술부",
+    "what_is_new": "인도 정부가 공무원이 승인 안 된 외부 AI에 기밀·민감 정보를 올릴 수 없다고 밝혔다. 부처는 공개 모델을 자체 서버에 올려 쓸 수 있다.",
+    "why_it_matters": "공공 시장에서는 자체 서버에 설치하는 공개 모델이 유리해진다. 인도 정부 고객을 노린다면 온프레미스 배포와 승인 절차를 준비해야 한다.",
+    "categories": [
+      "정책·규제",
+      "산업 도입"
+    ],
+    "importance": 38,
+    "source_url": "https://www.aiaffairs.com/government/india-sensitive-data-unapproved-ai-government-models/",
+    "status": "확인됨",
+    "image": "images/india-gov-ai-sensitive-data-20261230.jpg"
+  },
+  {
     "id": "google-gemini-code-theft-20261229",
     "date_added": "2026-12-30",
     "date_announced": "2026-12-29",

@@ -1,5 +1,169 @@
 [
   {
+    "id": "pocketalk-z-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "통신을 아예 뺀 AI 통역기",
+    "company": "Pocketalk",
+    "product": "Pocketalk Z",
+    "price": "899달러",
+    "availability": "공개만",
+    "what_is_new": "와이파이도 블루투스도 없이 기기 안에서만 34개 언어를 통역해요. 대화가 밖으로 나갈 길이 없어요.",
+    "categories": [
+      "새 입력 방식"
+    ],
+    "idea": "대화가 새지 않는 상담 창구용 통역기 만들기",
+    "novelty": 4,
+    "popularity": 50,
+    "source_url": "https://www.prnewswire.com/news-releases/pocketalk-returns-to-ces-with-three-new-translation-devices-302976158.html",
+    "status": "확인됨",
+    "image": "images/pocketalk-z-20261230.jpg"
+  },
+  {
+    "id": "pocketalk-x-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "버튼 없는 탁상 통역기",
+    "company": "Pocketalk",
+    "product": "Pocketalk X",
+    "price": "3,499달러",
+    "availability": "출시",
+    "what_is_new": "계산대에 올려두면 손대지 않아도 말하는 언어를 알아채고 화면에 번역을 띄워요. 45개 언어를 지원해요.",
+    "categories": [
+      "매장·리테일",
+      "새 입력 방식"
+    ],
+    "idea": "계산대에 자동 통역 화면 하나 올려두기",
+    "novelty": 3,
+    "popularity": 40,
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/pocketalk-returns-ces-three-translation-120000416.html",
+    "status": "확인됨",
+    "image": "images/pocketalk-x-20261230.jpg"
+  },
+  {
+    "id": "pocketalk-catch-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "말을 글자로 띄우는 자막기",
+    "company": "Pocketalk",
+    "product": "Pocketalk Catch",
+    "price": "329달러 (구독료 없음)",
+    "availability": "공개만",
+    "what_is_new": "잘 듣지 못하는 사람을 위해 상대의 말을 큰 글자로 보여줘요. 인터넷도 월 요금도 필요 없어요.",
+    "categories": [
+      "새 입력 방식"
+    ],
+    "idea": "매장 안내 데스크에 실시간 자막기 넣기",
+    "novelty": 3,
+    "popularity": 36,
+    "source_url": "https://www.prnewswire.com/news-releases/pocketalk-returns-to-ces-with-three-new-translation-devices-302976158.html",
+    "status": "확인됨",
+    "image": "images/pocketalk-catch-20261230.jpg"
+  },
+  {
+    "id": "velocity-ai-sensor-20261229",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-29",
+    "title": "바벨 속도로 코칭하는 센서",
+    "company": "Velocity AI",
+    "product": "Velocity Sensor · Ve Coach",
+    "price": "249.99달러 · 앱 월 9.99달러(연 95.90달러)",
+    "availability": "사전예약",
+    "what_is_new": "손목이나 바벨에 붙이면 드는 속도를 재서 다음 무게를 정해줘요. 헬스장을 찍으면 그 기구로 운동을 짜줘요.",
+    "categories": [
+      "웨어러블·안경"
+    ],
+    "idea": "공간 사진 한 장으로 맞춤 사용법 짜주기",
+    "novelty": 3,
+    "popularity": 34,
+    "source_url": "https://www.prnewswire.com/news-releases/navy-seal-veteran-launches-velocity-ai-at-ces-the-first-dedicated-strength-training-wearable-and-ai-coaching-platform-302975449.html",
+    "status": "확인됨",
+    "image": "images/velocity-ai-sensor-20261229.jpg"
+  },
+  {
+    "id": "zilo-one-air-20261229",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-29",
+    "title": "두께 2mm 건강 AI 반지",
+    "company": "Zilo",
+    "product": "Zilo ONE · Zilo Air",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "평소 내 몸과 달라진 신호를 찾아 오늘 할 활동을 권해요. 얇은 모델은 2mm, 오래가는 모델은 최대 21일 써요.",
+    "categories": [
+      "웨어러블·안경"
+    ],
+    "idea": "평소와 다른 날만 알려주는 건강 알림 만들기",
+    "novelty": 2,
+    "popularity": 30,
+    "source_url": "https://www.prnewswire.com/news-releases/discover-your-bodys-melody-with-zilos-next-generation-ai-smart-rings-at-ces-2027-302975647.html",
+    "status": "확인됨",
+    "image": "images/zilo-one-air-20261229.jpg"
+  },
+  {
+    "id": "hanin-a-gen-pro-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "말로 만드는 아이용 3D프린터",
+    "company": "Hanin",
+    "product": "A-GEN Pro",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "아이가 만들고 싶은 것을 말하면 AI가 대화로 모양을 다듬어 입체 장난감으로 뽑아줘요.",
+    "categories": [
+      "콘텐츠 제작",
+      "새 입력 방식"
+    ],
+    "idea": "아이 말로 즉석 굿즈 뽑는 매장 체험 만들기",
+    "novelty": 4,
+    "popularity": 24,
+    "source_url": "https://finance.yahoo.com/technology/articles/hanin-showcase-m6-series-instant-144500255.html",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "hanin-m1-pro-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "말하면 그려 뽑는 라벨기",
+    "company": "Hanin",
+    "product": "M1 Pro",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "원하는 그림을 말하면 AI가 그려서 스티커로 바로 뽑아줘요. 휴대폰 없이 31개 언어를 알아들어요.",
+    "categories": [
+      "새 입력 방식",
+      "콘텐츠 제작"
+    ],
+    "idea": "말 한마디로 선물 스티커 뽑는 포장대 만들기",
+    "novelty": 3,
+    "popularity": 22,
+    "source_url": "https://en.prnasia.com/releases/global/hanin-to-showcase-m6-series-instant-cameras-and-unveil-two-voice-enabled-ai-printers-at-ces-2027-562153.shtml",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "capaleap-capanote-20261230",
+    "date_added": "2026-12-31",
+    "date_announced": "2026-12-30",
+    "title": "말로 게임 만드는 아이 기기",
+    "company": "CapaLeap",
+    "product": "CapaNote",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "아이가 생각을 말하면 손안의 기기가 그림책·미니게임으로 만들어줘요. 식물을 찍어 물어볼 수도 있어요.",
+    "categories": [
+      "콘텐츠 제작",
+      "새 입력 방식"
+    ],
+    "idea": "아이가 말로 만든 그림책을 매장에 전시하기",
+    "novelty": 4,
+    "popularity": 20,
+    "source_url": "https://www.prnewswire.com/news-releases/from-vibe-coding-to-vibe-creating-capaleap-brings-ai-creativity-for-kids-to-ces-2027-302976253.html",
+    "status": "확인됨",
+    "image": "images/capaleap-capanote-20261230.jpg"
+  },
+  {
     "id": "tesla-fsd-grok-voice-tap-to-go-20261225",
     "date_added": "2026-12-30",
     "date_announced": "2026-12-25",
