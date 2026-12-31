@@ -1,5 +1,189 @@
 [
   {
+    "id": "agibot-nora-20261229",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-29",
+    "title": "춤추고 말하는 아이돌 로봇",
+    "company": "AgiBot",
+    "product": "NORA",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "사람 옷을 입고 춤추며 관객과 표정으로 대화해요. 무대 진행과 매장 안내까지 맡는 키 174cm 로봇이에요.",
+    "categories": [
+      "홈·로봇",
+      "매장·리테일"
+    ],
+    "idea": "신제품 행사에 로봇 모델 세워 옷 입혀보기",
+    "novelty": 4,
+    "popularity": 62,
+    "source_url": "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/",
+    "status": "확인됨",
+    "image": "images/agibot-nora-20261229.jpg"
+  },
+  {
+    "id": "california-sb867-ai-toy-ban-20270101",
+    "date_added": "2027-01-01",
+    "date_announced": "2027-01-01",
+    "title": "AI 친구 장난감 판매 금지",
+    "company": "미국 캘리포니아주",
+    "product": "AI 동반자 챗봇 장난감 금지법 (SB 867)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "16세 미만용 장난감에 친구처럼 대화하는 AI를 넣어 만들거나 팔 수 없어요. 2031년 1월 1일까지 이어져요.",
+    "categories": [
+      "참고(규제)"
+    ],
+    "idea": "대화 대신 만들기로 노는 AI 장난감 만들기",
+    "novelty": 1,
+    "popularity": 58,
+    "source_url": "https://www.turnto23.com/news/in-your-neighborhood/bakersfield/when-a-toy-becomes-a-friend-california-will-pause-sales-of-ai-chatbot-toys",
+    "status": "확인됨",
+    "image": "images/california-sb867-ai-toy-ban-20270101.jpg"
+  },
+  {
+    "id": "us-states-ai-companion-laws-20270101",
+    "date_added": "2027-01-01",
+    "date_announced": "2027-01-01",
+    "title": "사람 아님을 알리는 챗봇법",
+    "company": "미국 워싱턴주 등 5개 주",
+    "product": "AI 동반자 챗봇법 (워싱턴 HB 2225 외)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "친구처럼 대화하는 AI는 사람이 아니라고 알려야 해요. 워싱턴주는 시작할 때와 3시간마다 다시 알려야 해요.",
+    "categories": [
+      "참고(규제)"
+    ],
+    "idea": "긴 대화 중간에 쉬어가기 알림 넣기",
+    "novelty": 1,
+    "popularity": 54,
+    "source_url": "https://www.hcmp.com/blog/washington-enacts-ai-companion-chatbot-law-what-operators-need-to-know-before-january-1-2027",
+    "status": "확인됨",
+    "image": "images/us-states-ai-companion-laws-20270101.jpg"
+  },
+  {
+    "id": "california-ab1609-human-agent-20270101",
+    "date_added": "2027-01-01",
+    "date_announced": "2027-01-01",
+    "title": "챗봇 대신 사람 부를 권리",
+    "company": "미국 캘리포니아주",
+    "product": "고객상담 챗봇법 (AB 1609)",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "큰 기업은 상담 챗봇이 AI라고 밝혀야 해요. 사람을 찾으면 15분 안에 잇거나 상담 약속을 잡도록 애써야 해요.",
+    "categories": [
+      "참고(규제)",
+      "매장·리테일"
+    ],
+    "idea": "챗봇 첫 화면에 사람 연결 버튼 넣기",
+    "novelty": 1,
+    "popularity": 50,
+    "source_url": "https://www.quarles.com/newsroom/publications/please-hold-for-no-longer-than-fifteen-minutes-new-customer-service-requirements-for-ai-chatbots",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "emeet-pixy-cameraman-20261229",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-29",
+    "title": "스스로 움직이는 촬영 로봇",
+    "company": "EMEET",
+    "product": "PIXY Cameraman",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "찍고 싶은 내용을 알려주면 촬영 순서를 짜고 직접 굴러다니며 찍어요. 찍은 영상도 편집하기 좋게 정리해요.",
+    "categories": [
+      "콘텐츠 제작",
+      "홈·로봇"
+    ],
+    "idea": "매장 제품 영상을 로봇이 알아서 찍게 만들기",
+    "novelty": 4,
+    "popularity": 42,
+    "source_url": "https://www.prnewswire.com/news-releases/emeet-debuts-pixy-cameraman-the-worlds-first-omnidirectional-mobile-robotic-ai-cameraman-at-ces-2027-302975335.html",
+    "status": "확인됨",
+    "image": "images/emeet-pixy-cameraman-20261229.jpg"
+  },
+  {
+    "id": "moonphase-flip-20261228",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-28",
+    "title": "폰 뒤에 붙이는 AI 메모판",
+    "company": "Moonphase",
+    "product": "Moonphase Flip",
+    "price": "299달러 + 월 구독료 (예약가 229달러)",
+    "availability": "공개만",
+    "what_is_new": "폰 뒤에 자석으로 붙이는 종이 같은 화면이에요. 버튼을 눌러 말하면 요약과 할 일로 정리해줘요.",
+    "categories": [
+      "새 입력 방식"
+    ],
+    "idea": "폰을 뒤집으면 오늘 할 일만 보이는 화면 만들기",
+    "novelty": 4,
+    "popularity": 32,
+    "source_url": "https://www.prnewswire.com/news-releases/moonphase-flip-puts-a-quiet-ai-assistant-on-the-back-of-your-phone-302975047.html",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "ollobot-olloneon-20261231",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-31",
+    "title": "눈 달린 책상 조명 로봇",
+    "company": "OlloBot",
+    "product": "OlloNeon",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "책상을 비추면서 눈으로 반응하는 로봇이에요. 화상통화, 아이디어 기록, 집중 시간 재기를 함께 해줘요.",
+    "categories": [
+      "홈·로봇"
+    ],
+    "idea": "집중 시간을 함께 지켜주는 책상 조명 만들기",
+    "novelty": 3,
+    "popularity": 28,
+    "source_url": "https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976903.html",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "ollobot-olloti-20261231",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-31",
+    "title": "겉옷 갈아입는 반려 로봇",
+    "company": "OlloBot",
+    "product": "OlloTi",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "겉모습을 통째로 바꿔도 함께한 기억과 성격은 그대로 남아요. 네 바퀴로 서고 앉고 몸을 늘려요. 아직 시안이에요.",
+    "categories": [
+      "홈·로봇"
+    ],
+    "idea": "로봇용 계절 옷을 굿즈로 만들기",
+    "novelty": 3,
+    "popularity": 27,
+    "source_url": "https://en.prnasia.com/releases/global/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-562214.shtml",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "khadas-vim-5-block-20261231",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-31",
+    "title": "말로 앱 만드는 휴대 기기",
+    "company": "Khadas",
+    "product": "VIM 5 Block",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "필요한 앱을 말로 설명하면 바로 만들어 손안의 화면에서 써볼 수 있어요. 고칠 점도 말로 하면 돼요.",
+    "categories": [
+      "새 입력 방식",
+      "콘텐츠 제작"
+    ],
+    "idea": "매장 직원이 말로 만드는 작은 업무 앱 만들기",
+    "novelty": 4,
+    "popularity": 25,
+    "source_url": "https://www.prnewswire.com/news-releases/khadas-brings-ai-creation-and-local-ai-computing-to-ces-2027-with-vim-5-block-and-mind-pro-96gb-302976984.html",
+    "status": "확인됨",
+    "image": "images/khadas-vim-5-block-20261231.jpg"
+  },
+  {
     "id": "pocketalk-z-20261230",
     "date_added": "2026-12-31",
     "date_announced": "2026-12-30",

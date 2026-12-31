@@ -1,5 +1,189 @@
 [
   {
+    "id": "spacex-grok-5-beta-20261231",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-31",
+    "title": "그록 5, 신청자 대상 베타",
+    "company": "SpaceX",
+    "what_is_new": "코딩·엔지니어링용 새 최상위 모델을 신청제 베타로 열었다. API는 100만 토큰당 입력 2달러·출력 6달러이고 베타 중 50% 할인한다.",
+    "why_it_matters": "자체 공개 종합지수는 60점으로 오퍼스 5.6(65점)보다 낮다. 싼 가격이 강점이라 자사 업무로 품질을 비교한 뒤 골라야 한다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 82,
+    "source_url": "https://spacexsi.com/news/grok-5",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "google-gemini-flash-price-double-20270101",
+    "date_added": "2027-01-01",
+    "date_announced": "2027-01-01",
+    "title": "제미나이 플래시 가격 2배",
+    "company": "Google",
+    "what_is_new": "3.8·3.6 플래시 API가 1월 1일부터 100만 토큰당 입력 1.5달러, 출력 7.5달러로 오른다. 연말까지였던 할인가가 끝났다.",
+    "why_it_matters": "배치·캐시 저장료도 함께 2배다. 플래시를 대량 호출하는 팀은 예산을 다시 짜고 가격이 그대로인 플래시 라이트를 검토해야 한다.",
+    "categories": [
+      "개발자·도구"
+    ],
+    "importance": 76,
+    "source_url": "https://aistudio.google.com/docs/pricing",
+    "status": "확인됨",
+    "image": null
+  },
+  {
+    "id": "river-ai-river-1-base-20261231",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-31",
+    "title": "4명이 만든 2.66조 공개 모델",
+    "company": "River AI",
+    "what_is_new": "xAI 공동창업자의 회사가 2.66조 파라미터 기본 모델 가중치를 공개했다. 4명이 약 60일, 약 750만달러로 학습했다고 밝혔다.",
+    "why_it_matters": "초대형 모델 학습의 인력·비용 기준이 내려간다. 다만 성능은 자체 측정이고, 추가 학습을 해야 지시를 따르는 기본 모델이다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 73,
+    "source_url": "https://river.ai/river-1-base",
+    "status": "확인됨",
+    "image": "images/river-ai-river-1-base-20261231.jpg"
+  },
+  {
+    "id": "anthropic-security-top-priority-20261230",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-30",
+    "title": "모델 개발보다 보안 먼저",
+    "company": "Anthropic",
+    "what_is_new": "아모데이 CEO가 개발이 늦어져도 보안 투자를 크게 늘리겠다고 했다. 연구용 컴퓨팅을 보안 기준과 묶는 입법도 대체로 지지했다.",
+    "why_it_matters": "보안 수준이 컴퓨팅 사용 한도를 정하는 규제가 논의될 수 있다. 모델 개발사는 보안 인력과 기준을 미리 갖춰야 한다.",
+    "categories": [
+      "안전·윤리",
+      "정책·규제"
+    ],
+    "importance": 70,
+    "source_url": "https://www.ynetnews.com/tech-and-digital/article/rkhy6oxgxe",
+    "status": "확인됨",
+    "image": "images/anthropic-security-top-priority-20261230.jpg"
+  },
+  {
+    "id": "nvidia-semco-substrate-9t-won-20261231",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-31",
+    "title": "AI 칩 기판에 9조원 투자설",
+    "company": "Nvidia·삼성전기",
+    "what_is_new": "엔비디아가 삼성전기 세종·부산 공장에 약 9조원을 넣어 전용 기판 라인을 만든다는 보도다. 이르면 1월 계약, 2029년 양산이다.",
+    "why_it_matters": "HBM에 이어 기판도 선점 경쟁이 된다. 다른 칩 회사는 기판 물량을 일찍 잡아야 한다. 양사는 아직 확인하지 않았다.",
+    "categories": [
+      "인프라·칩",
+      "기업·자본"
+    ],
+    "importance": 67,
+    "source_url": "https://wccftech.com/nvidia-taps-jensen-huangs-supply-chain-playbook-again-by-throwing-6-1-billion-at-samsung-for-dedicated-ai-chip-fc-bga-lines-leaving-amd-broadcom-searching-for-scraps/",
+    "status": "미확인",
+    "image": "images/nvidia-semco-substrate-9t-won-20261231.jpg"
+  },
+  {
+    "id": "openai-chatgpt-desktop-diff-upload-20261231",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-31",
+    "title": "수집 꺼도 코드 전송 주장",
+    "company": "OpenAI",
+    "what_is_new": "챗GPT 데스크톱이 학습·분석 설정을 꺼도 작업 폴더의 코드 변경분을 한 번에 최대 1MiB 보낸다는 외부 분석이 나왔다.",
+    "why_it_matters": "기업용 무보관(ZDR) 계정과 코덱스 CLI는 해당 없다고 한다. 개인·팀 계정으로 사내 코드를 다루면 사용 범위를 점검해야 한다.",
+    "categories": [
+      "안전·윤리",
+      "개발자·도구"
+    ],
+    "importance": 62,
+    "source_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "status": "미확인",
+    "image": "images/openai-chatgpt-desktop-diff-upload-20261231.jpg"
+  },
+  {
+    "id": "skhynix-asml-duv-7b-20261230",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-30",
+    "title": "노광장비 70억달러어치 구매",
+    "company": "SK하이닉스",
+    "what_is_new": "ASML의 DUV 노광장비를 약 70억달러에 사기로 했다. 2028년 말까지 나눠 들여온다.",
+    "why_it_matters": "AI용 메모리 부족에 대비한 증설이다. 장비가 2028년까지 나눠 들어오니 서버 구매팀은 메모리를 장기 계약으로 확보해야 한다.",
+    "categories": [
+      "인프라·칩"
+    ],
+    "importance": 60,
+    "source_url": "https://finance.yahoo.com/markets/stocks/article/sk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output-152120310.html",
+    "status": "확인됨",
+    "image": "images/skhynix-asml-duv-7b-20261230.jpg"
+  },
+  {
+    "id": "anthropic-umber-finch-class-action-20261230",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-30",
+    "title": "몰래 기기 점검, 집단소송으로",
+    "company": "Anthropic",
+    "what_is_new": "클로드 데스크톱의 비공개 기기 점검을 두고 이용자 2명이 캘리포니아 연방법원에 집단소송을 냈다. 아직 법원 판단은 없다.",
+    "why_it_matters": "부정 사용 방지용이라도 알리지 않은 수집은 소송으로 이어진다. 앱 개발사는 수집 항목을 먼저 고지하고 동의를 받아야 한다.",
+    "categories": [
+      "안전·윤리"
+    ],
+    "importance": 57,
+    "source_url": "https://tech.yahoo.com/ai/claude/articles/claude-users-sue-anthropic-over-173223000.html",
+    "status": "확인됨",
+    "image": "images/anthropic-umber-finch-class-action-20261230.jpg"
+  },
+  {
+    "id": "xcel-hyperscaler-4-4gw-20261231",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-31",
+    "title": "데이터센터 한 곳에 4.4GW",
+    "company": "Xcel Energy",
+    "what_is_new": "미국 전력사가 이름을 밝히지 않은 대형 고객과 20년 공급 계약을 맺었다. 새 발전 설비 4.4GW에 약 80억달러가 든다.",
+    "why_it_matters": "추가 비용을 고객이 내는 조건이다. 대형 데이터센터를 지으려면 발전 투자비와 2027년 규제 승인 일정까지 계산해야 한다.",
+    "categories": [
+      "인프라·칩",
+      "기업·자본"
+    ],
+    "importance": 53,
+    "source_url": "https://thenextweb.com/news/data-centre-power-deals-xcel-nrg-unnamed-hyperscaler",
+    "status": "확인됨",
+    "image": "images/xcel-hyperscaler-4-4gw-20261231.jpg"
+  },
+  {
+    "id": "alibaba-qwen-audio-4-20261230",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-30",
+    "title": "끼어들어도 되는 음성 모델",
+    "company": "Alibaba",
+    "what_is_new": "실시간 대화·음성 인식·음성 합성 모델 3종을 냈다. 대화 모델은 초당 0.00065달러이고, 인식은 153개 언어를 지원한다.",
+    "why_it_matters": "실시간 음성 상담의 가격 비교 대상이 늘었다. 성능 우위는 대부분 자체 발표라 한국어 통화로 직접 시험해야 한다.",
+    "categories": [
+      "모델·연구",
+      "개발자·도구"
+    ],
+    "importance": 48,
+    "source_url": "https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-voice-arena-and-beats-gpt-live-in-real-time-talk",
+    "status": "확인됨",
+    "image": false
+  },
+  {
+    "id": "starcloud-fcc-88000-satellites-20261231",
+    "date_added": "2027-01-01",
+    "date_announced": "2026-12-31",
+    "title": "우주 데이터센터 위성 승인",
+    "company": "Starcloud",
+    "what_is_new": "미 FCC가 우주 데이터센터용 위성 8만8천기 계획을 승인했다. 첫 위성은 2033년, 전체는 2040년까지 올려야 한다.",
+    "why_it_matters": "규제 문턱은 넘었지만 완성까지 10년 넘게 걸릴 수 있다. 당장의 전력난 해법이 아니라 장기 선택지로 봐야 한다.",
+    "categories": [
+      "인프라·칩",
+      "정책·규제"
+    ],
+    "importance": 42,
+    "source_url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+    "status": "확인됨",
+    "image": "images/starcloud-fcc-88000-satellites-20261231.jpg"
+  },
+  {
     "id": "spacex-grok-claude-distillation-nyt-20261230",
     "date_added": "2026-12-31",
     "date_announced": "2026-12-30",
