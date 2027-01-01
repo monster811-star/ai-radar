@@ -1,5 +1,108 @@
 [
   {
+    "id": "cu-pocketcu-mcp-20261227",
+    "date_added": "2027-01-02",
+    "date_announced": "2026-12-27",
+    "title": "AI에게 묻는 편의점 재고",
+    "company": "CU",
+    "product": "포켓CU MCP",
+    "price": null,
+    "availability": "출시",
+    "what_is_new": "챗GPT·클로드·카카오툴즈에 물으면 예산에 맞는 상품과 가까운 점포 재고를 찾아줘요. 주문은 앱에서 이어져요.",
+    "categories": [
+      "쇼핑·결제",
+      "매장·리테일"
+    ],
+    "idea": "우리 매장 재고를 AI 대화창에 연결하기",
+    "novelty": 3,
+    "popularity": 60,
+    "source_url": "https://www.etnews.com/20261227000010",
+    "status": "확인됨",
+    "image": "images/cu-pocketcu-mcp-20261227.jpg"
+  },
+  {
+    "id": "synavelle-sleep-earbuds-20261231",
+    "date_added": "2027-01-02",
+    "date_announced": "2026-12-31",
+    "title": "뇌파 읽는 수면 이어폰",
+    "company": "Synavelle",
+    "product": "Brainwave-Adaptive Earbuds",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "귀 안에서 뇌파를 읽어 잠의 단계를 알아채고 소리를 바꿔줘요. 낮에는 평범한 무선 이어폰으로 써요.",
+    "categories": [
+      "웨어러블·안경"
+    ],
+    "idea": "잠든 정도에 맞춰 바뀌는 수면 음악 만들기",
+    "novelty": 4,
+    "popularity": 46,
+    "source_url": "https://www.prnewswire.com/news-releases/synavelle-to-unveil-brainwave-adaptive-earbuds-for-restorative-sleep-at-ces-2027-302976923.html",
+    "status": "확인됨",
+    "image": "images/synavelle-sleep-earbuds-20261231.jpg"
+  },
+  {
+    "id": "leapwatt-vesper-l1-20270101",
+    "date_added": "2027-01-02",
+    "date_announced": "2027-01-01",
+    "title": "가족을 찍는 조명 로봇",
+    "company": "LEAPWATT",
+    "product": "Vesper L1",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "거실 스탠드처럼 서서 움직임을 따라 가족을 찍고 명장면을 골라줘요. 그날 일을 말하면 영상을 찾아줘요.",
+    "categories": [
+      "홈·로봇",
+      "콘텐츠 제작"
+    ],
+    "idea": "행사장에 알아서 찍어주는 조명 세우기",
+    "novelty": 4,
+    "popularity": 33,
+    "source_url": "https://www.prnewswire.com/news-releases/leapwatt-to-showcase-vesper-l1-ai-camera-robot-at-ces-2027-302976768.html",
+    "status": "확인됨",
+    "image": "images/leapwatt-vesper-l1-20270101.jpg"
+  },
+  {
+    "id": "memkee-mind-20261229",
+    "date_added": "2027-01-02",
+    "date_announced": "2026-12-29",
+    "title": "먼저 말 거는 가족 비서 로봇",
+    "company": "MEMKEE",
+    "product": "MEMKEE MIND",
+    "price": null,
+    "availability": "공개만",
+    "what_is_new": "책상 위에서 가족 쪽으로 몸을 돌려 인사하고 일정을 챙겨줘요. AI가 인터넷 대신 기기 안에서 돌아가요.",
+    "categories": [
+      "홈·로봇"
+    ],
+    "idea": "가족 일정을 먼저 알려주는 탁상 화면 만들기",
+    "novelty": 3,
+    "popularity": 27,
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/first-family-agent-memkee-mind-183000467.html",
+    "status": "확인됨",
+    "image": "images/memkee-mind-20261229.jpg"
+  },
+  {
+    "id": "oolyra-companion-20261231",
+    "date_added": "2027-01-02",
+    "date_announced": "2026-12-31",
+    "title": "만지면 빛나는 마음 기록 보석",
+    "company": "oolyra",
+    "product": "oolyra",
+    "price": "예약가 99달러 (예약금 29달러, 정가 299달러)",
+    "availability": "사전예약",
+    "what_is_new": "말하기 힘들 때 보석을 만지면 떨림과 빛으로 답해요. 만진 순간은 앱에 남고 AI가 반복되는 흐름을 찾아줘요.",
+    "categories": [
+      "웨어러블·안경",
+      "새 입력 방식"
+    ],
+    "idea": "말 대신 만져서 기분 남기는 장신구 만들기",
+    "novelty": 4,
+    "popularity": 15,
+    "source_url": "https://gsmglobalnews.com/article/d20261231-mail-ces-oolyra1.html",
+    "status": "확인됨",
+    "image": "images/oolyra-companion-20261231.jpg"
+  },
+  {
     "id": "agibot-nora-20261229",
     "date_added": "2027-01-01",
     "date_announced": "2026-12-29",
